@@ -1,0 +1,485 @@
+{
+ "id": "d5-mfi-strategy",
+ "title": "Nepal MFI challenges & GBLBSL strategy",
+ "why": "Built directly from your Compulsory Paper Presentation brief: 'Major problems and challenges facing the microfinance sector in Nepal' and 'Strategy for institutional development of Grameen Bikas Laghubitta Bittiya Sanstha Ltd.' (Max 10 PowerPoint slides).",
+ "chunks": [
+  {
+   "id": "st1",
+   "title": "The Compulsory Presentation brief (10-slide limit)",
+   "body": "<p>Your new compulsory presentation sheet sets <b>two mandatory tasks</b> in English within a strict <b>maximum of 10 PowerPoint slides</b>:</p><ol><li><b>Major problems &amp; challenges facing the microfinance sector in Nepal</b> (and practical solutions).</li><li><b>Strategy for institutional development of Grameen Bikas Laghubitta Bittiya Sanstha Ltd. (GBLBSL)</b>.</li></ol><p>With only 10 slides, every slide must earn its place: <b>4 slides</b> on sector problems &amp; solutions, <b>4 slides</b> on GBLBSL's institutional strategy (including IT &amp; operational efficiency), plus Title and Conclusion/Roadmap.</p>",
+   "analogy": "A 10-slide deck is an executive brief for the Board — not a university thesis. Headlines carry the point; numbers and visuals prove it; you speak the insight.",
+   "bank": "Notice how the panel will also ask your technical topic (Operational Efficiency, Digitalization, IT/AI) — your IT strategy should naturally sit as a core enabler inside GBLBSL's institutional development.",
+   "keyPoints": [
+    "Strict cap: Maximum 10 slides",
+    "Part A: Nepal MFI sector problems, challenges & solutions",
+    "Part B: Institutional development strategy for GBLBSL"
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Challenge 1: Over-indebtedness, loan cycling & rising NPLs",
+   "body": "<p>The single biggest crisis in Nepal's microfinance sector today is <b>multiple borrowing and over-indebtedness</b>:</p><ul><li><b>Mushrooming overlap</b> – dozens of MFIs and cooperatives competing in the same Terai/hill corridors led members to borrow from 3–6 institutions at once.</li><li><b>Loan cycling</b> – taking a fresh loan from MFI B to repay MFI A's overdue installment instead of investing in income-generating activity.</li><li><b>Weak group discipline</b> – when one member defaults, entire centres sometimes refuse repayment together.</li><li><b>NPL surge</b> – rising PAR &gt; 30/90 forces massive NRB Loan Loss Provisions, wiping out sector profitability.</li></ul>",
+   "analogy": "Giving a swimmer five heavy backpacks instead of one doesn't make them swim faster — they sink, and every lender sinks with them.",
+   "bank": "Real-time CIB (Karja Suchana Kendra) hard-stop rules + cash-flow-based appraisal (not target-chasing) are essential to restore portfolio quality.",
+   "keyPoints": [
+    "Multiple borrowing & loan cycling drove sector NPLs up",
+    "Group solidarity weakens when debt exceeds household cash flow",
+    "Provisioning on NPLs directly erodes capital and profit"
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Challenge 2: Interest rate cap, high cost of funds & margin squeeze",
+   "body": "<p>Nepal's MFIs are caught in a structural financial squeeze:</p><ul><li><b>15% Lending Rate Cap</b> – NRB caps microfinance loan rates while banks' wholesale lending rates fluctuate high during liquidity crunches.</li><li><b>High Cost of Funds</b> – unlike 'A' class banks with cheap CASA deposits, MFIs rely heavily on costlier wholesale borrowing from commercial banks.</li><li><b>High Delivery Cost</b> – small ticket sizes (Rs. 30k–1.5L) delivered door-to-door across tough hill terrain have high staff and travel overhead per rupee lent.</li></ul><p>When spread shrinks to 4–5% and operating cost + NPL exceed it, branches bleed unless <b>operational efficiency and digitalization</b> cut unit cost.</p>",
+   "analogy": "Running a taxi on a fixed fare ceiling while fuel prices jump — the only way to stay profitable is better mileage (digital efficiency) and zero empty trips (better risk screening).",
+   "bank": "Framing IT/AI as the direct antidote to the 15% cap margin squeeze connects your technical role straight to the CEO and Finance Head's biggest headache.",
+   "keyPoints": [
+    "Fixed 15% cap + volatile wholesale cost of funds = tight spread",
+    "Small rural loans have high manual operating cost per rupee",
+    "Digitalization lowers unit cost to protect sustainability"
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Challenge 3: Borrower agitation, financial literacy & trust",
+   "body": "<p>In recent years, Nepal saw organized borrower protests and resistance against MFIs. Why did trust crack?</p><ul><li><b>Weak financial literacy</b> – borrowers did not always understand effective interest, service fees, loan utilization or compounding penalties.</li><li><b>Target-driven pushing</b> – aggressive loan growth pushed credit beyond repayment capacity.</li><li><b>Migration &amp; rural shocks</b> – youth migration, climate crop losses and post-COVID slowdowns hit rural micro-enterprise cash flows.</li><li><b>Communication gaps</b> – paper passbooks and delayed entries bred suspicion about hidden balances or unfair charges.</li></ul>",
+   "analogy": "If a customer doesn't get an instant receipt and doesn't understand their schedule, every fee looks suspicious.",
+   "bank": "Instant Nepali SMS alerts on every collection, clear reducing-balance passbooks/apps and respectful grievance redressal rebuild grassroots trust immediately.",
+   "keyPoints": [
+    "Protests stemmed from over-lending, shocks and low literacy",
+    "Lack of real-time transparency creates mistrust",
+    "Digital receipts, SMS in Nepali & fair restructuring restore trust"
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Challenge 4: Legacy IT, manual ops & governance gaps",
+   "body": "<p>Internally, many Nepali MFIs still wrestle with operational and governance friction:</p><ul><li><b>Manual branch workflows</b> – paper centre sheets re-typed at branches waste ~2 hours/day per Field Officer and introduce human errors.</li><li><b>Slow MIS &amp; EOD</b> – Head Office sees trouble weeks late instead of daily PAR-1 / PAR-7 alerts.</li><li><b>Staff attrition &amp; internal fraud</b> – field staff handling physical cash with delayed CBS posting creates temptation and audit leaks.</li><li><b>Cyber &amp; compliance risk</b> – growing mobile/QR demand requires stronger cybersecurity, VAPT and tested DR.</li></ul>",
+   "keyPoints": [
+    "Manual re-entry wastes field capacity and hides errors",
+    "Delayed MIS means late intervention on overdue loans",
+    "Cashless/tablet workflows reduce both fraud and staff burnout"
+   ]
+  },
+  {
+   "id": "st6",
+   "title": "Sector-level solutions for Nepal's microfinance industry",
+   "body": "<p>On Slides 4–5, present crisp, balanced solutions for the sector as a whole:</p><ul><li><b>Mandatory Real-Time CIB &amp; Debt-Ratio Enforcement</b> – hard cap on number of MFIs per borrower and total debt-to-income.</li><li><b>Shift from Volume Targets to Asset Quality</b> – tie staff incentives to PAR &lt; 3%, retention and productive enterprise impact, not raw disbursement.</li><li><b>Consolidation &amp; Capital Strengthening</b> – mergers/acquisitions among overlapping small MFIs to achieve economies of scale.</li><li><b>Financial Literacy &amp; Fair Recovery</b> – pre-loan family counselling, transparent pricing, digital grievance desks and restructuring for genuine hardship.</li><li><b>Shared Digital Infrastructure</b> – offline field apps, QR/ConnectIPS repayments and automated regulatory reporting.</li></ul>",
+   "keyPoints": [
+    "Enforce CIB limits + cash-flow underwriting",
+    "Reward asset quality & sustainability, not blind loan volume",
+    "Consolidate scale, educate members and digitize operations"
+   ]
+  },
+  {
+   "id": "st7",
+   "title": "Institutional development strategy for GBLBSL",
+   "body": "<p>Now pivot to <b>Grameen Bikas Laghubitta Bittiya Sanstha Ltd. (GBLBSL)</b> specifically (formed through the merger of five regional Grameen Bikas Banks — huge national heritage &amp; reach!):</p><ol><li><b>Pillar 1 — Asset Quality &amp; Scientific Recovery</b>: Strict CIB + household cash-flow scoring, daily PAR-1/7 early warning, dedicated recovery &amp; sensible restructuring.</li><li><b>Pillar 2 — Operational Efficiency via Digitalization &amp; AI</b>: Offline-first Field Officer tablets, automated CBS EOD, QR/wallet repayments, AI anomaly audit &amp; EWS.</li><li><b>Pillar 3 — Member-Centric Value &amp; Diversified Funding</b>: Grow low-cost voluntary member savings (cutting reliance on expensive wholesale debt), value-chain/agri micro-loans and instant Nepali SMS/digital passbooks.</li><li><b>Pillar 4 — Governance, Cyber Resilience &amp; Talent</b>: Strong internal controls, NRB-compliant VAPT/DR, performance KPIs and continuous staff training.</li></ol>",
+   "analogy": "GBLBSL already has the national footprint and Grameen brand trust; modernizing its operations and asset quality turns scale into unbeatable strength.",
+   "keyPoints": [
+    "Leverage GBLBSL's national Grameen heritage & branch footprint",
+    "4 Pillars: Asset Quality, Digital/AI Efficiency, Low-Cost Savings/Products, Governance",
+    "Grow member savings to reduce wholesale cost of funds"
+   ]
+  },
+  {
+   "id": "st8",
+   "title": "Your 10-slide PowerPoint blueprint",
+   "body": "<p>Use this exact 10-slide structure so you stay strictly inside the limit and bridge smoothly into your IT role:</p><table><tr><th>Slide</th><th>Title</th><th>Core Message</th></tr><tr><td><b>1</b></td><td>Title &amp; Context</td><td>Nepal MFI Sector Challenges &amp; GBLBSL Strategy (Roll 306)</td></tr><tr><td><b>2</b></td><td>Nepal MFI Landscape</td><td>Reach &amp; social impact vs current stress (NPL, trust, margins)</td></tr><tr><td><b>3</b></td><td>Sector Problems (External)</td><td>Over-indebtedness, 15% cap vs cost of funds, shocks &amp; agitation</td></tr><tr><td><b>4</b></td><td>Sector Problems (Internal)</td><td>Legacy manual ops, target-driven lending, weak MIS &amp; fraud risk</td></tr><tr><td><b>5</b></td><td>Sector Solutions</td><td>Real-time CIB, quality KPIs, consolidation, literacy, digital rails</td></tr><tr><td><b>6</b></td><td>GBLBSL Positioning</td><td>Strengths (national footprint, Grameen legacy) &amp; turnaround focus</td></tr><tr><td><b>7</b></td><td>Strategy Pillar 1 &amp; 3</td><td>Portfolio quality, recovery + low-cost member deposit mobilization</td></tr><tr><td><b>8</b></td><td>Strategy Pillar 2 (IT/AI)</td><td>Field tablets, QR/ConnectIPS, EOD speed, AI EWS &amp; audit</td></tr><tr><td><b>9</b></td><td>Strategy Pillar 4 (Risk/Gov)</td><td>Cybersecurity, DR/BCP, NRB compliance &amp; staff upskilling</td></tr><tr><td><b>10</b></td><td>12-Month Roadmap &amp; KPIs</td><td>Phased execution (0–90d, 3–6m, 6–12m) &amp; measurable targets</td></tr></table>",
+   "keyPoints": [
+    "Exactly 10 slides: 1 Intro + 4 Sector + 4 GBLBSL Strategy + 1 Roadmap",
+    "Keep slides visual (max 4–5 bullets or 1 chart per slide)",
+    "End with concrete 90-day / 6-month / 12-month measurable KPIs"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What are the two mandatory subjects in Presentation Subject Compulsory.pdf?",
+   "back": "1) Major problems &amp; challenges facing Nepal's microfinance sector. 2) Institutional development strategy for Grameen Bikas Laghubitta (max 10 slides)."
+  },
+  {
+   "id": "f2",
+   "front": "Maximum slide limit for the Compulsory Presentation?",
+   "back": "<b>10 PowerPoint slides</b> maximum."
+  },
+  {
+   "id": "f3",
+   "front": "What is the #1 asset-quality problem in Nepal's MFI sector?",
+   "back": "<b>Multiple borrowing / over-indebtedness</b> and loan cycling across overlapping MFIs, driving NPLs up."
+  },
+  {
+   "id": "f4",
+   "front": "Explain the MFI financial margin squeeze in Nepal.",
+   "back": "<b>15% lending rate cap</b> vs high wholesale cost of funds + high manual rural operating costs + rising NPL provisions."
+  },
+  {
+   "id": "f5",
+   "front": "Why did borrower agitation / trust erosion happen?",
+   "back": "Over-lending beyond cash flow, weak financial literacy, economic shocks, and lack of transparent real-time receipts/passbooks."
+  },
+  {
+   "id": "f6",
+   "front": "How does growing member savings help GBLBSL's strategy?",
+   "back": "Voluntary/member deposits are cheaper and more stable than commercial bank wholesale loans — directly lowering Cost of Funds."
+  },
+  {
+   "id": "f7",
+   "front": "Name the 4 Strategic Pillars for GBLBSL's institutional development.",
+   "back": "1. Asset Quality &amp; Recovery · 2. Digital &amp; AI Operational Efficiency · 3. Member-Centric Products &amp; Savings · 4. Governance, Cyber &amp; Talent."
+  },
+  {
+   "id": "f8",
+   "front": "How should MFI Field Officer incentives change?",
+   "back": "Shift from raw loan disbursement volume targets to <b>portfolio quality (PAR)</b>, member retention and productive impact."
+  },
+  {
+   "id": "f9",
+   "front": "Why is GBLBSL's background important in your presentation?",
+   "back": "Formed by merging 5 regional Grameen Bikas Banks — huge national footprint and legacy trust that modernization can turn into scale advantage."
+  },
+  {
+   "id": "f10",
+   "front": "How do you link IT/AI naturally inside GBLBSL's institutional strategy?",
+   "back": "As the core execution engine that cuts unit operating cost inside the 15% cap, catches PAR early via EWS, and prevents fraud via CIB + audit AI."
+  },
+  {
+   "id": "f11",
+   "front": "How does an IT Manager help solve borrower trust issues?",
+   "back": "Instant Nepali SMS receipts on every payment, transparent digital passbook balances and digital grievance tracking."
+  },
+  {
+   "id": "f12",
+   "front": "What belongs on Slide 10 of your deck?",
+   "back": "A phased <b>0–90 day / 6-month / 12-month execution roadmap</b> with clear KPIs (PAR drop, TAT, EOD speed, digital share)."
+  },
+  {
+   "id": "f13",
+   "front": "Why does sector consolidation (mergers) help Nepal's microfinance industry?",
+   "back": "Reduces destructive overlap in the same villages and creates economies of scale for IT, compliance and capital."
+  },
+  {
+   "id": "f14",
+   "front": "What is 'loan cycling'?",
+   "back": "Borrowing from a second or third MFI just to pay installments on an earlier loan instead of funding real business cash flow."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "What is the strict slide limit in Presentation Subject Compulsory.pdf?",
+   "options": [
+    "5 slides",
+    "Maximum 10 PowerPoint slides",
+    "25 slides",
+    "Unlimited slides"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – the guideline explicitly states Maximum 10 PowerPoint slides.",
+    "",
+    ""
+   ],
+   "explain": "Respecting the 10-slide cap shows executive discipline and preparation."
+  },
+  {
+   "id": "q2",
+   "q": "Which combination best explains the current profit squeeze across Nepali MFIs?",
+   "options": [
+    "15% lending rate cap + expensive wholesale funds + high manual operating cost + rising NPL provisions",
+    "Too much cheap equity",
+    "Borrowers refusing to use cash",
+    "Zero competition in the Terai"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – capped yield against rising funding, operating and provisioning costs squeezes net spread.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Cutting operating cost and NPLs is essential when lending rates are capped."
+  },
+  {
+   "id": "q3",
+   "q": "What primarily drove borrower over-indebtedness in Nepal's microfinance sector?",
+   "options": [
+    "Too many ATMs",
+    "Unchecked multiple borrowing across overlapping MFIs + target-chasing instead of cash-flow underwriting",
+    "Reducing balance interest",
+    "Offline tablets"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – weak cross-MFI debt checks allowed loan cycling.",
+    "",
+    ""
+   ],
+   "explain": "Real-time CIB enforcement and cash-flow appraisal address the root cause."
+  },
+  {
+   "id": "q4",
+   "q": "Why should GBLBSL grow voluntary member savings as part of its institutional strategy?",
+   "options": [
+    "Because member savings are a cheaper, stabler funding source than costly commercial bank wholesale loans",
+    "To increase paper printing",
+    "To eliminate branches",
+    "To increase NPLs"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – shifting funding mix toward member deposits lowers Cost of Funds.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Lower cost of funds directly widens net interest spread under the 15% cap."
+  },
+  {
+   "id": "q5",
+   "q": "Which incentive shift improves long-term portfolio quality in an MFI?",
+   "options": [
+    "Paying bonuses purely on number of loans disbursed",
+    "Tying staff KPIs to PAR quality, recovery discipline, retention and member graduation",
+    "Removing all KYC checks",
+    "Hiding overdue reports from branches"
+   ],
+   "answer": 1,
+   "why": [
+    "Volume-only incentives caused over-lending.",
+    "Correct – quality-linked incentives align staff with healthy repayments.",
+    "",
+    ""
+   ],
+   "explain": "What gets rewarded gets done: incentivize asset quality, not reckless growth."
+  },
+  {
+   "id": "q6",
+   "q": "How does IT directly help repair member trust after microfinance protests?",
+   "options": [
+    "Turning off all notifications",
+    "Sending instant Nepali SMS receipts for every collection/balance and offering transparent digital passbooks & grievance tracking",
+    "Charging higher hidden fees",
+    "Switching back to handwritten scraps"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – real-time transparency removes suspicion and empowers members.",
+    "",
+    ""
+   ],
+   "explain": "Instant receipts and clear reducing-balance schedules build trust."
+  },
+  {
+   "id": "q7",
+   "q": "In your 10-slide presentation, how should you position IT and AI?",
+   "options": [
+    "As a separate gadget wishlist unrelated to business",
+    "As the strategic enabler driving GBLBSL's operational efficiency, cost reduction, fraud control and NPL early warning",
+    "Only mention brand names of laptops",
+    "Skip IT completely"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – connect technology directly to GBLBSL's institutional turnaround.",
+    "",
+    ""
+   ],
+   "explain": "Boards fund IT when it is framed around business outcomes: cost, risk and growth."
+  },
+  {
+   "id": "q8",
+   "q": "What is a major advantage GBLBSL already has over smaller regional MFIs?",
+   "options": [
+    "No branches outside one town",
+    "A strong nationwide footprint and trusted Grameen heritage across Nepal (formed from 5 regional Grameen Bikas Banks)",
+    "Zero regulatory oversight",
+    "No need for a CBS"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – national scale + Grameen brand trust give huge economies of scale once modernized.",
+    "",
+    ""
+   ],
+   "explain": "Strategy should always build on the institution's real strengths."
+  },
+  {
+   "id": "q9",
+   "q": "Which sector-level reform helps stop destructive village-level MFI overlap?",
+   "options": [
+    "Strict CIB debt limits + institutional consolidation/mergers + shared credit discipline",
+    "Removing NRB supervision",
+    "Banning digital payments",
+    "Doubling interest rates to 35%"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – enforcing borrower debt ceilings and consolidating fragmented players stabilizes the sector.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Systemic over-indebtedness requires sector-wide CIB discipline and healthier market structure."
+  },
+  {
+   "id": "q10",
+   "q": "What makes Slide 10 of a strategy deck most persuasive to an executive panel?",
+   "options": [
+    "A wall of 200 words of small text",
+    "A clear phased roadmap (0–90 days, 6 months, 12 months) with measurable KPIs",
+    "Only a 'Thank You' meme",
+    "Unrelated stock photos"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – concrete timelines and KPIs show you think like a Senior Manager who executes.",
+    "",
+    ""
+   ],
+   "explain": "End with actionable milestones and measurable outcomes."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "Summarize the 4 major problems facing Nepal's microfinance sector today in under 90 seconds (as if presenting Slides 3–4).",
+   "keyPoints": [
+    {
+     "label": "Over-indebtedness / multiple borrowing & NPLs",
+     "keywords": ["over-indebted", "multiple", "loan cycling", "npl", "par"]
+    },
+    {
+     "label": "15% rate cap vs cost of funds (margin squeeze)",
+     "keywords": ["cap", "15%", "cost of funds", "spread", "margin"]
+    },
+    {
+     "label": "Borrower protests / weak financial literacy & trust",
+     "keywords": ["protest", "agitation", "literacy", "trust", "shock"]
+    },
+    {
+     "label": "Manual operations, weak MIS & governance gaps",
+     "keywords": ["manual", "legacy", "mis", "governance", "fraud"]
+    }
+   ],
+   "modelAnswer": "Nepal's microfinance sector faces four interconnected challenges. First, fierce overlap caused multiple borrowing and loan cycling, driving NPLs and provisions sharply up. Second, the 15% interest cap collides with high wholesale funding costs and high manual field expenses, squeezing margins. Third, low financial literacy, external shocks and opaque paper records triggered borrower agitation and eroded trust. Fourth, legacy manual processes delay MIS visibility and leave gaps in fraud and cyber governance."
+  },
+  {
+   "id": "ex2",
+   "prompt": "Outline your institutional development strategy for Grameen Bikas Laghubitta Bittiya Sanstha Ltd. (GBLBSL).",
+   "keyPoints": [
+    {
+     "label": "Asset quality & CIB / recovery discipline",
+     "keywords": ["quality", "cib", "recovery", "npl", "par", "underwrit"]
+    },
+    {
+     "label": "Digital & AI operational efficiency (lower cost)",
+     "keywords": ["digital", "tablet", "efficiency", "ai", "cbs", "cost"]
+    },
+    {
+     "label": "Member savings & product value (lower cost of funds)",
+     "keywords": ["saving", "deposit", "member", "literacy", "product"]
+    },
+    {
+     "label": "Governance, cybersecurity & staff capability",
+     "keywords": ["governance", "cyber", "risk", "staff", "train"]
+    }
+   ],
+   "modelAnswer": "GBLBSL already has national scale and deep Grameen heritage. To turn that into sustainable leadership, I propose four pillars: (1) Restore asset quality with strict CIB + cash-flow appraisal, quality-linked staff KPIs and early-warning recovery; (2) Cut unit operating cost inside the 15% cap via offline field tablets, QR/ConnectIPS repayments, fast CBS EOD and AI anomaly/EWS analytics; (3) Grow low-cost voluntary member savings and instant Nepali SMS transparency to cut funding cost and rebuild trust; and (4) Strengthen governance, NRB-compliant cybersecurity/DR and staff capability."
+  },
+  {
+   "id": "ex3",
+   "prompt": "How will you fit both sector problems and GBLBSL strategy cleanly into a maximum 10-slide deck?",
+   "keyPoints": [
+    {
+     "label": "Balanced split (Sector problems/solutions vs GBLBSL strategy)",
+     "keywords": ["sector", "strategy", "split", "4", "slide"]
+    },
+    {
+     "label": "Clear 90-day / 6m / 12m roadmap & KPIs at end",
+     "keywords": ["roadmap", "kpi", "90", "phase", "metric"]
+    },
+    {
+     "label": "Visual, concise slides (no text walls)",
+     "keywords": ["concise", "bullet", "visual", "chart", "10"]
+    }
+   ],
+   "modelAnswer": "I structure all 10 slides cleanly: Slide 1 Title; Slide 2 Nepal MFI Context; Slides 3–4 External & Internal Sector Challenges; Slide 5 Sector Solutions; Slide 6 GBLBSL Strengths & Turnaround Focus; Slides 7–9 GBLBSL's Four Strategic Pillars (Asset Quality & Funding, Digital/AI Efficiency, Governance & Cyber Resilience); and Slide 10 a concrete 90-day / 6-month / 12-month execution roadmap with measurable KPIs. Every slide uses short headlines and clear visuals so I speak the insights naturally in 10 minutes."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "The 10-slide boardroom challenge",
+   "tagline": "You are drafting your Compulsory Presentation for Butwal — trim bloat and nail the executive narrative.",
+   "steps": [
+    {
+     "from": "Your first draft check",
+     "text": "You put together 14 slides with paragraphs of copied paragraphs about microfinance history from 1976. Then you re-read <code>Presentation Subject Compulsory.pdf</code>: <b>Maximum 10 PowerPoint slides</b>.",
+     "ask": "What do you cut first?",
+     "choices": [
+      {
+       "t": "Cut textbook history; use 4 tight slides for Nepal MFI problems & solutions, 4 for GBLBSL's institutional strategy, plus Title and KPI Roadmap (10 total)",
+       "ok": true,
+       "r": "Panelists already know what microfinance is — spend every slide on Nepal's current problems and actionable GBLBSL strategy."
+      },
+      {
+       "t": "Shrink the font to 8pt and cram 14 slides onto 10",
+       "ok": false,
+       "r": "Tiny walls of text lose the room instantly."
+      },
+      {
+       "t": "Drop GBLBSL strategy and only talk about problems",
+       "ok": false,
+       "r": "Both parts of the brief are compulsory."
+      },
+      {
+       "t": "Keep 14 slides and hope they don't count",
+       "ok": false,
+       "r": "Violating a 1-page guideline shows poor attention to detail."
+      }
+     ]
+    },
+    {
+     "from": "Panelist asks mid-deck",
+     "text": "\"We agree over-indebtedness and the 15% rate cap are huge sector issues. Specifically for <b>GBLBSL</b>, how does your strategy turn our large branch network into an advantage?\"",
+     "ask": "Give the sharpest answer.",
+     "choices": [
+      {
+       "t": "Standardize operations on offline field tablets + centralized CBS/AI EWS and mobilize low-cost member savings — turning our national scale into lower unit cost and faster recovery",
+       "ok": true,
+       "r": "Unifies economics (economies of scale), funding (savings) and technology (tablets + EWS) into one GBLBSL advantage."
+      },
+      {
+       "t": "Close 80% of rural branches tomorrow",
+       "ok": false,
+       "r": "Abandons GBLBSL's core rural mission and member base."
+      },
+      {
+       "t": "Lend double to existing overdue borrowers",
+       "ok": false,
+       "r": "Evergreening bad loans hides NPLs temporarily and creates bigger losses later."
+      },
+      {
+       "t": "Ignore the 15% cap",
+       "ok": false,
+       "r": "Illegal under NRB directives."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Respect the strict 10-slide cap: 4 Sector + 4 GBLBSL Strategy + Intro/Roadmap",
+    "Connect sector challenges directly to GBLBSL's turnaround pillars",
+    "End with concrete timelines and measurable KPIs"
+   ]
+  }
+ ]
+}

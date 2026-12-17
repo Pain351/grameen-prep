@@ -1,0 +1,1119 @@
+{
+ "id": "d1-networking",
+ "title": "Networking basics",
+ "why": "A microfinance runs dozens of branches that must all talk to one core banking system. The network is what connects them – and what attackers try to get into.",
+ "chunks": [
+  {
+   "id": "n1",
+   "title": "What is a network?",
+   "body": "<p>A <b>network</b> is two or more devices connected so they can share data. Each connected device is a <b>node</b> or <b>host</b>.</p><ul><li><b>LAN (Local Area Network)</b> – inside one building, e.g. one branch office.</li><li><b>WAN (Wide Area Network)</b> – connects LANs across distances, e.g. all branches to head office.</li><li><b>Internet</b> – the global network of networks.</li></ul><p>Devices connect by <b>cable</b> (Ethernet – fast, stable) or <b>wireless</b> (Wi-Fi – convenient, easier to attack if badly secured).</p>",
+   "analogy": "A LAN is the roads inside one town. A WAN is the highway linking towns. The internet is the whole world's road system.",
+   "bank": "Each branch has its own LAN. The WAN links every branch to the head office in Butwal where the core banking server lives.",
+   "keyPoints": [
+    "LAN = one site, WAN = many sites, Internet = global",
+    "Wired is faster and safer than Wi-Fi"
+   ]
+  },
+  {
+   "id": "n2",
+   "title": "The devices: switch, router, firewall",
+   "body": "<table><tr><th>Device</th><th>Job</th><th>Works with</th></tr><tr><td><b>NIC</b> (network card)</td><td>Connects one computer to the network</td><td>MAC address</td></tr><tr><td><b>Switch</b></td><td>Connects devices <i>inside</i> a LAN</td><td>MAC addresses</td></tr><tr><td><b>Router</b></td><td>Connects <i>different networks</i> and picks the path between them</td><td>IP addresses</td></tr><tr><td><b>Firewall</b></td><td>Allows or blocks traffic by rules</td><td>IPs, ports</td></tr><tr><td><b>Access point</b></td><td>Provides Wi-Fi</td><td></td></tr><tr><td><b>Modem / ISP link</b></td><td>Connects to the Internet Service Provider</td><td></td></tr></table>",
+   "analogy": "The switch is the receptionist delivering mail to desks inside one office. The router is the post office sending mail between cities. The firewall is the security guard at the gate checking who gets in.",
+   "bank": "Branch PCs plug into a switch → the router sends traffic to head office → a firewall sits at every entry point.",
+   "keyPoints": [
+    "Switch = inside the LAN (MAC)",
+    "Router = between networks (IP)",
+    "Firewall = rules on what's allowed"
+   ]
+  },
+  {
+   "id": "n3",
+   "title": "Addresses: MAC and IP",
+   "body": "<p>Every device has two kinds of address:</p><ul><li><b>MAC address</b> – set by the manufacturer of the network card, e.g. <code>3C:52:82:1A:9F:04</code>. Used inside a LAN. Like a citizenship number – but it <i>can</i> be spoofed by attackers, and phones often randomize it on Wi-Fi for privacy, so never trust a MAC alone for security.</li><li><b>IP address</b> – assigned by the network, e.g. <code>192.168.1.25</code>. Used to route between networks. Like a postal address – it changes when you move.</li></ul><p><b>IPv4</b> is 4 numbers from 0–255 (32 bits) – about 4.3 billion addresses, not enough for the world. <b>IPv6</b> is much longer (128 bits), e.g. <code>2001:db8::1</code>.</p><p><b>Private IPs</b> are used inside organisations and are not reachable from the internet:</p><ul><li><code>10.x.x.x</code></li><li><code>172.16.x.x – 172.31.x.x</code></li><li><code>192.168.x.x</code></li></ul><p><b>NAT</b> lets many private IPs share one <b>public IP</b> to reach the internet.</p>",
+   "keyPoints": [
+    "MAC = fixed hardware address, IP = network address",
+    "IPv4 = 4 numbers 0–255; IPv6 is longer",
+    "Private ranges: 10.x, 172.16–31.x, 192.168.x",
+    "NAT shares one public IP"
+   ]
+  },
+  {
+   "id": "n4",
+   "title": "Subnet, gateway and DHCP",
+   "body": "<p>A <b>subnet</b> is a slice of a network. The <b>subnet mask</b> says which part of the IP is the network and which part is the device.</p><p>The most common mask is <code>255.255.255.0</code>, also written <code>/24</code>: the first three numbers are the network, the last is the device. So <code>192.168.1.1</code> to <code>192.168.1.254</code> are all on the same LAN – 254 usable addresses.</p><p>The <b>default gateway</b> is the router's IP – where a device sends anything meant for another network.</p><p><b>DHCP</b> hands out IP addresses automatically when a device joins, so nobody types them in by hand.</p>",
+   "analogy": "Subnet = a street. Gateway = the street's exit to the main road. DHCP = the municipality giving each new house a number.",
+   "bank": "A neat design gives each branch its own subnet, e.g. Butwal 10.1.1.0/24, Pokhara 10.1.2.0/24 – easy to see where traffic comes from and to apply firewall rules per branch.",
+   "keyPoints": [
+    "/24 = 255.255.255.0 = 254 devices",
+    "Gateway = router's address",
+    "DHCP assigns IPs automatically"
+   ]
+  },
+  {
+   "id": "n5",
+   "title": "DNS – the internet's phonebook",
+   "body": "<p>Humans remember names (<code>gblbs.com.np</code>); computers need IP addresses. <b>DNS (Domain Name System)</b> translates names to IPs.</p><ul><li>You type a website name.</li><li>Your computer asks a <b>DNS resolver</b> (usually your ISP's or a public one).</li><li>The resolver finds the IP and replies.</li><li>Your browser connects to that IP.</li></ul><p>DNS uses port <b>53</b>. If DNS fails, the internet seems \"down\" even though the connection works.</p><p>Attackers can abuse DNS: <b>DNS spoofing</b> sends you to a fake site; <b>look-alike domains</b> (e.g. <code>gb1bs.com.np</code>) are used in phishing.</p>",
+   "analogy": "DNS is your phone's contact list: you tap a name, the phone dials the number.",
+   "keyPoints": [
+    "DNS turns names into IP addresses",
+    "Port 53",
+    "Fake domains are a phishing trick"
+   ]
+  },
+  {
+   "id": "n6",
+   "title": "TCP, UDP and ports",
+   "body": "<p>Data travels in small pieces called <b>packets</b>. Two main ways to send them:</p><table><tr><th>TCP</th><th>UDP</th></tr><tr><td>Reliable – checks every packet arrives, in order</td><td>Fast – no checking</td></tr><tr><td>Starts with a <b>3-way handshake</b>: SYN → SYN-ACK → ACK</td><td>No handshake</td></tr><tr><td>Web, email, banking transactions</td><td>Video calls, streaming, DNS lookups</td></tr></table><p>A <b>port</b> number says which service on a computer the data is for. An IP is the building; the port is the room number.</p><table><tr><th>Port</th><th>Service</th></tr><tr><td>80</td><td>HTTP (web, not encrypted)</td></tr><tr><td>443</td><td>HTTPS (web, encrypted)</td></tr><tr><td>22</td><td>SSH (secure remote login to servers)</td></tr><tr><td>53</td><td>DNS</td></tr><tr><td>25 / 587</td><td>Email sending (SMTP)</td></tr><tr><td>3389</td><td>RDP (Windows remote desktop – never expose to the internet)</td></tr><tr><td>21</td><td>FTP (old file transfer, not encrypted)</td></tr></table>",
+   "analogy": "TCP is registered post with delivery confirmation. UDP is shouting across a room – fast, but you don't check if they heard.",
+   "bank": "Firewall rules are mostly about ports: e.g. allow 443 to the mobile banking server from the internet, block 3389 and 22 from outside.",
+   "keyPoints": [
+    "TCP = reliable (handshake), UDP = fast",
+    "IP = building, port = room",
+    "80 HTTP, 443 HTTPS, 22 SSH, 53 DNS, 3389 RDP"
+   ]
+  },
+  {
+   "id": "n7",
+   "title": "The OSI and TCP/IP models",
+   "body": "<p>Networking is split into <b>layers</b>, each with one job. The <b>OSI model</b> has 7:</p><table><tr><th>#</th><th>Layer</th><th>Example</th></tr><tr><td>7</td><td>Application</td><td>HTTP, DNS, email</td></tr><tr><td>6</td><td>Presentation</td><td>Encryption, data format</td></tr><tr><td>5</td><td>Session</td><td>Keeping a conversation open</td></tr><tr><td>4</td><td>Transport</td><td>TCP, UDP, ports</td></tr><tr><td>3</td><td>Network</td><td>IP addresses, routers</td></tr><tr><td>2</td><td>Data Link</td><td>MAC addresses, switches</td></tr><tr><td>1</td><td>Physical</td><td>Cables, Wi-Fi signals</td></tr></table><p>Memory trick (1 → 7): <b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way.</p><p>The real internet uses the simpler <b>TCP/IP model</b> with 4 layers: <b>Link</b> (1–2), <b>Internet</b> (3), <b>Transport</b> (4), <b>Application</b> (5–7).</p><p>Each layer wraps the data in its own header on the way out (<b>encapsulation</b>) and unwraps it on the way in.</p>",
+   "analogy": "Sending a letter: you write it (application), put it in an envelope with an address (network), the post office sorts it (transport/network), the truck carries it (physical).",
+   "keyPoints": [
+    "OSI = 7 layers; TCP/IP = 4",
+    "Please Do Not Throw Sausage Pizza Away",
+    "Switch = layer 2, Router = layer 3, TCP/UDP = layer 4"
+   ]
+  },
+  {
+   "id": "n8",
+   "title": "HTTP, HTTPS and TLS",
+   "body": "<p><b>HTTP</b> is how browsers and apps talk to web servers: the client sends a <b>request</b>, the server sends a <b>response</b>.</p><ul><li>Common methods: <b>GET</b> (read data), <b>POST</b> (send data, e.g. a login form).</li><li>Status codes: <b>200</b> OK, <b>301</b> moved, <b>403</b> forbidden, <b>404</b> not found, <b>500</b> server error.</li></ul><p><b>HTTPS</b> = HTTP + <b>TLS</b> encryption. TLS:</p><ul><li><b>Encrypts</b> the data so nobody in between can read it</li><li>Proves the server's identity with a <b>certificate</b> (the padlock in the browser)</li><li>Detects if data was <b>tampered</b> with</li></ul><p>Mobile banking apps talk to the bank's servers through <b>APIs</b> over HTTPS – the same request/response idea, returning data (often JSON) instead of web pages.</p>",
+   "bank": "Every customer-facing system – website, mobile app, payment APIs – must use HTTPS with valid certificates. Plain HTTP on a login page is a serious finding in a security audit.",
+   "keyPoints": [
+    "Request → response; GET reads, POST sends",
+    "HTTPS = HTTP + TLS: encryption, identity, integrity",
+    "Apps use APIs over HTTPS"
+   ]
+  },
+  {
+   "id": "n9",
+   "title": "How a microfinance's branch network fits together",
+   "body": "<p>A typical design (each institution differs – ask about theirs in the interview):</p><ul><li><b>Branch LAN</b>: PCs, printers, biometric/fingerprint devices → switch → router/firewall.</li><li><b>WAN link</b> to head office: a dedicated leased line or <b>MPLS</b> from an ISP, or a <b>VPN</b> over normal internet.</li><li><b>Backup link</b>: a second ISP or 4G so a branch keeps working if the main link fails (<b>redundancy</b>).</li><li><b>Head office data centre</b>: core banking servers, database, firewalls; replicated to the <b>DR site</b>.</li><li><b>Internet edge</b>: website, mobile banking and payment connections, protected by firewalls and kept separate from internal systems (a <b>DMZ</b>).</li></ul><p>A <b>VPN</b> creates an encrypted tunnel over the public internet, so branch traffic can't be read along the way.</p><p><b>Network segmentation</b>: keep CBS servers, staff PCs, guest Wi-Fi and CCTV on separate subnets/VLANs so one infected device can't reach everything.</p>",
+   "analogy": "VPN = an armoured car driving on a public road. Segmentation = separate locked rooms instead of one open hall.",
+   "keyPoints": [
+    "Branch LAN → WAN (MPLS/VPN) → head office data centre → DR",
+    "Backup links = redundancy",
+    "Segmentation and DMZ limit damage"
+   ]
+  },
+  {
+   "id": "n10",
+   "title": "Try it yourself: 4 commands",
+   "body": "<p>Open <b>Command Prompt</b> on your PC (Windows key → type <code>cmd</code>) and try:</p><table><tr><th>Command</th><th>What it shows</th></tr><tr><td><code>ipconfig</code></td><td>Your IP, subnet mask and default gateway</td></tr><tr><td><code>ping google.com</code></td><td>Whether a host is reachable and how long replies take (ms)</td></tr><tr><td><code>tracert google.com</code></td><td>Every router hop between you and the destination</td></tr><tr><td><code>nslookup gblbs.com.np</code></td><td>DNS: the IP behind a name</td></tr></table><p>Write down your IP and gateway from <code>ipconfig</code>. Is your IP private? Which range? This is exactly how an IT officer starts troubleshooting \"the branch system is down\".</p><p><b>Troubleshooting order</b> (bottom-up, like the OSI model): cable/Wi-Fi → IP address (ipconfig) → reach the gateway (ping) → reach outside (ping 8.8.8.8) → DNS (nslookup) → the application.</p>",
+   "keyPoints": [
+    "ipconfig, ping, tracert, nslookup",
+    "Troubleshoot bottom-up: physical → IP → gateway → internet → DNS → app"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "LAN vs WAN?",
+   "back": "LAN = network in one place (a branch). WAN = connects LANs over distance (all branches to head office)."
+  },
+  {
+   "id": "f2",
+   "front": "What does a switch do?",
+   "back": "Connects devices inside one LAN, using MAC addresses (layer 2)."
+  },
+  {
+   "id": "f3",
+   "front": "What does a router do?",
+   "back": "Connects different networks and chooses the path, using IP addresses (layer 3)."
+  },
+  {
+   "id": "f4",
+   "front": "What does a firewall do?",
+   "back": "Allows or blocks traffic based on rules (IP addresses, ports, applications)."
+  },
+  {
+   "id": "f5",
+   "front": "MAC vs IP address?",
+   "back": "MAC = hardware address set by the manufacturer (can be spoofed). IP = logical address given by the network, used for routing."
+  },
+  {
+   "id": "f6",
+   "front": "The three private IPv4 ranges?",
+   "back": "10.x.x.x · 172.16.x.x–172.31.x.x · 192.168.x.x"
+  },
+  {
+   "id": "f7",
+   "front": "What does NAT do?",
+   "back": "Lets many devices with private IPs share one public IP to reach the internet."
+  },
+  {
+   "id": "f8",
+   "front": "IPv4 vs IPv6 size?",
+   "back": "IPv4 = 32 bits (~4.3 billion addresses). IPv6 = 128 bits (practically unlimited)."
+  },
+  {
+   "id": "f9",
+   "front": "What does /24 (255.255.255.0) mean?",
+   "back": "The first 3 numbers are the network, the last is the device – 254 usable addresses."
+  },
+  {
+   "id": "f10",
+   "front": "What is the default gateway?",
+   "back": "The router's IP – where a device sends traffic meant for other networks."
+  },
+  {
+   "id": "f11",
+   "front": "What does DHCP do?",
+   "back": "Automatically gives devices an IP address, mask, gateway and DNS server."
+  },
+  {
+   "id": "f12",
+   "front": "What does DNS do?",
+   "back": "Translates domain names (gblbs.com.np) into IP addresses. Port 53."
+  },
+  {
+   "id": "f13",
+   "front": "TCP vs UDP?",
+   "back": "TCP: reliable, ordered, 3-way handshake (web, banking). UDP: fast, no guarantee (video, voice, DNS)."
+  },
+  {
+   "id": "f14",
+   "front": "TCP 3-way handshake?",
+   "back": "SYN → SYN-ACK → ACK."
+  },
+  {
+   "id": "f15",
+   "front": "Ports: 80, 443, 22, 53, 3389?",
+   "back": "80 HTTP · 443 HTTPS · 22 SSH · 53 DNS · 3389 RDP."
+  },
+  {
+   "id": "f16",
+   "front": "OSI layers 1→7?",
+   "back": "Physical, Data Link, Network, Transport, Session, Presentation, Application.<br><i>Please Do Not Throw Sausage Pizza Away</i>"
+  },
+  {
+   "id": "f17",
+   "front": "TCP/IP model's 4 layers?",
+   "back": "Link, Internet, Transport, Application."
+  },
+  {
+   "id": "f18",
+   "front": "What three things does TLS (HTTPS) give you?",
+   "back": "Encryption (privacy), authentication (certificate proves the server), integrity (detects tampering)."
+  },
+  {
+   "id": "f19",
+   "front": "HTTP status codes 200, 404, 500?",
+   "back": "200 OK · 404 Not Found · 500 Server Error."
+  },
+  {
+   "id": "f20",
+   "front": "What is a VPN?",
+   "back": "An encrypted tunnel over the public internet, e.g. linking a branch to head office securely."
+  },
+  {
+   "id": "f21",
+   "front": "What is network segmentation?",
+   "back": "Splitting the network into separate zones (subnets/VLANs) so one compromised device can't reach everything."
+  },
+  {
+   "id": "f22",
+   "front": "What is a DMZ?",
+   "back": "A separate zone for internet-facing servers (website, mobile banking API), kept apart from internal systems."
+  },
+  {
+   "id": "f23",
+   "front": "Which command shows your IP and gateway on Windows?",
+   "back": "<code>ipconfig</code>"
+  },
+  {
+   "id": "f24",
+   "front": "Bottom-up troubleshooting order?",
+   "back": "Cable/Wi-Fi → IP (ipconfig) → gateway (ping) → internet (ping 8.8.8.8) → DNS (nslookup) → application."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "Which device connects different networks and forwards traffic based on IP addresses?",
+   "options": [
+    "Switch",
+    "Router",
+    "Access point",
+    "Network card"
+   ],
+   "answer": 1,
+   "why": [
+    "A switch works inside one LAN using MAC addresses.",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Routers work at layer 3 (IP); switches at layer 2 (MAC)."
+  },
+  {
+   "id": "q2",
+   "q": "Which of these is a PRIVATE IP address?",
+   "options": [
+    "8.8.8.8",
+    "192.168.10.5",
+    "103.69.124.10",
+    "1.1.1.1"
+   ],
+   "answer": 1,
+   "why": [
+    "That's a public DNS server.",
+    "Correct – 192.168.x.x is a private range.",
+    "That's a public address.",
+    "That's a public DNS server."
+   ],
+   "explain": "Private ranges: 10.x, 172.16–31.x, 192.168.x."
+  },
+  {
+   "id": "q3",
+   "q": "A user can open websites by IP address but not by name. What is most likely broken?",
+   "options": [
+    "The cable",
+    "DNS",
+    "The monitor",
+    "The CPU"
+   ],
+   "answer": 1,
+   "why": [
+    "If the cable were broken, nothing would work.",
+    "Correct – names aren't being translated to IPs.",
+    "",
+    ""
+   ],
+   "explain": "Connectivity works (IP reachable), so the name lookup (DNS) is the problem."
+  },
+  {
+   "id": "q4",
+   "q": "Which port does HTTPS use by default?",
+   "options": [
+    "80",
+    "22",
+    "443",
+    "3389"
+   ],
+   "answer": 2,
+   "why": [
+    "80 is plain HTTP.",
+    "22 is SSH.",
+    "Correct.",
+    "3389 is RDP."
+   ],
+   "explain": "443 = HTTPS."
+  },
+  {
+   "id": "q5",
+   "q": "What is the correct TCP 3-way handshake?",
+   "options": [
+    "ACK → SYN → FIN",
+    "SYN → SYN-ACK → ACK",
+    "SYN → ACK → SYN",
+    "HELLO → OK → GO"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "The client sends SYN, the server replies SYN-ACK, the client confirms with ACK."
+  },
+  {
+   "id": "q6",
+   "q": "Which is better suited to a live video call?",
+   "options": [
+    "TCP",
+    "UDP",
+    "FTP",
+    "SMTP"
+   ],
+   "answer": 1,
+   "why": [
+    "TCP's retransmissions cause lag in live video.",
+    "Correct – speed matters more than perfect delivery.",
+    "",
+    ""
+   ],
+   "explain": "A few lost video frames are fine; delay is not."
+  },
+  {
+   "id": "q7",
+   "q": "At which OSI layer do routers and IP addresses work?",
+   "options": [
+    "Layer 1 – Physical",
+    "Layer 2 – Data Link",
+    "Layer 3 – Network",
+    "Layer 7 – Application"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "That's switches and MAC addresses.",
+    "Correct.",
+    ""
+   ],
+   "explain": "Layer 3 = Network = IP and routing."
+  },
+  {
+   "id": "q8",
+   "q": "What does a subnet mask of 255.255.255.0 (/24) allow?",
+   "options": [
+    "2 devices",
+    "254 usable devices",
+    "65,534 devices",
+    "Unlimited devices"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "That's /16.",
+    ""
+   ],
+   "explain": "The last number (0–255) minus the network and broadcast addresses = 254."
+  },
+  {
+   "id": "q9",
+   "q": "Which service automatically gives a new laptop its IP address?",
+   "options": [
+    "DNS",
+    "DHCP",
+    "NAT",
+    "TLS"
+   ],
+   "answer": 1,
+   "why": [
+    "DNS translates names.",
+    "Correct.",
+    "NAT shares a public IP.",
+    "TLS encrypts."
+   ],
+   "explain": "DHCP = automatic IP configuration."
+  },
+  {
+   "id": "q10",
+   "q": "Which is NOT something TLS/HTTPS provides?",
+   "options": [
+    "Encryption of data",
+    "Proof of the server's identity",
+    "Detection of tampering",
+    "Protection if the user types their password into a fake site"
+   ],
+   "answer": 3,
+   "why": [
+    "",
+    "",
+    "",
+    "Correct – a phishing site can have its own valid HTTPS certificate."
+   ],
+   "explain": "The padlock means the connection is encrypted – not that the site is honest. Phishing sites often use HTTPS too."
+  },
+  {
+   "id": "q11",
+   "q": "Branches connect to head office over the public internet. What keeps that traffic private?",
+   "options": [
+    "A VPN",
+    "A bigger router",
+    "DHCP",
+    "A switch"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – an encrypted tunnel.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "VPNs encrypt traffic across untrusted networks."
+  },
+  {
+   "id": "q12",
+   "q": "Why put guest Wi-Fi, staff PCs and core banking servers on separate network segments?",
+   "options": [
+    "To make the network faster only",
+    "So one compromised device can't easily reach everything",
+    "Because switches require it",
+    "To save IP addresses"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – segmentation limits the spread of attacks.",
+    "",
+    ""
+   ],
+   "explain": "Segmentation contains incidents like ransomware."
+  },
+  {
+   "id": "q13",
+   "q": "Which port should NEVER be open from the internet to a branch PC?",
+   "options": [
+    "443",
+    "3389 (RDP)",
+    "53 outbound",
+    "None of these matter"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – exposed RDP is a top ransomware entry point.",
+    "",
+    ""
+   ],
+   "explain": "Remote access should go through a VPN, never direct RDP."
+  },
+  {
+   "id": "q14",
+   "q": "A branch says 'the system is down'. What is the best FIRST check?",
+   "options": [
+    "Reinstall Windows",
+    "Check cable/Wi-Fi and run ipconfig",
+    "Call the software vendor",
+    "Replace the server"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – start at the bottom layer.",
+    "",
+    ""
+   ],
+   "explain": "Troubleshoot bottom-up: physical → IP → gateway → internet → DNS → application."
+  },
+  {
+   "id": "q15",
+   "q": "Which command shows every router hop between you and a website?",
+   "options": [
+    "ipconfig",
+    "ping",
+    "tracert",
+    "nslookup"
+   ],
+   "answer": 2,
+   "why": [
+    "Shows your own IP settings.",
+    "Only shows if the host replies.",
+    "Correct.",
+    "Shows the DNS lookup."
+   ],
+   "explain": "tracert (traceroute) lists each hop."
+  },
+  {
+   "id": "q16",
+   "q": "What is the DMZ?",
+   "options": [
+    "A type of cable",
+    "A separate zone for internet-facing servers",
+    "A Wi-Fi password",
+    "A backup tape"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Public-facing systems live in the DMZ so a breach there doesn't reach internal systems directly."
+  }
+ ],
+ "explain": [
+  {
+   "id": "e1",
+   "prompt": "What is the difference between a switch and a router? Use a branch office as your example.",
+   "keyPoints": [
+    {
+     "label": "Switch connects devices in one LAN",
+     "keywords": [
+      "lan",
+      "inside",
+      "same network",
+      "local",
+      "within"
+     ]
+    },
+    {
+     "label": "Switch uses MAC addresses",
+     "keywords": [
+      "mac"
+     ]
+    },
+    {
+     "label": "Router connects different networks",
+     "keywords": [
+      "different network",
+      "between network",
+      "other network",
+      "networks",
+      "wan",
+      "head office"
+     ]
+    },
+    {
+     "label": "Router uses IP addresses",
+     "keywords": [
+      "ip"
+     ]
+    }
+   ],
+   "modelAnswer": "A switch connects devices inside one LAN – in a branch, all the PCs, printers and biometric devices plug into it – and it forwards data using MAC addresses. A router connects different networks: it takes traffic from the branch LAN and sends it across the WAN to the head office network, choosing the path using IP addresses. Switch = inside the branch, router = between the branch and everywhere else."
+  },
+  {
+   "id": "e2",
+   "prompt": "Explain what happens, step by step, when you type gblbs.com.np into a browser.",
+   "keyPoints": [
+    {
+     "label": "DNS lookup of the name",
+     "keywords": [
+      "dns"
+     ]
+    },
+    {
+     "label": "Gets an IP address",
+     "keywords": [
+      "ip"
+     ]
+    },
+    {
+     "label": "TCP connection / handshake",
+     "keywords": [
+      "tcp",
+      "handshake",
+      "syn"
+     ]
+    },
+    {
+     "label": "HTTPS / TLS encryption",
+     "keywords": [
+      "https",
+      "tls",
+      "certificate",
+      "encrypt"
+     ]
+    },
+    {
+     "label": "Request and response",
+     "keywords": [
+      "request",
+      "response",
+      "get"
+     ]
+    }
+   ],
+   "modelAnswer": "The browser asks DNS for the IP address of gblbs.com.np. With the IP, it opens a TCP connection to port 443 using the 3-way handshake (SYN, SYN-ACK, ACK). TLS then sets up encryption and the server proves its identity with a certificate. The browser sends an HTTP GET request through that encrypted connection, and the server replies with the web page, which the browser displays."
+  },
+  {
+   "id": "e3",
+   "prompt": "Describe how a microfinance's branches could be connected to the head office securely and reliably.",
+   "keyPoints": [
+    {
+     "label": "Branch LAN / switch / router",
+     "keywords": [
+      "lan",
+      "switch",
+      "router"
+     ]
+    },
+    {
+     "label": "WAN link: MPLS / leased line / VPN",
+     "keywords": [
+      "mpls",
+      "leased",
+      "vpn",
+      "wan"
+     ]
+    },
+    {
+     "label": "Encryption",
+     "keywords": [
+      "encrypt",
+      "vpn",
+      "tunnel"
+     ]
+    },
+    {
+     "label": "Backup link / redundancy",
+     "keywords": [
+      "backup",
+      "redundan",
+      "second",
+      "4g",
+      "failover"
+     ]
+    },
+    {
+     "label": "Firewall / segmentation",
+     "keywords": [
+      "firewall",
+      "segment",
+      "vlan",
+      "dmz"
+     ]
+    },
+    {
+     "label": "Data centre / DR",
+     "keywords": [
+      "data centre",
+      "data center",
+      "dr",
+      "disaster"
+     ]
+    }
+   ],
+   "modelAnswer": "Each branch has a LAN (PCs → switch → router/firewall). The branch connects to head office over a WAN – a dedicated MPLS/leased line, or a VPN that encrypts traffic over the internet. A second link from another ISP or 4G gives redundancy if the main one fails. At head office, firewalls protect the core banking servers, the network is segmented so staff PCs, guest Wi-Fi and servers are separate, internet-facing systems sit in a DMZ, and everything is replicated to a DR site."
+  },
+  {
+   "id": "e4",
+   "prompt": "A branch manager calls: 'The system is not working.' How would you troubleshoot it?",
+   "keyPoints": [
+    {
+     "label": "Start with physical / cable / Wi-Fi",
+     "keywords": [
+      "cable",
+      "physical",
+      "wifi",
+      "wi-fi",
+      "power",
+      "light"
+     ]
+    },
+    {
+     "label": "Check IP with ipconfig",
+     "keywords": [
+      "ipconfig",
+      "ip address"
+     ]
+    },
+    {
+     "label": "Ping gateway / outside",
+     "keywords": [
+      "ping",
+      "gateway"
+     ]
+    },
+    {
+     "label": "Check DNS",
+     "keywords": [
+      "dns",
+      "nslookup"
+     ]
+    },
+    {
+     "label": "Check the application / other users / server",
+     "keywords": [
+      "application",
+      "other user",
+      "other pc",
+      "server",
+      "cbs",
+      "isp"
+     ]
+    }
+   ],
+   "modelAnswer": "Go bottom-up. First ask: is it one PC or the whole branch? Check cables, Wi-Fi and power, and router/switch lights. Run ipconfig to confirm the PC has a valid IP and gateway. Ping the gateway, then ping head office or 8.8.8.8 to see if the WAN/ISP link is up. Use nslookup to rule out DNS. If the network is fine, check the application itself or the CBS server, and whether other branches have the same problem."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "Butwal branch is offline",
+   "tagline": "A whole branch can't reach the core banking system. Find out why, layer by layer.",
+   "steps": [
+    {
+     "from": "Branch manager",
+     "text": "\"Nothing is working! We can't open the core banking system.\"",
+     "ask": "What's your first question?",
+     "choices": [
+      {
+       "t": "Is it one computer, or every computer in the branch?",
+       "ok": true,
+       "r": "One PC = probably that PC. Every PC = the shared network (switch, router, WAN link). This one question halves the search."
+      },
+      {
+       "t": "Have you tried reinstalling the CBS software?",
+       "ok": false,
+       "r": "Way too early – you don't even know where the problem is yet."
+      },
+      {
+       "t": "Let me restart the core banking server",
+       "ok": false,
+       "r": "Other branches are working fine. Restarting the server would knock them all offline."
+      },
+      {
+       "t": "Call the software vendor",
+       "ok": false,
+       "r": "Do the basic checks first – it's usually something simpler."
+      }
+     ]
+    },
+    {
+     "from": "Branch manager",
+     "text": "\"All of them.\" You ask the teller to run <code>ipconfig</code>:",
+     "terminal": "Ethernet adapter: IPv4 Address . . . : 169.254.37.112 Subnet Mask . . . : 255.255.0.0 Default Gateway . :",
+     "ask": "What does 169.254.x.x tell you?",
+     "choices": [
+      {
+       "t": "The PC couldn't get an address from DHCP, so it gave itself one – it isn't really connected to the network",
+       "ok": true,
+       "r": "169.254.x.x is APIPA – Windows' 'I got no DHCP answer' address. No gateway either. Something between the PCs and the DHCP server is down."
+      },
+      {
+       "t": "It's a normal private address – the network is fine",
+       "ok": false,
+       "r": "The private ranges are 10.x, 172.16–31.x and 192.168.x. 169.254 means DHCP failed, and the gateway is empty."
+      },
+      {
+       "t": "DNS is broken",
+       "ok": false,
+       "r": "DNS comes later. This PC doesn't even have a valid IP yet."
+      },
+      {
+       "t": "The PC has a virus",
+       "ok": false,
+       "r": "Possible in theory, but this symptom points straight at DHCP / the local network."
+      }
+     ]
+    },
+    {
+     "from": "Branch manager",
+     "text": "\"I'm looking at the network box in the cabinet… all its lights are OFF. The cleaner unplugged a power strip this morning.\"",
+     "ask": "What do you do?",
+     "choices": [
+      {
+       "t": "Plug the switch back in, wait a minute, then renew the IP (ipconfig /renew or restart the PCs)",
+       "ok": true,
+       "r": "The switch powers back up, the PCs reach DHCP again and get proper addresses. Physical layer first – always."
+      },
+      {
+       "t": "Order a new switch",
+       "ok": false,
+       "r": "It's not broken – it has no power!"
+      },
+      {
+       "t": "Reinstall Windows on every PC",
+       "ok": false,
+       "r": "The PCs are fine. The switch they plug into was off."
+      },
+      {
+       "t": "Change all the IP addresses by hand",
+       "ok": false,
+       "r": "DHCP will do it automatically once the switch is back."
+      }
+     ]
+    },
+    {
+     "from": "Branch manager",
+     "text": "\"The lights are on! But CBS still won't open.\" New test results:",
+     "terminal": "IPv4 Address . . . : 10.1.5.23\nDefault Gateway . : 10.1.5.1 > ping 10.1.5.1 Reply from 10.1.5.1: time=1ms\n> ping 10.0.0.10 Request timed out. (head office CBS)",
+     "ask": "Where is the problem now?",
+     "choices": [
+      {
+       "t": "The WAN link between the branch router and head office (the ISP line)",
+       "ok": true,
+       "r": "The PC has an IP and reaches the gateway, so the LAN is fine. Traffic dies after the router – on the WAN."
+      },
+      {
+       "t": "The PC's network card",
+       "ok": false,
+       "r": "It got an IP and pings the gateway, so the card works."
+      },
+      {
+       "t": "The switch is still broken",
+       "ok": false,
+       "r": "The gateway ping works, so the switch is passing traffic."
+      },
+      {
+       "t": "The monitor",
+       "ok": false,
+       "r": "No."
+      }
+     ]
+    },
+    {
+     "from": "ISP",
+     "text": "\"There's a fibre cut on the highway. Repair will take about 6 hours.\"",
+     "ask": "How do you keep the branch serving members?",
+     "choices": [
+      {
+       "t": "Fail over to the backup link (second ISP or 4G router) with the VPN, so traffic stays encrypted",
+       "ok": true,
+       "r": "That's why branches have redundant links. The VPN keeps the traffic encrypted over the backup path."
+      },
+      {
+       "t": "Close the branch for 6 hours",
+       "ok": false,
+       "r": "Members are waiting – this is what the backup link is for."
+      },
+      {
+       "t": "Connect the teller PC to someone's mobile hotspot directly, without the VPN",
+       "ok": false,
+       "r": "This exposes banking traffic on an untrusted network and bypasses security. Never."
+      },
+      {
+       "t": "Keep calling the ISP every 10 minutes",
+       "ok": false,
+       "r": "Escalate with the ISP, yes – but restore service with the backup link first."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Ask 'one PC or all?' first",
+    "169.254.x.x = DHCP failed (APIPA)",
+    "Gateway pings but head office doesn't → the WAN",
+    "Troubleshoot bottom-up: power/cable → IP → gateway → WAN → app",
+    "Backup links + VPN = continuity without losing security"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "\"The internet is down\" (it isn't)",
+   "tagline": "Staff can't open websites – but is the internet really down?",
+   "steps": [
+    {
+     "from": "HR officer",
+     "text": "\"The internet is down! gblbs.com.np and Gmail won't open.\" You run a quick test:",
+     "terminal": "> ping 8.8.8.8\nReply from 8.8.8.8: time=24ms\nReply from 8.8.8.8: time=23ms",
+     "ask": "What does this tell you?",
+     "choices": [
+      {
+       "t": "The internet connection works – reaching by IP is fine, so name lookup (DNS) is the likely problem",
+       "ok": true,
+       "r": "8.8.8.8 replies, so routing and the internet link work. Names aren't being turned into IPs."
+      },
+      {
+       "t": "The internet is definitely down",
+       "ok": false,
+       "r": "If it were down, 8.8.8.8 wouldn't reply."
+      },
+      {
+       "t": "The PC has no IP address",
+       "ok": false,
+       "r": "It does – it can ping the internet."
+      },
+      {
+       "t": "The website was hacked",
+       "ok": false,
+       "r": "Gmail failing at the same time points at something on your side, not one website."
+      }
+     ]
+    },
+    {
+     "text": "You want to confirm it's DNS.",
+     "ask": "Which command?",
+     "choices": [
+      {
+       "t": "nslookup gblbs.com.np",
+       "ok": true,
+       "r": "nslookup asks the DNS server directly to translate the name."
+      },
+      {
+       "t": "tracert 8.8.8.8",
+       "ok": false,
+       "r": "That shows the route to an IP, which already works."
+      },
+      {
+       "t": "ipconfig",
+       "ok": false,
+       "r": "Useful for seeing which DNS server is set, but it doesn't test the lookup."
+      },
+      {
+       "t": "ping localhost",
+       "ok": false,
+       "r": "That only tests the PC's own network stack."
+      }
+     ]
+    },
+    {
+     "text": "Results:",
+     "terminal": "> nslookup gblbs.com.np\nServer: 10.0.0.5 (office DNS)\n*** Request timed out > nslookup gblbs.com.np 8.8.8.8\nName: gblbs.com.np\nAddress: (resolves fine)",
+     "ask": "What's the fix?",
+     "choices": [
+      {
+       "t": "Fix or restart the office DNS server (10.0.0.5), and check DHCP is handing out a working DNS address",
+       "ok": true,
+       "r": "Public DNS answers but the office DNS doesn't – the internal DNS server is the problem."
+      },
+      {
+       "t": "Call the ISP to fix the internet",
+       "ok": false,
+       "r": "The internet is fine. Your own DNS server is failing."
+      },
+      {
+       "t": "Tell staff to type IP addresses instead of names",
+       "ok": false,
+       "r": "That isn't a fix, and modern websites often don't even work by IP."
+      },
+      {
+       "t": "Reinstall the browsers",
+       "ok": false,
+       "r": "The browsers are fine – the name lookup fails before they connect."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Ping an IP (8.8.8.8) to separate 'no internet' from 'no DNS'",
+    "nslookup tests DNS directly",
+    "Compare your DNS server with a public one to find the culprit"
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "The security audit",
+   "tagline": "An auditor found holes in the network. Close them before attackers find them.",
+   "steps": [
+    {
+     "from": "IS auditor",
+     "text": "\"Port <b>3389</b> on a branch PC is open to the whole internet.\"",
+     "ask": "Why is this serious?",
+     "choices": [
+      {
+       "t": "3389 is Remote Desktop (RDP) – attackers scan for it, guess passwords and use it to deploy ransomware",
+       "ok": true,
+       "r": "Exposed RDP is one of the most common ways ransomware gets into organisations."
+      },
+      {
+       "t": "It isn't serious – it's just a number",
+       "ok": false,
+       "r": "Every open port is a door into a service. This one is a remote login door."
+      },
+      {
+       "t": "It only slows down the internet",
+       "ok": false,
+       "r": "The risk is unauthorised access, not speed."
+      },
+      {
+       "t": "It is the HTTPS port",
+       "ok": false,
+       "r": "HTTPS is 443. 3389 is RDP."
+      }
+     ]
+    },
+    {
+     "text": "IT staff do need to support branch PCs remotely.",
+     "ask": "What's the right fix?",
+     "choices": [
+      {
+       "t": "Block 3389 from the internet; staff connect through a VPN with multi-factor authentication, then use remote tools",
+       "ok": true,
+       "r": "Remote access stays possible, but only for authenticated staff inside an encrypted tunnel."
+      },
+      {
+       "t": "Move RDP to port 3390 so attackers can't find it",
+       "ok": false,
+       "r": "'Security through obscurity' – scanners find services on any port within minutes."
+      },
+      {
+       "t": "Leave it open but use a long password",
+       "ok": false,
+       "r": "Better than nothing, but still exposed to attacks and new vulnerabilities. Close it."
+      },
+      {
+       "t": "Open even more ports so staff have options",
+       "ok": false,
+       "r": "Every open port is more attack surface."
+      }
+     ]
+    },
+    {
+     "from": "Digital banking team",
+     "text": "\"Our new mobile banking API server must be reachable by customers' phones.\"",
+     "ask": "Which port do you open to the internet?",
+     "choices": [
+      {
+       "t": "443 (HTTPS) only",
+       "ok": true,
+       "r": "The app talks to the API over HTTPS. Allow only what's needed."
+      },
+      {
+       "t": "80 (plain HTTP)",
+       "ok": false,
+       "r": "Unencrypted – passwords and balances could be read in transit."
+      },
+      {
+       "t": "22 (SSH)",
+       "ok": false,
+       "r": "SSH is for administrators logging into servers, never for customers."
+      },
+      {
+       "t": "All ports, to be safe",
+       "ok": false,
+       "r": "That's the opposite of safe."
+      }
+     ]
+    },
+    {
+     "text": "Where should that API server sit in the network?",
+     "ask": "Pick the zone:",
+     "choices": [
+      {
+       "t": "In the DMZ, with a firewall between it and the core banking database",
+       "ok": true,
+       "r": "If the internet-facing server is breached, the attacker still faces another firewall before reaching core systems."
+      },
+      {
+       "t": "On the same network as the core banking database",
+       "ok": false,
+       "r": "A breach of the API server would lead straight to the crown jewels."
+      },
+      {
+       "t": "On the guest Wi-Fi network",
+       "ok": false,
+       "r": "Guest Wi-Fi is the least trusted zone – never put servers there."
+      },
+      {
+       "t": "In a branch office",
+       "ok": false,
+       "r": "Servers belong in the secured data centre, not branches."
+      }
+     ]
+    },
+    {
+     "from": "Customer complaint",
+     "text": "\"I got an SMS with a link to <b>gbIbs-login.com</b>. It has the padlock, so it's safe, right? I entered my PIN.\"",
+     "ask": "What's the truth, and what do you do?",
+     "choices": [
+      {
+       "t": "The padlock only means the connection is encrypted, not that the site is real. It's phishing: block the account's access, reset credentials, report the domain for takedown and warn all customers.",
+       "ok": true,
+       "r": "Phishing sites get HTTPS certificates too. Act fast: protect the customer, take the site down, warn everyone."
+      },
+      {
+       "t": "The padlock means it's our real site, so nothing to worry about",
+       "ok": false,
+       "r": "Look closely: gbIbs (capital i) is not gblbs. Anyone can get a certificate for a look-alike domain."
+      },
+      {
+       "t": "Tell the customer it's their own fault",
+       "ok": false,
+       "r": "The bank must protect the customer and stop the campaign."
+      },
+      {
+       "t": "Shut down the whole mobile banking service permanently",
+       "ok": false,
+       "r": "Disproportionate – contain the incident and warn customers instead."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Port 3389 (RDP) must never face the internet",
+    "Remote access = VPN + MFA",
+    "Open only what's needed: 443 for customer APIs",
+    "Internet-facing servers live in the DMZ",
+    "HTTPS padlock ≠ legitimate site – phishing uses look-alike domains"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "updated": "2026-12-17",
+ "goal": "Get interview-ready for Senior Manager (IT) at Grameen Bikas Laghubitta: IT foundations, microeconomics & microfinance operations, CBS/payments, cybersecurity & AI, Nepal MFI strategy (10-slide compulsory deck) and IT/AI presentation.",
+ "interview": {
+  "dateISO": "2026-12-19T13:15:00+05:45",
+  "label": "Sat 2083/09/04, 1:15 PM, Butwal · Roll 306"
+ },
+ "modules": [
+  {
+   "id": "d1-computers",
+   "day": 1,
+   "title": "How computers work",
+   "file": "d1-computers.json",
+   "summary": "Binary, CPU, memory vs storage, operating systems, databases, clients and servers."
+  },
+  {
+   "id": "d1-networking",
+   "day": 1,
+   "title": "Networking basics",
+   "file": "d1-networking.json",
+   "summary": "LAN/WAN, switches and routers, IP addresses, DNS, ports, TCP/UDP, OSI model, HTTPS, branch networks."
+  },
+  {
+   "id": "d2-microeconomics",
+   "day": 2,
+   "title": "Microeconomics basics",
+   "file": "d2-microeconomics.json",
+   "summary": "Circular flow, scarcity & opportunity cost, supply & demand, elasticity, economies of scale, adverse selection & moral hazard."
+  },
+  {
+   "id": "d2-microfinance",
+   "day": 2,
+   "title": "Microfinance: how it functions & operates",
+   "file": "d2-microfinance.json",
+   "summary": "Funding & spread, debit/credit, flat vs reducing loans, PAR & NPL provisions, group/centre model, KYC/CIB, daily EOD operations."
+  },
+  {
+   "id": "d3-cbs-payments",
+   "day": 3,
+   "title": "Core banking, mobile & digital payments",
+   "file": "d3-cbs-payments.json",
+   "summary": "CBS & Maker–Checker, mobile API gateways, QR/ConnectIPS 3-way reconciliation, DR (RPO/RTO), SDLC/UAT, vendor SLAs, offline tablets."
+  },
+  {
+   "id": "d4-security-ai",
+   "day": 4,
+   "title": "Cybersecurity & AI in finance",
+   "file": "d4-security-ai.json",
+   "summary": "Phishing/ransomware/insider risk, Defense-in-Depth, NRB VAPT & governance, AI early-warning NPL scoring, audit anomaly & data privacy."
+  },
+  {
+   "id": "d5-mfi-strategy",
+   "day": 5,
+   "title": "Nepal MFI challenges & GBLBSL strategy",
+   "file": "d5-mfi-strategy.json",
+   "summary": "Compulsory 10-slide presentation: Nepal MFI sector problems & solutions + 4-pillar institutional development strategy for GBLBSL."
+  },
+  {
+   "id": "d5-interview-pitch",
+   "day": 5,
+   "title": "IT/AI presentation & mock interview",
+   "file": "d5-interview-pitch.json",
+   "summary": "Operational Efficiency, Digitalization, IT/AI 3-horizon roadmap, Board KPI framing, experience bridge & Roll 306 panel Q&A."
+  }
+ ],
+ "planned": []
+}

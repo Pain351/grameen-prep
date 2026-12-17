@@ -1,0 +1,609 @@
+{
+ "id": "d2-microeconomics",
+ "title": "Microeconomics basics",
+ "why": "Microfinance is built on microeconomic realities: scarce household capital, interest as the price of money, economies of scale from IT, and solving asymmetric information in rural credit.",
+ "chunks": [
+  {
+   "id": "e1",
+   "title": "What microeconomics is (and the circular flow)",
+   "body": "<p>Economics splits into two views:</p><ul><li><b>Microeconomics</b> – how <i>individual</i> households, farmers, small shops and single institutions make choices about money, prices and production.</li><li><b>Macroeconomics</b> – the <i>whole economy</i>: national GDP, inflation, unemployment and central bank (Nepal Rastra Bank) policy.</li></ul><p>Inside a local micro-economy, money and value move in a <b>circular flow</b>: households supply labour and savings, local businesses produce goods and pay wages, and financial institutions channel savings into productive loans.</p>",
+   "analogy": "Macroeconomics is looking at a whole forest from a helicopter (rainfall, climate). Microeconomics is studying how one farmer decides what crop to plant, how much fertilizer to buy, and what price to sell at.",
+   "bank": "At Grameen Bikas Laghubitta, every loan funds a micro-enterprise – tailoring, dairy, vegetable farming, small retail. Understanding how a small household business earns cash flow is the heart of credit appraisal.",
+   "keyPoints": [
+    "Micro = individuals, households, firms, local markets",
+    "Macro = whole country (GDP, inflation, central bank)",
+    "Circular flow connects households, businesses and lenders"
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Scarcity, trade-offs and opportunity cost",
+   "body": "<p><b>Scarcity</b> is the starting point of all economics: wants and needs are unlimited, while money, time and resources are limited. Because of scarcity, every choice has a <b>trade-off</b>.</p><p><b>Opportunity cost</b> is the value of the <i>next best alternative you gave up</i> when making a choice. Not just cash spent – what else that money or time could have earned.</p><p>Economists draw this trade-off with a <b>Production Possibility Frontier (PPF)</b>:</p><ul><li><b>On the curve</b> – resources are used efficiently; making more of A means making less of B.</li><li><b>Inside the curve</b> – idle capacity or inefficiency (e.g. manual paper delays).</li><li><b>Shifting the curve outward</b> – better technology, skills or capital lets you produce more of <i>both</i>.</li></ul>",
+   "analogy": "If a member spends Rs. 50,000 buying a sewing machine instead of a dairy buffalo, the opportunity cost isn't Rs. 50,000 – it is the monthly milk income the buffalo would have earned.",
+   "bank": "IT budgets are scarce too. Choosing to build a custom tool in-house costs not just money, but the opportunity cost of the cybersecurity or CBS upgrades your team didn't work on that quarter.",
+   "keyPoints": [
+    "Scarcity forces trade-offs",
+    "Opportunity cost = next best alternative given up",
+    "Technology shifts the frontier outward (more output from same resources)"
+   ]
+  },
+  {
+   "id": "e3",
+   "title": "Supply, demand and market equilibrium",
+   "body": "<p>In any market, buyers and sellers meet through <b>price</b>:</p><ul><li><b>Law of Demand</b> – when price rises, buyers want <i>less</i> (curve slopes down).</li><li><b>Law of Supply</b> – when price rises, sellers offer <i>more</i> (curve slopes up).</li><li><b>Equilibrium (P*, Q*)</b> – the price where quantity demanded equals quantity supplied. Nobody is stuck with unsold goods and no buyer is left empty-handed.</li></ul><p>If price is forced <b>above</b> equilibrium, you get a <b>surplus</b>. If a regulator caps price <b>below</b> equilibrium, you get a <b>shortage</b> (more people want it than sellers can profitably supply).</p><p>In lending, the <b>interest rate is the price of money</b>. When an interest cap sits below what it costs to serve remote borrowers, MFIs can only survive by cutting operating cost per loan – mostly through <b>digitalization</b>.</p>",
+   "analogy": "Tomatoes in Butwal: if Rs. 150/kg, farmers bring heaps and shoppers buy little (surplus). If Rs. 20/kg, shoppers line up and farmers stop bringing them (shortage). At Rs. 60/kg, baskets clear cleanly (equilibrium).",
+   "bank": "Nepal Rastra Bank caps microfinance lending rates (e.g. 15%). If an MFI's cost of funds is 10% and branch operating cost is 7%, lending at 15% loses money – creating a credit shortage in remote hills unless IT lowers the operating cost.",
+   "keyPoints": [
+    "Demand slopes down; supply slopes up",
+    "Equilibrium clears the market (Qd = Qs)",
+    "Price below equilibrium creates a shortage; above creates a surplus"
+   ]
+  },
+  {
+   "id": "e4",
+   "title": "Price elasticity: how sensitive are buyers?",
+   "body": "<p><b>Price elasticity of demand</b> measures how strongly quantity bought reacts when price changes:</p><ul><li><b>Inelastic demand</b> – necessity or few substitutes (rice, medicine, urgent working capital). Even if price rises, people still have to buy almost the same amount.</li><li><b>Elastic demand</b> – non-essential or many close substitutes (brand of tea, competing digital wallets). A small fee hike sends customers straight to a competitor.</li></ul><p>Understanding elasticity drives pricing and revenue: raising fees on an <b>elastic</b> product shrinks total revenue because too many customers leave.</p>",
+   "analogy": "Salt is inelastic: if its price doubles, you still buy roughly the same amount. Movie tickets or a wallet transfer fee are elastic: raise it slightly and people switch immediately.",
+   "bank": "Mobile banking and QR transfer fees are highly elastic – if an MFI charges high transaction fees while competitors offer free QR, members stop using the app. Reliable rural credit access, by contrast, is relatively inelastic – members value timely access far more than a tiny rate difference.",
+   "keyPoints": [
+    "Inelastic = necessity / few substitutes (quantity barely moves)",
+    "Elastic = many substitutes (customers switch fast)",
+    "Total Revenue = Price × Quantity"
+   ]
+  },
+  {
+   "id": "e5",
+   "title": "Marginal thinking, costs and economies of scale",
+   "body": "<p>Good microeconomic decisions happen <b>at the margin</b> – comparing the <i>extra</i> benefit of one more unit against its <i>extra</i> cost:</p><ul><li><b>Fixed costs (FC)</b> – don't change with volume (CBS software licence, head office data centre, branch rent).</li><li><b>Variable / Marginal cost (VC / MC)</b> – cost of serving <i>one more</i> loan or transaction (paper forms, field officer travel, SMS alert).</li><li><b>Break-even point</b> – volume where Total Revenue equals Total Cost.</li></ul><p><b>Economies of scale</b> happen when fixed costs are spread over many more members: cost per member drops sharply as scale grows. That is why technology turns high fixed IT investment into tiny per-loan marginal cost.</p>",
+   "analogy": "Buying a Rs. 500,000 printing press to print 10 flyers costs Rs. 50,000 per flyer. Printing 100,000 flyers drops the cost to Rs. 5 per flyer.",
+   "bank": "Paper passbooks and manual data entry have high marginal cost per member (staff hours + printing + errors). A digital CBS + tablet app has a fixed setup cost, then serves 100,000 extra members at almost zero marginal cost per transaction.",
+   "keyPoints": [
+    "Act while Marginal Benefit ≥ Marginal Cost",
+    "Fixed cost stays flat; variable cost grows with each unit",
+    "Economies of scale: more volume lowers unit cost"
+   ]
+  },
+  {
+   "id": "e6",
+   "title": "Market structures and competition",
+   "body": "<p>Not all markets behave the same. Microeconomics groups them by how many sellers exist and how much <b>pricing power</b> they have:</p><table><tr><th>Structure</th><th>Sellers</th><th>Pricing power</th><th>Example</th></tr><tr><td><b>Perfect competition</b></td><td>Many, identical goods</td><td>None (price taker)</td><td>Local vegetable farmers</td></tr><tr><td><b>Monopolistic competition</b></td><td>Many, differentiated</td><td>Small</td><td>Tailors, tea shops, salons</td></tr><tr><td><b>Oligopoly</b></td><td>A few big players</td><td>High (watch rivals)</td><td>Telecoms (NTC/Ncell), large banks</td></tr><tr><td><b>Monopoly</b></td><td>One seller</td><td>Very high (regulated)</td><td>NEA electricity grid</td></tr></table><p>Where there is strong competition, firms survive by cutting waste and improving customer experience – which is why digital service quality matters among competing MFIs in Nepal.</p>",
+   "analogy": "In a haat bazaar with 30 tomato stalls, one seller can't charge double (perfect competition). If there's only one bridge over a river charging a toll, that's a monopoly.",
+   "bank": "In accessible Terai towns, dozens of MFIs and cooperatives compete (monopolistic competition) – leading to faster digital onboarding and multi-borrowing risk. In remote mountain districts, only one or two branches operate, so NRB regulation protects borrowers.",
+   "keyPoints": [
+    "Perfect competition = many sellers, price takers",
+    "Oligopoly = few large players; Monopoly = single seller",
+    "Competition pushes institutions toward digital efficiency"
+  ]
+  },
+  {
+   "id": "e7",
+   "title": "Market failure: adverse selection and moral hazard",
+   "body": "<p>Why don't traditional commercial banks lend Rs. 30,000 without land collateral to rural women? Because of <b>asymmetric information</b> – the borrower knows more about their honesty and risk than the distant bank does. This causes two classic failures:</p><ul><li><b>Adverse selection</b> (<i>before</i> the loan) – risky borrowers are eager to accept high interest rates because they might not repay anyway, while safe borrowers walk away.</li><li><b>Moral hazard</b> (<i>after</i> the loan) – once money arrives with no collateral at stake, a borrower may divert cash to a wedding or take reckless risks.</li></ul><p><b>How microfinance solves both:</b> small <b>joint-liability groups</b> know their neighbours' character (fixing adverse selection) and watch each other weekly (fixing moral hazard), reinforced by <b>dynamic incentives</b> (repay on time to unlock a larger next loan).</p>",
+   "analogy": "Health insurance without checks: sick people rush to buy it (adverse selection), and insured drivers might drive less carefully (moral hazard).",
+   "bank": "IT strengthens this even further: CIB integration stops hidden multi-borrowing (adverse selection), and SMS alerts + AI early-warning flags on missed weekly payments catch trouble before default (moral hazard).",
+   "keyPoints": [
+    "Asymmetric information = borrower knows more than lender",
+    "Adverse selection = risky borrowers crowd in before the loan",
+    "Moral hazard = risky behaviour after getting the loan",
+    "Group screening + monitoring + CIB solve both"
+   ]
+  },
+  {
+   "id": "e8",
+   "title": "Putting microeconomics to work as IT Manager",
+   "body": "<p>As Senior Manager (IT), every technical proposal you make to the CEO and Board is really a <b>microeconomic argument</b>:</p><ul><li><b>Opportunity cost</b> – what happens if we delay DR or CBS automation? One outage day costs lost interest, branch idle wages and member trust.</li><li><b>Marginal cost</b> – replacing paper field sheets with offline mobile tablets cuts the marginal time and error cost of every single weekly collection.</li><li><b>Economies of scale</b> – centralized CBS + automated SMS + AI credit scoring let the MFI grow from 100,000 to 250,000 members without doubling head-office staff.</li><li><b>Incentives & information</b> – better data and CIB checks reduce adverse selection and NPLs, directly protecting the MFI's narrow interest spread.</li></ul>",
+   "analogy": "Saying 'we need a new server' sounds like an expense. Saying 'automating field sync saves 45 minutes per officer per day across 200 staff – cutting marginal cost per loan by 18%' speaks the Board's language.",
+   "keyPoints": [
+    "Frame IT investments in unit cost, scale and risk reduction",
+    "Digitalization lowers marginal cost and stretches fixed IT assets",
+    "Better information systems shrink adverse selection and moral hazard"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "Microeconomics vs Macroeconomics?",
+   "back": "<b>Micro</b> = choices of individual households, farmers and firms. <b>Macro</b> = the whole economy (GDP, inflation, NRB policy)."
+  },
+  {
+   "id": "f2",
+   "front": "What is opportunity cost?",
+   "back": "The value of the <b>next best alternative</b> given up when you make a choice."
+  },
+  {
+   "id": "f3",
+   "front": "What does a Production Possibility Frontier (PPF) show?",
+   "back": "The trade-off between two outputs with fixed resources. Points inside are inefficient; technology shifts the curve outward."
+  },
+  {
+   "id": "f4",
+   "front": "What is market equilibrium?",
+   "back": "The price where quantity demanded equals quantity supplied (no surplus, no shortage)."
+  },
+  {
+   "id": "f5",
+   "front": "What happens when a price cap is set below market equilibrium?",
+   "back": "A <b>shortage</b> – more people want the good/credit than sellers can profitably supply at that capped price."
+  },
+  {
+   "id": "f6",
+   "front": "Elastic vs Inelastic demand?",
+   "back": "<b>Elastic</b> = quantity changes a lot when price moves (many substitutes). <b>Inelastic</b> = quantity barely changes (necessities)."
+  },
+  {
+   "id": "f7",
+   "front": "Fixed cost vs Variable (Marginal) cost?",
+   "back": "<b>Fixed</b> stays constant regardless of volume (CBS licence, rent). <b>Variable/Marginal</b> increases with each extra loan or transaction."
+  },
+  {
+   "id": "f8",
+   "front": "What are economies of scale?",
+   "back": "Cost per unit falls as volume grows because fixed costs are spread across more customers."
+  },
+  {
+   "id": "f9",
+   "front": "What is marginal thinking?",
+   "back": "Comparing the extra benefit of one more unit (MB) against its extra cost (MC). Continue while MB ≥ MC."
+  },
+  {
+   "id": "f10",
+   "front": "Name the 4 main market structures.",
+   "back": "Perfect competition, Monopolistic competition, Oligopoly, Monopoly."
+  },
+  {
+   "id": "f11",
+   "front": "What is asymmetric information?",
+   "back": "When one side of a transaction (e.g. the borrower) has more information about risk or intent than the other (the lender)."
+  },
+  {
+   "id": "f12",
+   "front": "Adverse selection vs Moral hazard?",
+   "back": "<b>Adverse selection</b> happens <i>before</i> the contract (risky borrowers crowd in). <b>Moral hazard</b> happens <i>after</i> (borrower takes hidden risks)."
+  },
+  {
+   "id": "f13",
+   "front": "How does microfinance solve adverse selection and moral hazard?",
+   "back": "Peer screening in groups (selection), weekly peer monitoring + dynamic loan incentives (moral hazard), backed by CIB data."
+  },
+  {
+   "id": "f14",
+   "front": "In microeconomics, what is the 'price' of a loan?",
+   "back": "The <b>interest rate</b> (plus fees)."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "Which question belongs to microeconomics rather than macroeconomics?",
+   "options": [
+    "Why did Nepal's national inflation rise to 6% this year?",
+    "How does a dairy farmer decide whether to buy a second buffalo at 15% interest?",
+    "What is Nepal's annual GDP growth rate?",
+    "How much foreign exchange reserve does NRB hold?"
+   ],
+   "answer": 1,
+   "why": [
+    "National inflation is macroeconomics.",
+    "Correct – an individual producer's borrowing and output choice is microeconomics.",
+    "National GDP is macroeconomics.",
+    "National reserves are macroeconomics."
+   ],
+   "explain": "Microeconomics studies individual households, farms, firms and markets; macroeconomics studies national aggregates."
+  },
+  {
+   "id": "q2",
+   "q": "A branch uses its IT budget to buy laptops instead of upgrading its backup link. What is the opportunity cost?",
+   "options": [
+    "Only the rupee invoice of the laptops",
+    "The reliability and uptime the backup link would have provided",
+    "The salary of the branch manager",
+    "Zero, because laptops are useful"
+   ],
+   "answer": 1,
+   "why": [
+    "Rupees spent are accounting cost, not opportunity cost.",
+    "Correct – opportunity cost is the next best alternative given up.",
+    "",
+    "Even useful choices have an opportunity cost when budgets are scarce."
+   ],
+   "explain": "Opportunity cost is always the value of the best forgone alternative."
+  },
+  {
+   "id": "q3",
+   "q": "If the market price of a good is stuck BELOW equilibrium, what happens?",
+   "options": [
+    "A surplus – sellers can't clear stock",
+    "A shortage – quantity demanded exceeds quantity supplied",
+    "Equilibrium shifts downward automatically",
+    "Demand drops to zero"
+   ],
+   "answer": 1,
+   "why": [
+    "Surplus happens when price is above equilibrium.",
+    "Correct – low prices attract more buyers than sellers are willing to supply.",
+    "",
+    ""
+   ],
+   "explain": "Below equilibrium price, Qd > Qs, creating a shortage."
+  },
+  {
+   "id": "q4",
+   "q": "An MFI charges a small fee for mobile QR transfers, and members immediately switch to free competitor wallets. Demand for that fee is:",
+   "options": [
+    "Perfectly inelastic",
+    "Price elastic",
+    "A monopoly",
+    "Inside the PPF"
+   ],
+   "answer": 1,
+   "why": [
+    "Inelastic means customers barely react to price.",
+    "Correct – many close substitutes make demand highly elastic.",
+    "",
+    ""
+   ],
+   "explain": "When close substitutes exist, even a small price increase causes a big drop in quantity demanded."
+  },
+  {
+   "id": "q5",
+   "q": "Why does an expensive Core Banking System become cheaper per member as an MFI grows from 20,000 to 200,000 members?",
+   "options": [
+    "Opportunity cost disappears",
+    "Economies of scale spread the fixed cost over more members",
+    "Demand becomes inelastic",
+    "Moral hazard turns negative"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – Fixed Cost ÷ 200,000 is 10× smaller than Fixed Cost ÷ 20,000.",
+    "",
+    ""
+   ],
+   "explain": "Spreading large fixed IT infrastructure across larger volume lowers average unit cost (economies of scale)."
+  },
+  {
+   "id": "q6",
+   "q": "In microeconomics, when should an MFI keep adding one more automated SMS/AI check?",
+   "options": [
+    "Only when fixed cost is zero",
+    "As long as its marginal benefit (prevented loss/saved time) ≥ marginal cost",
+    "Even if marginal cost is triple the marginal benefit",
+    "Never – technology increases variable costs"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – rational decisions happen where MB ≥ MC.",
+    "When MC > MB, you lose value on the extra unit.",
+    ""
+   ],
+   "explain": "Marginal analysis compares extra benefit against extra cost for the next unit."
+  },
+  {
+   "id": "q7",
+   "q": "Risky borrowers who have no plan to repay eagerly apply for high-interest loans, while cautious borrowers drop out. What is this?",
+   "options": [
+    "Economies of scale",
+    "Adverse selection",
+    "Moral hazard",
+    "Perfect competition"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – high-risk types select themselves into the pool before the loan is issued.",
+    "Moral hazard happens after the loan is given.",
+    ""
+   ],
+   "explain": "Adverse selection is a pre-contract asymmetric information problem."
+  },
+  {
+   "id": "q8",
+   "q": "After receiving a business loan with no collateral, a borrower spends it on a lavish feast instead of inventory. What is this?",
+   "options": [
+    "Moral hazard",
+    "Adverse selection",
+    "Elasticity",
+    "Equilibrium"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – hidden risky behaviour after the contract is signed.",
+    "Adverse selection happens before the loan.",
+    "",
+    ""
+   ],
+   "explain": "Moral hazard occurs after funds are disbursed when the lender cannot easily observe the borrower's actions."
+  },
+  {
+   "id": "q9",
+   "q": "Which market structure describes Nepal's telecom sector (dominated by a few large operators)?",
+   "options": [
+    "Perfect competition",
+    "Oligopoly",
+    "Monopolistic competition with 1,000 firms",
+    "Barter"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – a few large firms hold most of the market.",
+    "",
+    ""
+   ],
+   "explain": "An oligopoly has a small number of dominant providers who closely watch each other's pricing."
+  },
+  {
+   "id": "q10",
+   "q": "If an MFI is stuck under a 15% interest rate cap and funding costs rise, how can IT keep remote lending profitable?",
+   "options": [
+    "Stop checking borrower identities",
+    "Lower operating marginal cost per loan via field tablets, automation and digital channels",
+    "Raise branch rent",
+    "Delete backups to save disk space"
+   ],
+   "answer": 1,
+   "why": [
+    "Cutting KYC increases NPLs and violates NRB rules.",
+    "Correct – lowering operating cost per loan restores viability inside the rate cap.",
+    "",
+    ""
+   ],
+   "explain": "When price (interest rate) is capped, profitability depends on lowering unit operating cost and default losses."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "Explain 'opportunity cost' and 'economies of scale' using an IT investment example at a microfinance institution.",
+   "keyPoints": [
+    {
+     "label": "Opportunity cost = next best alternative given up",
+     "keywords": ["opportunity", "alternative", "give up", "gave up", "trade-off", "tradeoff"]
+    },
+    {
+     "label": "Fixed vs marginal/variable cost",
+     "keywords": ["fixed", "marginal", "variable", "per loan", "unit cost"]
+    },
+    {
+     "label": "Economies of scale = lower unit cost as members grow",
+     "keywords": ["scale", "spread", "more members", "volume", "cheaper"]
+    }
+   ],
+   "modelAnswer": "Opportunity cost is the best alternative we give up when spending scarce budget or staff time – for example, spending money on manual branch hardware instead of automating field collections. Economies of scale happen when a fixed IT cost, like a central Core Banking System or tablet platform, is spread over many more members: as loan volume grows, the operating cost per loan drops sharply."
+  },
+  {
+   "id": "ex2",
+   "prompt": "Why can an interest rate cap cause a credit shortage in remote areas, and how does digitalization help?",
+   "keyPoints": [
+    {
+     "label": "Interest rate as price of money / equilibrium",
+     "keywords": ["price", "equilibrium", "supply", "demand"]
+    },
+    {
+     "label": "Cap below cost creates shortage",
+     "keywords": ["cap", "shortage", "loss", "cost", "remote"]
+    },
+    {
+     "label": "Digitalization lowers operating cost per loan",
+     "keywords": ["digital", "cost", "tablet", "automat", "efficiency"]
+    }
+   ],
+   "modelAnswer": "In lending, the interest rate is the price of credit. Serving remote hills has high travel and administrative costs. If a legal rate cap sits below the cost of funding plus operations, MFIs lose money on small remote loans and reduce supply – causing a credit shortage. Digitalization – like offline field tablets, mobile repayments and automated CBS workflows – lowers the operating cost per loan so branches can still serve remote borrowers sustainably inside the cap."
+  },
+  {
+   "id": "ex3",
+   "prompt": "Explain adverse selection and moral hazard in rural lending, and how microfinance plus IT control both.",
+   "keyPoints": [
+    {
+     "label": "Asymmetric information",
+     "keywords": ["asymmetric", "information", "know more", "hidden"]
+    },
+    {
+     "label": "Adverse selection (before loan)",
+     "keywords": ["adverse selection", "before", "risky borrower", "screen"]
+    },
+    {
+     "label": "Moral hazard (after loan)",
+     "keywords": ["moral hazard", "after", "divert", "monitor"]
+    },
+    {
+     "label": "Group model + CIB / IT monitoring",
+     "keywords": ["group", "peer", "cib", "alert", "monitor", "sms"]
+    }
+   ],
+   "modelAnswer": "When borrowers know more about their own risk than the bank (asymmetric information), two problems arise. Adverse selection happens before the loan: high-risk borrowers eagerly apply while safer ones stay away. Moral hazard happens after the loan: without collateral, a borrower may misuse funds. Microfinance solves both using local groups for peer screening and weekly peer monitoring, plus dynamic incentives (bigger future loans for good repayers). IT reinforces this via CIB checks before approval and automated SMS/early-warning monitoring after disbursement."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "The 15% interest cap squeeze",
+   "tagline": "Funding costs just jumped and your remote branches are losing money under the rate cap.",
+   "steps": [
+    {
+     "from": "Finance Manager, Head Office",
+     "text": "NRB's lending cap is 15%. Our cost of borrowing just rose to 10%, and our paper-based branch operating cost is 7% of portfolio.<br>What is happening to our unit economics right now?",
+     "terminal": "Lending rate cap:   15%\nCost of funds:      10%\nOperating cost:      7%\nExpected credit loss: 1%",
+     "ask": "How does microeconomics explain this situation?",
+     "choices": [
+      {
+       "t": "Total cost (18%) exceeds the capped price (15%) – at this cost structure, branches will cut supply and create a credit shortage",
+       "ok": true,
+       "r": "Exactly. When the price ceiling sits below marginal + operating cost, supplying remote loans loses money."
+      },
+      {
+       "t": "Demand for loans must be zero",
+       "ok": false,
+       "r": "Demand is actually high at 15% – the problem is that profitable supply shrinks."
+      },
+      {
+       "t": "It's an elasticity surplus",
+       "ok": false,
+       "r": "A cap below cost causes a shortage, not a surplus."
+      },
+      {
+       "t": "Fixed costs don't matter",
+       "ok": false,
+       "r": "Operating and fixed costs are precisely what push total cost above 15%."
+      }
+     ]
+    },
+    {
+     "from": "CEO asks",
+     "text": "\"We cannot raise interest above 15%, and we must not abandon rural members. What should IT propose?\"",
+     "ask": "Which microeconomic lever works here?",
+     "choices": [
+      {
+       "t": "Use economies of scale and lower marginal cost per loan via field tablets, digital receipts and automated CBS posting",
+       "ok": true,
+       "r": "Cutting operating cost from 7% to 3.5% restores positive margin inside the 15% cap."
+      },
+      {
+       "t": "Charge a huge hidden fee on mobile QR transfers",
+       "ok": false,
+       "r": "Digital payment demand is highly elastic – members will abandon the app immediately."
+      },
+      {
+       "t": "Shut down the DR site to save money",
+       "ok": false,
+       "r": "Cutting resilience risks catastrophic loss and violates NRB compliance."
+      },
+      {
+       "t": "Double paper passbook printing",
+       "ok": false,
+       "r": "That raises variable cost per member instead of lowering it."
+      }
+     ]
+    },
+    {
+     "from": "Board member challenges you",
+     "text": "\"Tablets and CBS upgrades cost Rs. 80 lakh upfront! Isn't that too expensive?\"",
+     "ask": "How do you justify it using microeconomics?",
+     "choices": [
+      {
+       "t": "Show break-even and economies of scale: across 120,000 members, Rs. 80 lakh is Rs. 67 per member once, saving far more in staff time and errors every year",
+       "ok": true,
+       "r": "Spreading fixed IT cost across scale drops marginal cost per loan – textbook economies of scale."
+      },
+      {
+       "t": "Say IT doesn't care about money",
+       "ok": false,
+       "r": "A Senior Manager (IT) must speak in ROI and unit cost."
+      },
+      {
+       "t": "Tell the Board it's a monopoly so cost doesn't matter",
+       "ok": false,
+       "r": "MFIs operate in competitive markets under a strict rate cap."
+      },
+      {
+       "t": "Ask for unlimited cash every month",
+       "ok": false,
+       "r": "Budgets are scarce – you must show marginal benefit > marginal cost."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Price caps below cost create supply shortages unless unit costs fall",
+    "Digitalization converts high variable labour cost into scalable fixed IT cost",
+    "Always frame IT spend around break-even, marginal benefit and economies of scale"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Why safe borrowers walked away",
+   "tagline": "A new digital micro-loan pilot is attracting high defaults even before week 8.",
+   "steps": [
+    {
+     "from": "Credit Risk Officer",
+     "text": "\"We launched an instant solo loan online without group checks or CIB lookup. Our safest existing members didn't apply, yet defaults spiked to 14%!\"",
+     "ask": "Which microeconomic problem hit the pilot?",
+     "choices": [
+      {
+       "t": "Adverse selection – without screening, high-risk borrowers rushed in while safe borrowers stayed away",
+       "ok": true,
+       "r": "Asymmetric information before approval caused risky borrowers to dominate the pool."
+      },
+      {
+       "t": "Perfect competition",
+       "ok": false,
+       "r": "Competition alone doesn't explain 14% immediate defaults in an unscreened pool."
+      },
+      {
+       "t": "Inelastic supply",
+       "ok": false,
+       "r": "This is an information asymmetry failure, not supply elasticity."
+      },
+      {
+       "t": "Opportunity cost of RAM",
+       "ok": false,
+       "r": "Not an IT hardware problem."
+      }
+     ]
+    },
+    {
+     "from": "Branch Manager adds",
+     "text": "\"Worse – even borrowers with steady shops stopped paying on time once they saw nobody visited them weekly.\"",
+     "ask": "What is this second behaviour called?",
+     "choices": [
+      {
+       "t": "Moral hazard – after getting funds with weak monitoring, borrowers changed their repayment discipline",
+       "ok": true,
+       "r": "Post-disbursement relaxation when monitoring is weak is classic moral hazard."
+      },
+      {
+       "t": "Law of Demand",
+       "ok": false,
+       "r": "This is about post-loan behaviour, not price-quantity demand."
+      },
+      {
+       "t": "Economies of scale",
+       "ok": false,
+       "r": "Scale reduces unit cost, it doesn't cause borrowers to skip payments."
+      },
+      {
+       "t": "Circular flow",
+       "ok": false,
+       "r": "Circular flow describes macro/local money movement, not loan diversion."
+      }
+     ]
+    },
+    {
+     "from": "Head of Operations",
+     "text": "\"How do we redesign the digital loan workflow so it keeps the speed of IT without losing microfinance discipline?\"",
+     "ask": "Pick the best combined design.",
+     "choices": [
+      {
+       "t": "Require automated CIB + KYC screening and group/credit-history scoring upfront, plus SMS reminders and dynamic loan limits after disbursement",
+       "ok": true,
+       "r": "CIB + scoring fixes adverse selection; automated alerts + dynamic step-up limits fix moral hazard."
+      },
+      {
+       "t": "Remove all checks and raise interest to 40%",
+       "ok": false,
+       "r": "Illegal under NRB caps, and higher rates actually worsen adverse selection!"
+      },
+      {
+       "t": "Go back to 100% paper files with no database",
+       "ok": false,
+       "r": "Paper hides multi-borrowing even worse than digital."
+      },
+      {
+       "t": "Approve loans randomly",
+       "ok": false,
+       "r": "Random approval guarantees high NPLs."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Adverse selection happens before the loan; moral hazard happens after",
+    "Higher interest rates can worsen adverse selection",
+    "CIB + credit scoring + group trust + dynamic incentives solve both"
+   ]
+  }
+ ]
+}

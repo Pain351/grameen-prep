@@ -1,0 +1,779 @@
+{
+ "id": "d1-computers",
+ "title": "How computers work",
+ "why": "Every bank system – from a branch laptop to the core banking server – is built from these same parts. If you can explain them simply, you can explain anything above them.",
+ "chunks": [
+  {
+   "id": "c1",
+   "title": "What a computer actually does",
+   "body": "<p>Every computer, from a phone to a bank's server, does four things:</p><ul><li><b>Input</b> – takes data in (keyboard, mouse, scanner, network, a fingerprint reader).</li><li><b>Process</b> – works on the data (the CPU calculates).</li><li><b>Storage</b> – keeps data for later (SSD, hard disk).</li><li><b>Output</b> – gives results (screen, printer, network, a receipt).</li></ul><p>That cycle is called <b>IPO + S</b> (Input – Process – Output, plus Storage).</p>",
+   "analogy": "A loan officer: takes an application (input), checks and calculates (process), files it (storage), and gives a decision letter (output).",
+   "bank": "A teller deposits cash: amount typed in (input) → server updates the balance (process) → saved in the database (storage) → receipt printed and SMS sent (output).",
+   "keyPoints": [
+    "Input → Process → Output, plus Storage",
+    "Every system you'll manage follows this pattern"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "Binary: bits and bytes",
+   "body": "<p>Computers only understand two states: <b>on (1)</b> and <b>off (0)</b>. One 0-or-1 is a <b>bit</b>. Eight bits make a <b>byte</b> – enough to store one English letter.</p><table><tr><th>Unit</th><th>Size</th><th>Roughly holds</th></tr><tr><td>1 byte</td><td>8 bits</td><td>one letter</td></tr><tr><td>1 KB</td><td>~1,000 bytes</td><td>a short text message</td></tr><tr><td>1 MB</td><td>~1,000 KB</td><td>a phone photo</td></tr><tr><td>1 GB</td><td>~1,000 MB</td><td>a movie</td></tr><tr><td>1 TB</td><td>~1,000 GB</td><td>a bank branch's years of records</td></tr></table><p>Letters are stored as numbers using an <b>encoding</b>. <b>Unicode</b> covers every language – that's how नेपाली text is stored correctly.</p><p>Note: network speed is in <b>bits</b> per second (Mbps), file size in <b>bytes</b> (MB). A 100 Mbps line moves about 12.5 MB per second.</p>",
+   "analogy": "A bit is a light switch. A byte is a row of 8 switches – different on/off patterns mean different letters or numbers.",
+   "keyPoints": [
+    "Bit = 0 or 1; Byte = 8 bits",
+    "Speed in bits (Mbps), size in bytes (MB)",
+    "Unicode stores all languages, including Nepali"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The CPU – the brain",
+   "body": "<p>The <b>CPU (Central Processing Unit)</b> runs instructions, billions per second, in a loop:</p><ul><li><b>Fetch</b> the next instruction from memory</li><li><b>Decode</b> what it means</li><li><b>Execute</b> it (add, compare, move data)</li></ul><p><b>Clock speed</b> (GHz) is how many cycles per second – 3 GHz ≈ 3 billion. <b>Cores</b> are separate workers inside one CPU: a 4-core CPU can do 4 things at once. Servers have many cores because hundreds of users hit them at the same time.</p><p>A <b>GPU</b> has thousands of small cores – great for graphics and for <b>training AI models</b>.</p>",
+   "analogy": "The CPU is the cashier. Clock speed is how fast one cashier works; cores are how many cashier counters are open.",
+   "bank": "At month-end, interest calculation for every loan runs as a batch job – more CPU cores make it finish faster.",
+   "keyPoints": [
+    "Fetch → Decode → Execute",
+    "GHz = speed, cores = parallel workers",
+    "GPUs power AI"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "Memory (RAM) vs storage",
+   "body": "<p>This is the most commonly confused pair:</p><table><tr><th></th><th>RAM (memory)</th><th>Storage (SSD / HDD)</th></tr><tr><td>Purpose</td><td>Work happening <i>right now</i></td><td>Keeping data long-term</td></tr><tr><td>Speed</td><td>Very fast</td><td>Slower (SSD much faster than HDD)</td></tr><tr><td>Power off</td><td><b>Erased</b> (volatile)</td><td><b>Kept</b> (non-volatile)</td></tr><tr><td>Typical size</td><td>8–64 GB (servers: hundreds)</td><td>512 GB – many TB</td></tr></table><p>When you open a program, it is copied from storage into RAM so the CPU can use it quickly. Too little RAM = the computer slows down.</p><p><b>SSD</b> has no moving parts (fast, durable). <b>HDD</b> has a spinning disk (cheaper per GB, slower).</p>",
+   "analogy": "RAM is your desk: fast to reach, but cleared every evening. Storage is the filing cupboard: slower, but files stay there.",
+   "bank": "This is why banks take <b>backups</b> and use servers with battery power (UPS): anything only in RAM is lost in a power cut.",
+   "keyPoints": [
+    "RAM = fast, temporary, wiped at power-off",
+    "Storage = slower, permanent",
+    "SSD faster than HDD"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The operating system",
+   "body": "<p>The <b>operating system (OS)</b> sits between the hardware and your applications. It:</p><ul><li>Runs programs and shares the CPU and RAM between them (<b>processes</b>)</li><li>Manages <b>files and folders</b> on storage</li><li>Controls <b>users and permissions</b> – who can read or change what</li><li>Talks to devices through <b>drivers</b> (printer, network card)</li></ul><p>Common OSs: <b>Windows</b> (most office PCs), <b>Linux</b> (most servers and the cloud), <b>Android / iOS</b> (phones).</p><p>Keeping the OS <b>patched</b> (updated) is one of the most important security tasks – attackers exploit old, unpatched systems.</p>",
+   "analogy": "The OS is the branch manager: staff (programs) don't grab resources themselves – the manager assigns desks, files and permissions.",
+   "bank": "A teller's Windows account should only allow teller work, not installing software. That's <b>least privilege</b>, enforced by the OS.",
+   "keyPoints": [
+    "OS = manager between hardware and apps",
+    "Windows for desks, Linux for servers",
+    "Patching and permissions are security basics"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "Software, programs and databases",
+   "body": "<p>A <b>program</b> is a list of instructions written in a <b>programming language</b> (Python, Java, JavaScript…). Programs are either <b>compiled</b> into machine code before running, or <b>interpreted</b> line by line.</p><p>Most business software stores its data in a <b>database</b>: organised tables, like a very powerful Excel that many users can safely use at once.</p><table><tr><th>CustomerID</th><th>Name</th><th>Branch</th><th>Balance</th></tr><tr><td>1001</td><td>Sita</td><td>Butwal</td><td>25,000</td></tr></table><p>You ask a database questions with <b>SQL</b>, e.g. <code>SELECT Name FROM Customers WHERE Balance &gt; 10000;</code></p><p>Databases guarantee a transfer is <b>all-or-nothing</b>: money never leaves one account without arriving in the other. This is called a <b>transaction</b>.</p>",
+   "analogy": "A database is a ledger book that thousands of people can read and write at the same time without making mistakes.",
+   "bank": "The <b>Core Banking System</b> is basically a big application on top of a database holding every customer, account, loan and transaction.",
+   "keyPoints": [
+    "Program = instructions in a language",
+    "Database = organised tables; SQL to query",
+    "Transactions are all-or-nothing"
+   ]
+  },
+  {
+   "id": "c7",
+   "title": "Clients, servers and the cloud",
+   "body": "<p>A <b>client</b> asks for something; a <b>server</b> provides it. Your browser is a client; the website's computer is a server.</p><ul><li><b>Server</b> – a powerful computer that runs 24/7 and serves many users.</li><li><b>Data centre</b> – a secure room or building full of servers, with cooling, backup power and security.</li><li><b>Virtualization</b> – one physical server runs many <b>virtual machines</b> (VMs), saving cost and space.</li><li><b>Cloud</b> – renting servers and services from a provider instead of owning them.</li></ul><p>Banks also keep a <b>DR (Disaster Recovery) site</b> – a second data centre in another location that can take over if the main one fails.</p>",
+   "analogy": "A restaurant: customers (clients) order, the kitchen (server) prepares. A data centre is a big central kitchen; the DR site is a backup kitchen in another city.",
+   "bank": "A branch PC is the client; the core banking server in the head office data centre is the server. If Butwal's data centre floods, the DR site keeps branches working.",
+   "keyPoints": [
+    "Client requests, server responds",
+    "Data centre + DR site",
+    "Virtualization = many VMs on one machine"
+   ]
+  },
+  {
+   "id": "c8",
+   "title": "Putting it together: one deposit",
+   "body": "<p>Follow Rs. 5,000 deposited at a branch:</p><ul><li>The teller types it on a <b>Windows PC</b> (client, input).</li><li>The request travels over the <b>network</b> to the head office.</li><li>The <b>core banking application</b> on a <b>Linux server</b> checks the account (CPU, RAM).</li><li>It records the transaction in the <b>database</b> on SSD storage – all-or-nothing.</li><li>A <b>backup</b> copies it to the <b>DR site</b>.</li><li>The client prints a receipt and an <b>SMS</b> goes to the member (output).</li></ul><p>Tomorrow you'll learn the network part of this journey in detail.</p>",
+   "keyPoints": [
+    "Client PC → network → CBS server → database → backup/DR → receipt/SMS",
+    "You'll be responsible for every link in that chain"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What does IPO + S stand for?",
+   "back": "Input, Process, Output, plus Storage."
+  },
+  {
+   "id": "f2",
+   "front": "How many bits in a byte?",
+   "back": "8 bits = 1 byte."
+  },
+  {
+   "id": "f3",
+   "front": "Mbps vs MB – what's the difference?",
+   "back": "Mbps = mega<b>bits</b> per second (network speed). MB = mega<b>bytes</b> (file size). Divide Mbps by 8 to get MB per second."
+  },
+  {
+   "id": "f4",
+   "front": "What is Unicode?",
+   "back": "An encoding that gives a number to every character in every language, including Devanagari."
+  },
+  {
+   "id": "f5",
+   "front": "The CPU's basic loop?",
+   "back": "Fetch → Decode → Execute."
+  },
+  {
+   "id": "f6",
+   "front": "What does a CPU core do?",
+   "back": "It's an independent worker inside the CPU. More cores = more tasks at the same time."
+  },
+  {
+   "id": "f7",
+   "front": "Why are GPUs important for AI?",
+   "back": "They have thousands of small cores that do many calculations in parallel – ideal for training AI models."
+  },
+  {
+   "id": "f8",
+   "front": "RAM vs storage – which loses data at power-off?",
+   "back": "RAM (volatile). Storage (SSD/HDD) keeps data."
+  },
+  {
+   "id": "f9",
+   "front": "SSD vs HDD?",
+   "back": "SSD: no moving parts, much faster, more durable. HDD: spinning disk, cheaper per GB, slower."
+  },
+  {
+   "id": "f10",
+   "front": "Four jobs of an operating system?",
+   "back": "Run programs (processes), manage files, control users/permissions, talk to devices (drivers)."
+  },
+  {
+   "id": "f11",
+   "front": "What is patching?",
+   "back": "Installing updates that fix bugs and security holes. Unpatched systems are a top attack route."
+  },
+  {
+   "id": "f12",
+   "front": "What is least privilege?",
+   "back": "Give each user only the access they need for their job – nothing more."
+  },
+  {
+   "id": "f13",
+   "front": "What is SQL used for?",
+   "back": "Asking a database questions and changing its data (SELECT, INSERT, UPDATE, DELETE)."
+  },
+  {
+   "id": "f14",
+   "front": "What is a database transaction?",
+   "back": "A group of changes that happen all-or-nothing – e.g. debit one account and credit another, or neither."
+  },
+  {
+   "id": "f15",
+   "front": "Client vs server?",
+   "back": "Client asks for a service (branch PC, phone app). Server provides it (CBS server, web server)."
+  },
+  {
+   "id": "f16",
+   "front": "What is a DR site?",
+   "back": "Disaster Recovery site – a second data centre in another location that takes over if the main one fails."
+  },
+  {
+   "id": "f17",
+   "front": "What is virtualization?",
+   "back": "Running many virtual machines (VMs) on one physical server."
+  },
+  {
+   "id": "f18",
+   "front": "What is a Core Banking System, in one line?",
+   "back": "The central application + database that holds every customer, account, loan and transaction of the bank."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "Which component loses its data when the power goes off?",
+   "options": [
+    "SSD",
+    "Hard disk",
+    "RAM",
+    "USB drive"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct – RAM is volatile memory.",
+    ""
+   ],
+   "explain": "RAM is temporary working memory. SSD, HDD and USB are non-volatile storage."
+  },
+  {
+   "id": "q2",
+   "q": "How many bits make one byte?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "1,000"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "8 bits = 1 byte."
+  },
+  {
+   "id": "q3",
+   "q": "An internet line is sold as 80 Mbps. Roughly how fast can it download a file?",
+   "options": [
+    "80 MB per second",
+    "10 MB per second",
+    "640 MB per second",
+    "8 MB per minute"
+   ],
+   "answer": 1,
+   "why": [
+    "That confuses bits with bytes.",
+    "Correct – 80 ÷ 8 = 10 MB/s.",
+    "",
+    ""
+   ],
+   "explain": "Line speed is in bits; files are in bytes. Divide by 8."
+  },
+  {
+   "id": "q4",
+   "q": "What is the correct order of the CPU's basic cycle?",
+   "options": [
+    "Decode → Fetch → Execute",
+    "Fetch → Execute → Decode",
+    "Fetch → Decode → Execute",
+    "Execute → Decode → Fetch"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "It fetches the instruction, works out what it means, then does it."
+  },
+  {
+   "id": "q5",
+   "q": "A server needs to handle hundreds of users at the same time. What helps most?",
+   "options": [
+    "A bigger monitor",
+    "More CPU cores and RAM",
+    "A faster keyboard",
+    "A colour printer"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – cores work in parallel and RAM holds active work.",
+    "",
+    ""
+   ],
+   "explain": "Parallel work needs more cores; active sessions need RAM."
+  },
+  {
+   "id": "q6",
+   "q": "Which operating system runs most servers and cloud systems?",
+   "options": [
+    "Windows 11 Home",
+    "Linux",
+    "iOS",
+    "Android"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Linux dominates servers and the cloud; Windows dominates office desktops."
+  },
+  {
+   "id": "q7",
+   "q": "A teller can install any software on their branch PC. Which principle is being broken?",
+   "options": [
+    "Least privilege",
+    "Virtualization",
+    "Encoding",
+    "Fetch-decode-execute"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – users should only have the access their job needs.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Least privilege limits damage from mistakes and malware."
+  },
+  {
+   "id": "q8",
+   "q": "Rs. 5,000 is transferred between accounts but the server crashes midway. What ensures money isn't lost?",
+   "options": [
+    "The monitor",
+    "A database transaction (all-or-nothing)",
+    "Unicode",
+    "The GPU"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – either both sides of the transfer happen, or neither.",
+    "",
+    ""
+   ],
+   "explain": "Transactions roll back incomplete changes."
+  },
+  {
+   "id": "q9",
+   "q": "What is the main purpose of a DR site?",
+   "options": [
+    "Training new staff",
+    "Taking over if the main data centre fails",
+    "Printing statements",
+    "Storing paper files"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Disaster Recovery keeps the bank running after fire, flood, earthquake or major outage."
+  },
+  {
+   "id": "q10",
+   "q": "In a branch, which is the CLIENT?",
+   "options": [
+    "The core banking server",
+    "The database",
+    "The teller's PC",
+    "The DR site"
+   ],
+   "answer": 2,
+   "why": [
+    "That's the server.",
+    "",
+    "Correct – it requests services from the server.",
+    ""
+   ],
+   "explain": "Clients request, servers respond."
+  },
+  {
+   "id": "q11",
+   "q": "Which language is used to query databases?",
+   "options": [
+    "HTML",
+    "SQL",
+    "CSS",
+    "Binary"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "SQL = Structured Query Language."
+  },
+  {
+   "id": "q12",
+   "q": "Why are GPUs popular for AI?",
+   "options": [
+    "They store more files",
+    "They run thousands of calculations in parallel",
+    "They are cheaper than RAM",
+    "They replace the operating system"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "AI training is massive parallel maths – exactly what GPUs do well."
+  }
+ ],
+ "explain": [
+  {
+   "id": "e1",
+   "prompt": "Explain the difference between RAM and storage, and why it matters for a bank.",
+   "keyPoints": [
+    {
+     "label": "RAM is temporary / volatile",
+     "keywords": [
+      "volatile",
+      "temporary",
+      "power off",
+      "power cut",
+      "erased",
+      "lost",
+      "wiped"
+     ]
+    },
+    {
+     "label": "Storage is permanent",
+     "keywords": [
+      "permanent",
+      "non-volatile",
+      "keeps",
+      "long-term",
+      "long term",
+      "saved"
+     ]
+    },
+    {
+     "label": "Speed difference",
+     "keywords": [
+      "fast",
+      "speed",
+      "slower",
+      "quick"
+     ]
+    },
+    {
+     "label": "Link to backups / power / bank data",
+     "keywords": [
+      "backup",
+      "ups",
+      "database",
+      "data loss",
+      "power",
+      "dr"
+     ]
+    }
+   ],
+   "modelAnswer": "RAM is the computer's fast, temporary working memory – it holds what's being used right now and is wiped when power is lost. Storage (SSD or HDD) is slower but keeps data permanently. For a bank this matters because any transaction that is only in RAM is lost in a power cut, so servers use UPS power, write transactions to the database on storage, and take regular backups to a DR site."
+  },
+  {
+   "id": "e2",
+   "prompt": "What does an operating system do? Give two examples of why it matters for security.",
+   "keyPoints": [
+    {
+     "label": "Manages hardware and programs",
+     "keywords": [
+      "manage",
+      "hardware",
+      "program",
+      "process",
+      "resource"
+     ]
+    },
+    {
+     "label": "Files / users / permissions",
+     "keywords": [
+      "file",
+      "user",
+      "permission",
+      "access"
+     ]
+    },
+    {
+     "label": "Patching / updates",
+     "keywords": [
+      "patch",
+      "update"
+     ]
+    },
+    {
+     "label": "Least privilege",
+     "keywords": [
+      "least privilege",
+      "limit",
+      "restrict",
+      "admin"
+     ]
+    }
+   ],
+   "modelAnswer": "The OS is the manager between hardware and applications: it runs programs, shares CPU and RAM, manages files, and controls users and permissions. For security, (1) it must be patched, because attackers exploit known holes in old versions, and (2) it enforces least privilege – a teller's account shouldn't be able to install software or read HR files."
+  },
+  {
+   "id": "e3",
+   "prompt": "Walk through what happens inside the systems when a member deposits Rs. 5,000 at a branch.",
+   "keyPoints": [
+    {
+     "label": "Branch PC as client",
+     "keywords": [
+      "client",
+      "pc",
+      "teller",
+      "computer"
+     ]
+    },
+    {
+     "label": "Network to head office / server",
+     "keywords": [
+      "network",
+      "server",
+      "head office",
+      "data centre",
+      "data center"
+     ]
+    },
+    {
+     "label": "Core banking + database",
+     "keywords": [
+      "core banking",
+      "cbs",
+      "database"
+     ]
+    },
+    {
+     "label": "Transaction / all-or-nothing",
+     "keywords": [
+      "transaction",
+      "all-or-nothing",
+      "all or nothing",
+      "rollback"
+     ]
+    },
+    {
+     "label": "Backup / DR",
+     "keywords": [
+      "backup",
+      "dr",
+      "disaster"
+     ]
+    },
+    {
+     "label": "Output: receipt / SMS",
+     "keywords": [
+      "receipt",
+      "sms",
+      "notification",
+      "print"
+     ]
+    }
+   ],
+   "modelAnswer": "The teller enters the deposit on the branch PC (the client). The request travels over the bank's network to the core banking system on a server in the head office data centre. The CBS checks the account and records the deposit in its database as a transaction, so it either fully happens or not at all. The data is backed up and replicated to the DR site. Finally the branch prints a receipt and the member receives an SMS."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "Day one: the frozen teller PC",
+   "tagline": "Your first call as IT Manager – a branch PC keeps freezing during cash hours.",
+   "steps": [
+    {
+     "from": "Branch manager, Butwal",
+     "text": "\"Sir, our teller's computer hangs every time she opens the core banking screen, Excel and the browser together. There's a queue of 15 members!\"<br>You connect remotely and open Task Manager:",
+     "terminal": "CPU 18%\nMemory 97% (3.9 GB / 4.0 GB)\nDisk 22%\nNetwork 1%",
+     "ask": "What is the bottleneck?",
+     "choices": [
+      {
+       "t": "RAM – memory is almost full",
+       "ok": true,
+       "r": "Memory at 97% means Windows is swapping to disk, which makes everything crawl. CPU, disk and network are fine."
+      },
+      {
+       "t": "The CPU is too slow",
+       "ok": false,
+       "r": "CPU is only at 18% – it's mostly idle, waiting for memory."
+      },
+      {
+       "t": "The internet is slow",
+       "ok": false,
+       "r": "Network use is 1%. The problem is inside the PC."
+      },
+      {
+       "t": "The monitor is too old",
+       "ok": false,
+       "r": "A monitor only displays output – it can't make the PC hang."
+      }
+     ]
+    },
+    {
+     "from": "Branch manager",
+     "text": "\"The members are waiting! Can you fix it right now?\"",
+     "ask": "Fastest safe fix right now?",
+     "choices": [
+      {
+       "t": "Close the programs and browser tabs the teller doesn't need",
+       "ok": true,
+       "r": "Closing unused programs frees RAM instantly. Quick and safe – the queue moves again."
+      },
+      {
+       "t": "Reinstall Windows",
+       "ok": false,
+       "r": "That takes hours and the counter would be closed. Way too drastic for a memory problem."
+      },
+      {
+       "t": "Delete files from the desktop",
+       "ok": false,
+       "r": "Files on disk use storage, not RAM. It won't help."
+      },
+      {
+       "t": "Restart the core banking server",
+       "ok": false,
+       "r": "That would disconnect every branch – never do that for one slow PC!"
+      }
+     ]
+    },
+    {
+     "from": "Head office asks",
+     "text": "\"Write a short proposal so this doesn't keep happening at the branches.\"",
+     "ask": "What do you propose?",
+     "choices": [
+      {
+       "t": "Upgrade teller PCs from 4 GB to 8–16 GB RAM",
+       "ok": true,
+       "r": "RAM is cheap and fixes the real cause. An SSD upgrade is a good bonus for old HDD machines too."
+      },
+      {
+       "t": "Buy bigger hard disks",
+       "ok": false,
+       "r": "Storage space isn't the problem – memory is."
+      },
+      {
+       "t": "Upgrade the branch internet line",
+       "ok": false,
+       "r": "The network was at 1%. More bandwidth won't help a RAM shortage."
+      },
+      {
+       "t": "Tell staff to work slower",
+       "ok": false,
+       "r": "Not an IT solution."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "RAM = working memory; when full, everything slows down",
+    "Read Task Manager: CPU vs Memory vs Disk vs Network",
+    "Fix the user's problem fast, then fix the cause properly"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Blackout at head office",
+   "tagline": "The power fails, the generator won't start, and the UPS clock is ticking.",
+   "steps": [
+    {
+     "from": "Data centre alarm, 2:10 PM",
+     "text": "Mains power is down in Butwal. The generator failed to start. The UPS says the servers have <b>15 minutes</b> of battery.",
+     "ask": "What do you do first?",
+     "choices": [
+      {
+       "t": "Warn branches, then shut the servers down gracefully before the UPS runs out",
+       "ok": true,
+       "r": "A graceful shutdown lets the database finish writing to storage. A sudden power loss can corrupt data."
+      },
+      {
+       "t": "Wait – power usually comes back",
+       "ok": false,
+       "r": "If the battery runs out, the servers crash and data still in RAM is lost. Hope is not a plan."
+      },
+      {
+       "t": "Unplug the servers right away",
+       "ok": false,
+       "r": "Pulling the plug is exactly the crash you're trying to avoid."
+      },
+      {
+       "t": "Restart all the servers",
+       "ok": false,
+       "r": "Restarting uses battery and doesn't solve anything."
+      }
+     ]
+    },
+    {
+     "from": "Teller, Pokhara branch",
+     "text": "\"I was transferring Rs. 20,000 between two members' accounts when everything went off! Did the money vanish?\"",
+     "ask": "What do you tell her?",
+     "choices": [
+      {
+       "t": "No – the database treats a transfer as one transaction: it either fully happened or was rolled back. We'll check it in CBS.",
+       "ok": true,
+       "r": "That's the all-or-nothing transaction rule. Money can't half-move."
+      },
+      {
+       "t": "The money is probably lost",
+       "ok": false,
+       "r": "Databases are built precisely so this can't happen."
+      },
+      {
+       "t": "It was probably sent twice",
+       "ok": false,
+       "r": "A transaction isn't repeated by a power cut. Check the CBS record before guessing."
+      },
+      {
+       "t": "Nobody can know",
+       "ok": false,
+       "r": "The CBS records show exactly what happened. Look it up."
+      }
+     ]
+    },
+    {
+     "from": "Next morning",
+     "text": "Floodwater entered the data centre. The servers will be out for <b>at least two days</b>.",
+     "ask": "How do you keep 30 branches serving members?",
+     "choices": [
+      {
+       "t": "Activate the DR site and switch branches over to it",
+       "ok": true,
+       "r": "This is exactly why the DR site exists – business continuity."
+      },
+      {
+       "t": "Close all branches for two days",
+       "ok": false,
+       "r": "Members can't deposit or withdraw – a huge reputational and regulatory problem."
+      },
+      {
+       "t": "Restore last month's backup onto a laptop",
+       "ok": false,
+       "r": "You'd lose a month of transactions, and a laptop can't serve 30 branches."
+      },
+      {
+       "t": "Work on paper forever",
+       "ok": false,
+       "r": "Paper can be a short emergency fallback, not a plan for days."
+      }
+     ]
+    },
+    {
+     "from": "Board meeting",
+     "text": "\"What should we improve after this incident?\"",
+     "ask": "Your top recommendation?",
+     "choices": [
+      {
+       "t": "Regular DR drills and test restores of backups; fix the generator maintenance",
+       "ok": true,
+       "r": "A backup you've never restored and a DR site you've never tested might not work when you need them."
+      },
+      {
+       "t": "Remove the UPS – it only lasted 15 minutes",
+       "ok": false,
+       "r": "The UPS gave you time to shut down safely. It did its job."
+      },
+      {
+       "t": "Stop taking backups to save storage",
+       "ok": false,
+       "r": "Backups are what saved you."
+      },
+      {
+       "t": "Buy more monitors",
+       "ok": false,
+       "r": "Not related to resilience."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "UPS buys time for a graceful shutdown",
+    "Transactions are all-or-nothing – money can't half-move",
+    "DR site = business continuity",
+    "Test backups and DR drills regularly"
+   ]
+  }
+ ]
+}

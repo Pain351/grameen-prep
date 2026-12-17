@@ -1,0 +1,574 @@
+{
+ "id": "d3-cbs-payments",
+ "title": "Core banking, mobile & digital payments",
+ "why": "A Senior Manager (IT) owns the Core Banking System, mobile channels, payment rails and disaster recovery. This module turns those moving parts into one clear operational picture.",
+ "chunks": [
+  {
+   "id": "p1",
+   "title": "The Core Banking System (CBS)",
+   "body": "<p>The <b>Core Banking System (CBS)</b> is the central software + database that runs every branch in real time. Before CBS, each branch kept its own isolated ledger; with CBS, a member can deposit in Butwal and see it instantly in Dang.</p><ul><li><b>CIF (Customer Information File)</b> – single member profile (KYC, ID, phone, group/centre).</li><li><b>Deposit &amp; Loan Engines</b> – calculate interest, generate repayment schedules, track overdue PAR aging.</li><li><b>General Ledger (GL)</b> – automatic double-entry accounting across every branch.</li><li><b>Maker–Checker (Dual Control)</b> – one staff enters a loan or high-value transaction (Maker), a supervisor approves it (Checker). Nobody can approve their own entry.</li></ul>",
+   "analogy": "If the branch PC is a cash counter window, the CBS is the central brain and master ledger inside the head office vault.",
+   "bank": "In a microfinance institution, CBS connects 50–100+ branches, field tablets, SMS gateways and CIB reporting into one single source of truth.",
+   "keyPoints": [
+    "CBS unifies CIF, deposits, loans, GL and reporting",
+    "Maker–Checker prevents single-person fraud and errors",
+    "Real-time central database replaces isolated branch files"
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Mobile banking apps and APIs",
+   "body": "<p>A mobile banking app never connects straight to the CBS database – that would expose the core ledger to the internet. Instead, it talks through an <b>API Gateway / Middleware</b>:</p><ul><li><b>Client App (Android/iOS)</b> sends an encrypted <b>HTTPS REST API</b> request (JSON).</li><li><b>API Gateway</b> checks identity (JWT token, device binding, OTP/MPIN) and enforces <b>rate limits</b> so bots can't brute-force PINs.</li><li><b>Middleware</b> translates the mobile request into a safe CBS transaction call.</li><li><b>CBS</b> updates balances atomically and triggers an instant SMS / push alert.</li></ul>",
+   "analogy": "You don't let restaurant guests walk straight into the kitchen and open the fridge. They order through a waiter (API Gateway), who checks the order and passes it to the chef (CBS).",
+   "bank": "Separating the mobile layer (DMZ) from the CBS database means you can update app features or block an attack at the API gateway without touching core banking.",
+   "keyPoints": [
+    "Mobile App → HTTPS → API Gateway → Middleware → CBS",
+    "Never expose the CBS database directly to the internet",
+    "Authentication uses MPIN, OTP, device binding and rate limits"
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Digital wallets, QR and payment flows",
+   "body": "<p>When a member pays a loan installment via QR (NepalPay / Fonepay) or a wallet (eSewa / Khalti) or transfers via <b>ConnectIPS (NCHL)</b>, two things happen:</p><ul><li><b>Authorization (Instant)</b> – switches and APIs verify funds and approve the payment in ~2 seconds so the member gets immediate confirmation.</li><li><b>Clearing &amp; Settlement (Batch / Real-time)</b> – the actual money moves between the wallet/bank's settlement account and the MFI's bank account via NCHL / NRB.</li></ul><p>Every morning, Finance and IT run <b>3-way reconciliation</b>: Payment Switch report vs Bank Settlement Statement vs CBS Ledger. Any mismatch (e.g. money deducted from wallet but timed out before CBS credit) is resolved automatically or refunded.</p>",
+   "analogy": "Swiping a card or scanning QR gives you a receipt immediately (authorization), while the actual settlement between banks settles behind the scenes like clearing cheques.",
+   "bank": "Supporting QR/wallet loan repayments saves rural members a bus trip to the branch – and automatic reconciliation prevents angry calls when mobile networks drop mid-payment.",
+   "keyPoints": [
+    "Authorization is instant; inter-bank settlement clears via NCHL/switches",
+    "Always run daily 3-way reconciliation (Switch vs Bank vs CBS)",
+    "Idempotency keys prevent double-charging on network retries"
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Data centre, DR site, RPO and RTO",
+   "body": "<p>Head office hosts the primary <b>Data Centre (DC)</b>: redundant servers (virtualization), UPS + backup generator, precision cooling, fire suppression and physical access control. A second facility in a different seismic/flood zone serves as the <b>Disaster Recovery (DR) site</b>.</p><p>Two numbers every IT Manager must know cold:</p><ul><li><b>RPO (Recovery Point Objective)</b> – maximum acceptable <i>data loss</i> measured in time (e.g. RPO = 15 minutes means replication runs at least every 15 minutes).</li><li><b>RTO (Recovery Time Objective)</b> – maximum acceptable <i>downtime</i> before systems are back online (e.g. RTO = 2 hours).</li></ul><p>Follow the <b>3-2-1 Backup Rule</b>: <b>3</b> copies of data, on <b>2</b> different media, with <b>1</b> offsite / immutable copy safe from ransomware.</p>",
+   "analogy": "RPO is how far back your last saved game was before a power cut. RTO is how many minutes it takes to reboot the console and load that save.",
+   "bank": "If Butwal DC floods, a warm/hot DR site in Kathmandu or Pokhara with RPO ≤ 15 min and RTO ≤ 2 hours keeps 80+ branches serving members without losing transactions.",
+   "keyPoints": [
+    "RPO = max acceptable data loss (time); RTO = max acceptable downtime",
+    "Lower RPO/RTO costs more (hot standby vs cold backup)",
+    "3-2-1 backup rule + regular tested DR failover drills"
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "Programming, APIs and SDLC basics for IT Managers",
+   "body": "<p>Even if a vendor builds your CBS, an IT Manager oversees internal scripts, integrations and software changes. Know the core stack and lifecycle:</p><ul><li><b>Frontend</b> (what users see: web portal, mobile app) ↔ <b>Backend</b> (business logic in Java, Python, .NET, Node.js) ↔ <b>Database</b> (PostgreSQL, Oracle, SQL Server).</li><li><b>REST API + JSON</b> – standard way internal apps, CIB, SMS gateways and payment wallets exchange data.</li><li><b>SDLC Environments</b>: <b>Dev</b> (developers code) → <b>UAT</b> (Users test with sample data!) → <b>Production</b> (live member money). Never test untested code in Production!</li><li><b>Git Version Control</b> – tracks every code/script change so you can see who changed what and roll back fast.</li></ul>",
+   "analogy": "You don't build a bridge and open it to buses on day one. You design it (Dev), drive test trucks over it (UAT), and only then open it to passengers (Production).",
+   "bank": "Enforcing UAT sign-off and change management stops a buggy CBS patch from breaking interest calculations at month-end.",
+   "keyPoints": [
+    "Frontend ↔ Backend ↔ Database; systems talk via REST APIs",
+    "Separate Dev, UAT and Production environments strictly",
+    "Use Git version control and UAT sign-off before go-live"
+   ]
+  },
+  {
+   "id": "p6",
+   "title": "Vendor management, SLAs and build vs buy",
+   "body": "<p>Most MFIs <b>buy or subscribe</b> to a proven Core Banking System rather than building one from scratch (which takes years and huge regulatory risk), while <b>custom-building or integrating</b> lightweight layers around it (dashboards, field apps, AI scoring).</p><ul><li><b>SLA (Service Level Agreement)</b> – contractual uptime and response commitment. Watch the math: <b>99.9%</b> uptime still allows ~8.7 hours of downtime per year; <b>99.99%</b> allows ~52 minutes!</li><li><b>Source Code Escrow &amp; Data Ownership</b> – make sure the MFI always owns its database schema and exports cleanly (avoid vendor lock-in).</li><li><b>AMC (Annual Maintenance Contract)</b> – ties vendor payments to ticket response times and NRB regulatory patch updates.</li></ul>",
+   "analogy": "Buying a commercial CBS is like buying a reliable passenger bus; writing your own engine from scratch is risky, while customizing the seating and GPS tracking fits your routes.",
+   "bank": "In the interview, emphasize clear SLAs, penalty clauses for missed P1 incident response, and full ownership of your MFI's data.",
+   "keyPoints": [
+    "Buy proven core (CBS); build/integrate differentiators (MIS, AI, portals)",
+    "99.9% uptime = ~8.7 hrs downtime/year",
+    "Protect against vendor lock-in: own your data and APIs"
+   ]
+  },
+  {
+   "id": "p7",
+   "title": "Field tablets, offline sync and branchless banking",
+   "body": "<p>Because rural Nepali villages often have patchy 3G/4G, field officer apps must be <b>offline-first</b>:</p><ul><li>Every morning at the branch, the tablet downloads the day's Centre list and member balances over HTTPS.</li><li>During village meetings, transactions store encrypted in local SQLite storage on the tablet with unique <b>transaction UUIDs</b>.</li><li>When signal returns, the app syncs queued records idempotently (retrying a sync never creates duplicate collections!) and fires instant SMS receipts.</li><li><b>Biometric / PIN confirmation</b> + GPS timestamp create a tamper-evident audit trail.</li></ul>",
+   "analogy": "Like writing offline messages on WhatsApp in a tunnel — they queue safely on your phone and deliver once without duplicating when signal returns.",
+   "bank": "Offline-first tablets eliminate afternoon paper re-entry at branches and turn every member's SMS alert into a real-time check against fraud.",
+   "keyPoints": [
+    "Download day sheet → collect offline encrypted → sync idempotently",
+    "Unique transaction UUIDs prevent duplicate postings on retry",
+    "Instant thermal/SMS receipts boost trust and stop ghost collections"
+   ]
+  },
+  {
+   "id": "p8",
+   "title": "Putting it together: an end-to-end digital loan",
+   "body": "<p>Follow a modern digital repeat-loan from start to finish:</p><ul><li><b>1. Field Capture</b> – Field Officer submits renewal on tablet with member photo/KYC check.</li><li><b>2. Automated Gates</b> – Middleware calls <b>CIB API</b> (no over-indebtedness) + internal <b>AI risk score</b> (repayment history).</li><li><b>3. Maker–Checker</b> – Branch Manager verifies and approves in CBS.</li><li><b>4. Disbursement</b> – CBS posts double-entry GL and pushes funds via ConnectIPS/wallet or branch cash.</li><li><b>5. Collection &amp; EOD</b> – Member pays via QR or Centre tablet → daily reconciliation → EOD batch → DR replication.</li></ul>",
+   "keyPoints": [
+    "Field tablet + CIB/AI APIs + CBS Maker–Checker + Digital rails",
+    "Cuts turnaround time from days to hours with stronger risk control"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What does CIF stand for in Core Banking?",
+   "back": "<b>Customer Information File</b> – the master record holding a member's KYC, ID, phone, group and linked accounts."
+  },
+  {
+   "id": "f2",
+   "front": "What is Maker–Checker (Dual Control)?",
+   "back": "One employee creates/enters a transaction (Maker) and a second authorized supervisor verifies/approves it (Checker)."
+  },
+  {
+   "id": "f3",
+   "front": "Why shouldn't a mobile app connect directly to the CBS database?",
+   "back": "Security &amp; stability: requests must pass through an <b>API Gateway &amp; Middleware</b> for auth, rate-limiting and safe validation."
+  },
+  {
+   "id": "f4",
+   "front": "Authorization vs Settlement in digital payments?",
+   "back": "<b>Authorization</b> checks funds and confirms instantly (~2s); <b>Settlement</b> moves actual cash between bank/wallet accounts."
+  },
+  {
+   "id": "f5",
+   "front": "What is 3-way payment reconciliation?",
+   "back": "Matching Payment Switch logs, Bank Settlement Statements and CBS Ledger daily to catch missing or stuck transactions."
+  },
+  {
+   "id": "f6",
+   "front": "RPO vs RTO?",
+   "back": "<b>RPO</b> = max acceptable <i>data loss</i> (time). <b>RTO</b> = max acceptable <i>downtime</i> to recover."
+  },
+  {
+   "id": "f7",
+   "front": "What is the 3-2-1 backup rule?",
+   "back": "<b>3</b> copies of data, on <b>2</b> different media types, with <b>1</b> copy offsite/immutable."
+  },
+  {
+   "id": "f8",
+   "front": "Dev → UAT → Prod: what is UAT?",
+   "back": "<b>User Acceptance Testing</b> – business/branch users verify changes on test data before touching live Production."
+  },
+  {
+   "id": "f9",
+   "front": "Roughly how much downtime per year does 99.9% SLA allow?",
+   "back": "About <b>8.76 hours</b> per year (0.1% of 8,760 hours)."
+  },
+  {
+   "id": "f10",
+   "front": "What is idempotency in field/payment APIs?",
+   "back": "Sending the same request twice (due to a dropped signal retry) only applies the transaction <b>once</b>, using a unique transaction ID."
+  },
+  {
+   "id": "f11",
+   "front": "What is an API Gateway's role?",
+   "back": "Single entry door for APIs: handles authentication, TLS termination, rate limiting and routing to backend services."
+  },
+  {
+   "id": "f12",
+   "front": "Build vs Buy for Core Banking?",
+   "back": "Buy/subscribe a proven compliant CBS for core ledgers; build or integrate custom analytics, dashboards and field workflows around it."
+  },
+  {
+   "id": "f13",
+   "front": "Why use Git version control?",
+   "back": "Tracks every code/script change, supports code review and lets teams roll back broken updates safely."
+  },
+  {
+   "id": "f14",
+   "front": "What is source code escrow / data portability?",
+   "back": "Contract protections ensuring the MFI can access its data and keep operating even if a software vendor shuts down or disputes arise."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "A branch teller wants to enter AND approve a Rs. 200,000 loan disbursement using one login. Which CBS control stops this?",
+   "options": [
+    "DNS resolution",
+    "Maker–Checker (Dual Control)",
+    "Offline SQLite",
+    "3-way handshake"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – Maker–Checker splits entry and approval across two separate users.",
+    "",
+    ""
+   ],
+   "explain": "Dual control prevents a single employee from committing fraud or unreviewed mistakes."
+  },
+  {
+   "id": "q2",
+   "q": "What is the safest architecture for connecting an Android mobile banking app to the Core Banking System?",
+   "options": [
+    "Open the CBS SQL database port directly to the internet",
+    "Route traffic through HTTPS → API Gateway (auth & rate limits) → Middleware → CBS",
+    "Email CSV files from the phone every hour",
+    "Store all members' balances unencrypted in the app"
+   ],
+   "answer": 1,
+   "why": [
+    "Exposing the DB port to the internet is catastrophic.",
+    "Correct – layered API Gateway + Middleware protects CBS.",
+    "",
+    ""
+   ],
+   "explain": "API Gateways isolate the core ledger while validating tokens, OTPs and request rates."
+  },
+  {
+   "id": "q3",
+   "q": "A member paid Rs. 3,000 via QR, her wallet deducted money, the 4G signal dropped, and CBS didn't credit her loan. What catches this?",
+   "options": [
+    "Daily 3-way reconciliation (Switch vs Bank Statement vs CBS)",
+    "Increasing printer DPI",
+    "Switching from IPv4 to MAC",
+    "Disabling EOD"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – reconciliation compares the switch, settlement bank and CBS to flag hanging transactions.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Reconciliation plus idempotency prevents stuck or double-charged digital payments."
+  },
+  {
+   "id": "q4",
+   "q": "If your Board demands 'we cannot lose more than 10 minutes of transactions in a fire, and branches must be back online within 1 hour', what are those targets?",
+   "options": [
+    "RTO = 10 minutes, RPO = 1 hour",
+    "RPO = 10 minutes, RTO = 1 hour",
+    "SLA = 10%, RAM = 1 hour",
+    "PAR = 10, NPL = 1"
+   ],
+   "answer": 1,
+   "why": [
+    "Those two are swapped.",
+    "Correct – RPO measures max data loss (10 min); RTO measures max recovery time (1 hr).",
+    "",
+    ""
+   ],
+   "explain": "RPO = Point in time (data loss); RTO = Time to recover (downtime)."
+  },
+  {
+   "id": "q5",
+   "q": "In the 3-2-1 backup rule, why does '1 offsite / immutable copy' matter so much today?",
+   "options": [
+    "To save USB cables",
+    "So ransomware that encrypts the head office network cannot delete or encrypt that backup copy",
+    "To speed up Wi-Fi",
+    "Only for printing receipts"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – immutable/air-gapped backups survive ransomware and physical disasters.",
+    "",
+    ""
+   ],
+   "explain": "Online network backups get encrypted by ransomware too; an immutable offsite copy guarantees recovery."
+  },
+  {
+   "id": "q6",
+   "q": "A CBS vendor ships a new interest-calculation patch. Where MUST it be tested first?",
+   "options": [
+    "Directly on live Production at 12 PM",
+    "In UAT (User Acceptance Testing) with sign-off from Finance & Operations before Production",
+    "On the teller's personal phone",
+    "No testing needed if the vendor says it's fine"
+   ],
+   "answer": 1,
+   "why": [
+    "Testing in Production risks corrupting real member balances.",
+    "Correct – Dev → UAT sign-off → scheduled Production deployment.",
+    "",
+    ""
+   ],
+   "explain": "Strict Dev/UAT/Production separation protects live banking integrity."
+  },
+  {
+   "id": "q7",
+   "q": "A Field Officer clicks 'Sync' twice in weak 3G and the same Rs. 2,000 collection is sent twice. What stops CBS from crediting Rs. 4,000?",
+   "options": [
+    "Idempotency using a unique transaction UUID generated on the tablet",
+    "Restarting the router",
+    "Flat interest",
+    "Buying a bigger monitor"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – CBS sees the same UUID already processed and safely ignores the duplicate retry.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Unique client-generated UUIDs make offline-to-online sync safe under flaky mobile networks."
+  },
+  {
+   "id": "q8",
+   "q": "A vendor promises 99.9% annual uptime in their SLA. Roughly how much downtime is still allowed per year under that contract?",
+   "options": [
+    "Zero seconds",
+    "About 8.7 hours",
+    "About 30 days",
+    "5 minutes"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – 0.1% of 8,760 hours ≈ 8.76 hours per year.",
+    "",
+    ""
+   ],
+   "explain": "Always convert SLA 'nines' into real hours per year when negotiating vendor contracts."
+  },
+  {
+   "id": "q9",
+   "q": "Why do most MFIs buy a commercial Core Banking System instead of coding a brand-new CBS from scratch?",
+   "options": [
+    "Because Python doesn't support numbers",
+    "A proven CBS already covers complex GL accounting, NRB compliance and edge cases with far lower time and risk",
+    "Because commercial CBS needs no servers",
+    "To avoid having an IT department"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – buy standard banking plumbing, build custom integrations, MIS and AI layers around it.",
+    "",
+    ""
+   ],
+   "explain": "Core accounting and regulatory engines take years to harden; focus internal dev on integration, UX and analytics."
+  },
+  {
+   "id": "q10",
+   "q": "What is the main risk of signing a CBS contract with no data export clauses or API access?",
+   "options": [
+    "Too much RAM",
+    "Vendor lock-in – you can't easily integrate wallets/AI or migrate to another system later",
+    "Faster EOD",
+    "Better Wi-Fi"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – clean APIs and full data ownership prevent vendor lock-in.",
+    "",
+    ""
+   ],
+   "explain": "An IT Manager must guard long-term agility through open APIs and clear data ownership."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "Explain how a mobile banking or QR payment safely reaches the Core Banking System and how you prevent stuck or duplicate transactions.",
+   "keyPoints": [
+    {
+     "label": "API Gateway / Middleware (never direct DB exposure)",
+     "keywords": ["api", "gateway", "middleware", "https", "dmz"]
+    },
+    {
+     "label": "Idempotency / unique ID prevents duplicates",
+     "keywords": ["idempoten", "uuid", "duplicate", "unique"]
+    },
+    {
+     "label": "Daily 3-way reconciliation (Switch vs Bank vs CBS)",
+     "keywords": ["reconcil", "3-way", "switch", "settlement", "mismatch"]
+    }
+   ],
+   "modelAnswer": "A mobile app or QR payment never touches the CBS database directly. It sends an HTTPS request through an API Gateway (checking OTP/PIN, tokens and rate limits) and Middleware into CBS. To stop duplicate postings on flaky mobile connections, every transaction carries a unique idempotency UUID so retries only apply once. Behind the scenes, instant authorization is followed by settlement through NCHL/switches, and IT + Finance run daily 3-way reconciliation across the payment switch, settlement bank statement and CBS ledger."
+  },
+  {
+   "id": "ex2",
+   "prompt": "Define RPO, RTO and the 3-2-1 backup rule in the context of an MFI data centre and DR site.",
+   "keyPoints": [
+    {
+     "label": "RPO = max acceptable data loss (time)",
+     "keywords": ["rpo", "data loss", "point", "replication"]
+    },
+    {
+     "label": "RTO = max acceptable downtime",
+     "keywords": ["rto", "downtime", "recovery time", "online"]
+    },
+    {
+     "label": "3-2-1 rule + immutable offsite copy",
+     "keywords": ["3-2-1", "3 copies", "offsite", "immutable", "ransomware"]
+    }
+   ],
+   "modelAnswer": "RPO (Recovery Point Objective) is how much recent data the MFI can afford to lose in a failure — for example, 15 minutes means replicating CBS changes to the DR site at least every 15 minutes. RTO (Recovery Time Objective) is how quickly branches must be back online — say within 2 hours. Alongside live DR replication, we enforce the 3-2-1 rule: 3 copies of data on 2 media types, with 1 offsite and immutable so ransomware can never encrypt our recovery path."
+  },
+  {
+   "id": "ex3",
+   "prompt": "As Senior Manager (IT), how do you manage software vendors, SLAs and CBS updates safely?",
+   "keyPoints": [
+    {
+     "label": "SLA uptime & response time penalties",
+     "keywords": ["sla", "uptime", "response", "99.9"]
+    },
+    {
+     "label": "Dev → UAT sign-off → Production",
+     "keywords": ["uat", "test", "production", "staging"]
+    },
+    {
+     "label": "Avoid vendor lock-in (APIs, data ownership)",
+     "keywords": ["lock-in", "api", "ownership", "escrow", "data"]
+    }
+   ],
+   "modelAnswer": "I manage CBS vendors with strict SLAs defining uptime (like 99.9%+) and P1 incident response times, plus contractual data ownership and open APIs so the MFI never faces vendor lock-in. Every CBS patch or integration goes through Dev and formal UAT sign-off by Operations and Finance before touching Production, with automated rollback plans and Git tracking for internal scripts."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "The missing QR repayments",
+   "tagline": "25 members paid loan installments via QR during a busy Monday, and 6 are marked overdue in CBS.",
+   "steps": [
+    {
+     "from": "Branch Manager calls",
+     "text": "\"Six members showed me wallet success screenshots, but CBS still shows unpaid installments!\"<br>You check the logs:",
+     "terminal": "Wallet Switch Report: 25/25 SUCCESS (Rs. 1,25,000)\nBank Settlement:      Rs. 1,25,000 received\nCBS Payment API Log:  19 OK, 6 HTTP 504 Gateway Timeout",
+     "ask": "What happened?",
+     "choices": [
+      {
+       "t": "The payment switch cleared the money, but the callback to CBS timed out before posting those 6 entries",
+       "ok": true,
+       "r": "Authorization and bank settlement succeeded, while the CBS API update timed out — classic sync gap."
+      },
+      {
+       "t": "The members faked all 6 screenshots",
+       "ok": false,
+       "r": "Both the Switch Report and Bank Settlement show Rs. 1,25,000 actually arrived."
+      },
+      {
+       "t": "The monitor resolution is wrong",
+       "ok": false,
+       "r": "Unrelated."
+      },
+      {
+       "t": "Interest rate cap blocked the payment",
+       "ok": false,
+       "r": "CBS returned 504 Gateway Timeout, not a business rule error."
+      }
+     ]
+    },
+    {
+     "from": "Finance Head asks",
+     "text": "\"How do we fix today's 6 accounts cleanly without double-crediting anyone?\"",
+     "ask": "Your immediate step?",
+     "choices": [
+      {
+       "t": "Run 3-way reconciliation (Switch vs Bank vs CBS) by unique transaction ID, post only the 6 unmatched IDs via Maker–Checker, and notify members",
+       "ok": true,
+       "r": "Matching by unique switch transaction ID ensures zero double-postings and reconciles the bank balance."
+      },
+      {
+       "t": "Re-post all 25 transactions manually",
+       "ok": false,
+       "r": "That would double-credit the 19 members who already succeeded!"
+      },
+      {
+       "t": "Wait until annual audit",
+       "ok": false,
+       "r": "Those 6 members would falsely age into PAR and get penalty charges."
+      },
+      {
+       "t": "Delete the CBS log",
+       "ok": false,
+       "r": "Never destroy audit logs."
+      }
+     ]
+    },
+    {
+     "from": "CEO asks for a permanent fix",
+     "text": "\"How do we prevent this timeout gap permanently?\"",
+     "ask": "Pick the proper architecture improvement.",
+     "choices": [
+      {
+       "t": "Add a reliable message queue + automated status-polling/reconciliation job with idempotency keys, plus optimize slow CBS API endpoints",
+       "ok": true,
+       "r": "Queued retries + idempotency + automated T+0 reconciliation eliminate hanging payments."
+      },
+      {
+       "t": "Ban all QR and digital repayments forever",
+       "ok": false,
+       "r": "Going backward hurts member convenience and increases branch cash-handling cost."
+      },
+      {
+       "t": "Let mobile apps write straight to the CBS SQL table",
+       "ok": false,
+       "r": "Violates security, dual control and API architecture."
+      },
+      {
+       "t": "Stop checking bank statements",
+       "ok": false,
+       "r": "Reconciliation is mandatory."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "3-way reconciliation (Switch vs Bank vs CBS) catches hanging digital payments",
+    "Idempotency keys let failed API callbacks retry safely without double-crediting",
+    "Never let external apps bypass the API Gateway/Middleware"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "The Friday night UAT shortcut",
+   "tagline": "Your CBS vendor wants to push an urgent 'small change' straight to Production without UAT.",
+   "steps": [
+    {
+     "from": "Vendor Support Engineer",
+     "text": "\"Sir, it's just a 2-line change to the loan fee formula. Can we deploy straight to Production tonight so we don't waste time setting up UAT?\"",
+     "ask": "What is your call?",
+     "choices": [
+      {
+       "t": "Refuse — deploy to UAT first, have Operations/Finance verify sample loans and EOD, then schedule Production with a tested rollback",
+       "ok": true,
+       "r": "'Small 2-line changes' in billing/interest formulas are how major banking outages happen."
+      },
+      {
+       "t": "Approve straight to Production — it's only 2 lines",
+       "ok": false,
+       "r": "A bug in a fee formula across 100,000 loans takes days to unwind."
+      },
+      {
+       "t": "Turn off backups first to go faster",
+       "ok": false,
+       "r": "You ALWAYS take a verified snapshot/backup right before any Production change!"
+      },
+      {
+       "t": "Let them edit live SQL during cash hours",
+       "ok": false,
+       "r": "Extremely dangerous."
+      }
+     ]
+    },
+    {
+     "from": "Vendor checks UAT",
+     "text": "Good thing you insisted! In UAT, Finance spotted that the patch double-charged service fees on <b>loan renewals</b>. The vendor fixes it and UAT passes.",
+     "ask": "What must be ready right before Saturday night Production deployment?",
+     "choices": [
+      {
+       "t": "Verified pre-change backup, written rollback plan, UAT sign-off and post-deploy smoke test",
+       "ok": true,
+       "r": "Standard change management protects uptime and proves governance to NRB auditors."
+      },
+      {
+       "t": "Nothing else — push and go to sleep immediately",
+       "ok": false,
+       "r": "Always verify EOD/smoke tests after deploying."
+      },
+      {
+       "t": "Delete the UAT environment",
+       "ok": false,
+       "r": "Keep UAT for future changes."
+      },
+      {
+       "t": "Share admin root passwords on WhatsApp",
+       "ok": false,
+       "r": "Major security violation."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "No untested code touches Production — UAT sign-off is non-negotiable",
+    "Every change needs a pre-change backup, rollback plan and post-deploy verification"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "id": "d5-interview-pitch",
+ "title": "IT/AI presentation & mock interview",
+ "why": "From nts271.pdf: Senior Manager (IT), Roll 306, Butwal — your department presentation topic is 'Operational Efficiency, Digitalization, Information Technology/AI'. Master your executive pitch, KPI framing and tough panel Q&A.",
+ "chunks": [
+  {
+   "id": "ip1",
+   "title": "Your IT/AI Presentation: 3-Horizon Roadmap",
+   "body": "<p>Your technical presentation topic is <b>Operational Efficiency, Digitalization, Information Technology/AI</b>. Structure it as a pragmatic 3-Horizon Roadmap instead of abstract buzzwords:</p><ul><li><b>Horizon 1 (0–90 Days — Stabilize &amp; Quick Wins)</b>: Audit CBS EOD speed &amp; branch uptime, enforce MFA + VLAN segmentation + immutable DR drills, automate daily PAR-1/7 alerts and Nepali SMS receipts.</li><li><b>Horizon 2 (3–9 Months — Digitize &amp; Integrate)</b>: Roll out offline-first Field Officer tablets, integrate real-time CIB + KYC OCR APIs, launch QR/ConnectIPS loan repayments with automated 3-way reconciliation.</li><li><b>Horizon 3 (9–18 Months — AI &amp; Scale)</b>: Deploy explainable AI Early Warning System (NPL prediction), 100% transaction audit anomaly alerts, and automated branch MIS dashboards.</li></ul>",
+   "analogy": "Fix the leaking pipes and locks first (0–90d), pave the digital highway second (3–9m), then add smart AI radar on top (9–18m).",
+   "bank": "Boards trust managers who prioritize reliability and quick measurable wins before proposing AI.",
+   "keyPoints": [
+    "Horizon 1 (0–90d): Security, DR, EOD speed, daily PAR alerts",
+    "Horizon 2 (3–9m): Offline tablets, CIB API, QR + reconciliation",
+    "Horizon 3 (9–18m): Explainable AI EWS + 100% audit anomaly engine"
+   ]
+  },
+  {
+   "id": "ip2",
+   "title": "Speaking the Board's language: IT → Banking KPIs",
+   "body": "<p>A Senior Manager (IT) does not pitch 'Linux servers and Python scripts' — you pitch <b>banking impact</b>:</p><table><tr><th>Technical initiative</th><th>Never just say…</th><th>Say to the Board…</th></tr><tr><td>Offline Field Tablets</td><td>\"We'll buy Android tabs\"</td><td>\"Save 90 mins/day per Field Officer, eliminate re-entry errors, cut TAT by 50%\"</td></tr><tr><td>CBS + SQL Tuning &amp; DR</td><td>\"Faster SSDs and scripts\"</td><td>\"Cut EOD from 3 hours to 20 minutes; guarantee RPO ≤ 15m, RTO ≤ 2h\"</td></tr><tr><td>AI Early Warning + CIB</td><td>\"We'll train an ML model\"</td><td>\"Catch overdue risk at day 7 instead of day 45, saving crores in NPL provisions\"</td></tr><tr><td>MFA + Segmentation + VAPT</td><td>\"Better firewall rules\"</td><td>\"Protect member trust and pass NRB cyber audits with zero critical findings\"</td></tr></table>",
+   "keyPoints": [
+    "Translate every IT project into Cost, Time (TAT), Risk (PAR/NPL) or Compliance",
+    "Numbers beat adjectives in executive presentations"
+   ]
+  },
+  {
+   "id": "ip3",
+   "title": "Handling the 'banking experience' question",
+   "body": "<p>Panels often test candidates coming from technical/security backgrounds: <i>\"Have you worked inside a microfinance Core Banking System before?\"</i> Never get defensive or bluff. Answer using the <b>Bridge Formula</b>:</p><ol><li><b>Be honest, never bluff</b> – acknowledge what is new while showing you already studied GBLBSL's exact model (D-class NRB rules, Group/Centre ops, PAR aging, CBS EOD, CIB).</li><li><b>Bridge your strengths</b> – JavaScript/Python engineering, practical ethical hacking, mobile app pentesting and Windows forensics mean you deeply understand APIs, databases, secure software and incident response.</li><li><b>Show how a Senior Manager leads</b> – managing vendor SLAs, auditing UAT, enforcing NRB cyber governance and aligning IT directly with Credit, Finance and Field Operations.</li></ol>",
+   "analogy": "An airline chief safety engineer doesn't fly the passenger routes personally — they know how every system fails, how vendors are audited and how to keep all flights safe and on time.",
+   "keyPoints": [
+    "Never bluff about past tools — show deep grasp of MFI realities",
+    "Turn Security + Forensics + Programming into a governance superpower",
+    "Lead by listening to branches, Credit, Finance and Audit"
+   ]
+  },
+  {
+   "id": "ip4",
+   "title": "Tough technical & governance panel questions",
+   "body": "<p>Be ready with crisp 45-second structured answers (<b>Context → Action → Result/Control</b>) for these favourite panel traps:</p><ul><li><b>\"Our CBS vendor is slow to fix bugs — what do you do?\"</b> → Measure against SLA metrics, escalate with reproducible UAT logs, enforce penalty/AMC terms, and keep clean APIs/data ownership so we aren't locked in.</li><li><b>\"What if a branch loses internet during centre collection?\"</b> → Offline-first encrypted tablet storage with UUID idempotent sync + 4G backup link at branch.</li><li><b>\"A teller's PC gets ransomware — how do you protect Head Office?\"</b> → VLAN isolation, blocked lateral ports, least privilege, EDR containment, immutable 3-2-1 backups and re-imaging.</li><li><b>\"How do you ensure NRB compliance?\"</b> → Maker–Checker, quarterly user access reviews, UAT sign-off, annual VAPT remediation and tested DR drills.</li></ul>",
+   "keyPoints": [
+    "Answer in 45 seconds: Principle → Concrete Action → Business Protection",
+    "Always mention Maker–Checker, UAT, DR drills and SLA accountability"
+   ]
+  },
+  {
+   "id": "ip5",
+   "title": "Change management: getting branches to adopt IT",
+   "body": "<p>Half of MFI IT projects fail not because of code, but because <b>80+ branches and Field Officers resist change</b>. Here is how you lead rollout:</p><ul><li><b>Co-design with real Field Officers</b> – sit in a real Centre meeting before locking tablet screens.</li><li><b>Pilot in 3–5 branches first</b> – fix UX bugs and hilly 3G quirks before nationwide rollout.</li><li><b>Train 'Branch Champions'</b> – give local super-users Nepali video guides and fast helpdesk support.</li><li><b>Show WIIFM ('What's In It For Me')</b> – when Field Officers see they go home at 4 PM instead of re-typing paper sheets until 6 PM, adoption skyrockets!</li></ul>",
+   "analogy": "Don't throw a shiny new tractor into a village without fuel or training — ride alongside 5 farmers first until neighbours ask for one too.",
+   "keyPoints": [
+    "Shadow field staff → Pilot 3–5 branches → Train Champions → Scale",
+    "Show Field Officers how IT saves their evening re-entry hours"
+   ]
+  },
+  {
+   "id": "ip6",
+   "title": "Connecting your two presentations into one story",
+   "body": "<p>You may present the <b>Compulsory Nepal MFI Strategy</b> deck, the <b>IT/AI Operational Efficiency</b> deck, or be questioned across both. Keep one unified thesis:</p><ul><li><b>The Problem</b>: Nepal's MFIs face an over-indebtedness NPL surge, a tight 15% interest cap squeeze, and eroding member trust.</li><li><b>The Institutional Strategy</b>: GBLBSL must sharpen asset quality, grow low-cost member savings, cut unit operating cost and tighten governance.</li><li><b>The IT/AI Engine</b>: Offline tablets, CIB/KYC automation, QR payments, fast CBS/DR, strong cybersecurity and explainable AI EWS are <i>how</i> GBLBSL executes that strategy profitably and safely.</li></ul>",
+   "keyPoints": [
+    "One coherent story: Sector Stress → GBLBSL Strategy → IT/AI Execution",
+    "Both decks reinforce each other seamlessly"
+   ]
+  },
+  {
+   "id": "ip7",
+   "title": "Final 24-hour Butwal interview checklist",
+   "body": "<p>Simple logistics lock in calm confidence on Saturday (2083/09/04, 1:15 PM, Butwal — Roll 306):</p><ul><li><b>Slides ready</b> – both decks saved as <code>.pptx</code> AND exported as <code>.pdf</code> (fonts embedded!) on a clean USB drive + emailed to yourself.</li><li><b>10-slide compliance verified</b> – double-check the Compulsory deck is strictly ≤ 10 slides.</li><li><b>Timing rehearsed aloud</b> – practice hitting ~10 minutes cleanly with 2 minutes buffer for Q&amp;A.</li><li><b>Posture &amp; tone</b> – calm, respectful, structured ('Three points here…'), honest when you don't know a local detail, eager to inspect GBLBSL's exact CBS/network on day one.</li></ul>",
+   "keyPoints": [
+    "Bring PPTX + PDF on USB + cloud backup",
+    "Strict ≤ 10 slides on Compulsory deck",
+    "Speak clearly, structure answers in 2–3 crisp points, stay calm"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What are the 3 Horizons of your IT/AI Roadmap?",
+   "back": "<b>0–90d</b>: Security, DR drills, EOD speed, daily PAR alerts. <b>3–9m</b>: Offline tablets, CIB API, QR + reconciliation. <b>9–18m</b>: Explainable AI EWS &amp; 100% audit anomaly engine."
+  },
+  {
+   "id": "f2",
+   "front": "How do you pitch 'offline field tablets' to the Board?",
+   "back": "Not 'buying gadgets' — cutting ~90 min/day of branch re-entry per officer, stopping missed postings and cutting loan turnaround time."
+  },
+  {
+   "id": "f3",
+   "front": "What is the 'Bridge Formula' if asked about direct MFI experience?",
+   "back": "Be honest (never bluff), show deep study of MFI ops (CBS, PAR, CIB, EOD), and bridge your security/forensics/coding skills into IT governance &amp; vendor leadership."
+  },
+  {
+   "id": "f4",
+   "front": "Why pilot new field software in 3–5 branches before rolling out to 80+?",
+   "back": "Catches real rural network, device and workflow bugs cheaply while creating branch champions who help train peers."
+  },
+  {
+   "id": "f5",
+   "front": "What is the best backup format to carry alongside .pptx on interview day?",
+   "back": "Exported <b>.pdf</b> (prevents broken fonts/formatting on an unfamiliar projector laptop), kept on both USB and email/cloud."
+  },
+  {
+   "id": "f6",
+   "front": "How long should a sharp panel Q&A answer be?",
+   "back": "About <b>45–60 seconds</b> using Principle → Concrete Action → Business Outcome (invite follow-up instead of rambling)."
+  },
+  {
+   "id": "f7",
+   "front": "What connects the Compulsory MFI Strategy deck and your IT/AI pitch?",
+   "back": "The Compulsory deck defines <i>what</i> GBLBSL must fix (NPLs, 15% cap margin, trust); your IT/AI roadmap is <i>how</i> GBLBSL executes it at scale."
+  },
+  {
+   "id": "f8",
+   "front": "How do you win over Field Officers who fear new tablets?",
+   "back": "Co-design with them, pilot gently, provide Nepali guides, and show WIIFM: no more staying late at the branch re-typing paper sheets!"
+  },
+  {
+   "id": "f9",
+   "front": "What 4 banking KPIs prove IT success?",
+   "back": "1) Lower unit cost per loan, 2) Faster turnaround time (TAT), 3) Lower PAR/NPL via early warning, 4) Branch/CBS uptime &amp; clean NRB audits."
+  },
+  {
+   "id": "f10",
+   "front": "If a panel asks something specific about GBLBSL's current internal setup you don't know, what do you say?",
+   "back": "Be candid: state what standard best practice is, then say 'In my first 30 days I will audit GBLBSL's exact setup with the team before finalizing changes.'"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "In your first 90 days as Senior Manager (IT), what should come BEFORE deploying fancy AI models?",
+   "options": [
+    "Buying VR headsets for branches",
+    "Stabilizing CBS/EOD performance, verifying DR backups, locking down MFA/segmentation, and automating daily PAR alerts",
+    "Replacing the entire CBS in week 1 without UAT",
+    "Deleting old logs"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – security, resilience, clean data and quick operational wins build trust and prepare the foundation for AI.",
+    "",
+    ""
+   ],
+   "explain": "Horizon 1 stabilizes core infrastructure and data hygiene before Horizon 3 AI."
+  },
+  {
+   "id": "q2",
+   "q": "Which sentence sounds most like a Senior Manager (IT) talking to the Board of Directors?",
+   "options": [
+    "'We need NVMe RAID-10 arrays with 64GB ECC RAM and Node.js microservices.'",
+    "'Upgrading CBS storage and tuning EOD cuts nightly processing from 3 hours to 20 minutes and keeps branches open reliably with tested DR.'",
+    "'Our servers are old so just give us budget.'",
+    "'Let's rewrite TCP/IP.'"
+   ],
+   "answer": 1,
+   "why": [
+    "Too jargon-heavy for non-IT Board members.",
+    "Correct – ties technical action directly to operational speed, reliability and risk reduction.",
+    "",
+    ""
+   ],
+   "explain": "Translate technical specs into banking outcomes: cost, speed, PAR and uptime."
+  },
+  {
+   "id": "q3",
+   "q": "A panelist asks: 'You come from cybersecurity and software, not a bank IT desk — how can you manage an MFI's Core Banking System?' Best response:",
+   "options": [
+    "'I'll learn everything after 6 months.'",
+    "'A Senior Manager leads through governance, vendor SLA control, UAT discipline, security architecture and rapid learning alongside Credit & Operations — and I've already mapped CBS, EOD, CIB and PAR workflows.'",
+    "'I already coded my own bank in high school.'",
+    "'Banks don't really need security.'"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – honest, confident, grounded in MFI operations and executive leadership.",
+    "",
+    ""
+   ],
+   "explain": "Own your security/engineering strength while demonstrating mastery of MFI concepts."
+  },
+  {
+   "id": "q4",
+   "q": "Why should you test a new Field Officer tablet app in 3–5 branches before rolling out across all 80+ branches?",
+   "options": [
+    "To delay the project forever",
+    "To iron out rural offline-sync bugs and workflow friction early, and build confident branch champions",
+    "Because tablets only work in 5 districts",
+    "To skip training"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – controlled pilots prevent nationwide disruption and refine UX.",
+    "",
+    ""
+   ],
+   "explain": "Pilot → refine → scale is the gold standard for multi-branch rollouts."
+  },
+  {
+   "id": "q5",
+   "q": "On interview day in Butwal, the projector computer doesn't have your custom PowerPoint fonts or animations break. What saves you?",
+   "options": [
+    "A clean exported PDF backup on USB + email alongside the PPTX",
+    "Trying to draw slides on a napkin",
+    "Asking to reschedule next month",
+    "Reading raw XML"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – always carry both PPTX and PDF on USB and cloud.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Never let projector software quirks ruin a high-stakes presentation."
+  },
+  {
+   "id": "q6",
+   "q": "How do you convince hesitant Field Officers to embrace digital collection tablets?",
+   "options": [
+    "Threaten to fire anyone who struggles on day one",
+    "Show how it eliminates 1–2 hours of tedious afternoon paper re-entry so they finish work earlier with fewer reconciliation errors",
+    "Give them zero training",
+    "Remove all receipts"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – highlight personal time saved + provide hands-on Nepali training.",
+    "",
+    ""
+   ],
+   "explain": "Real adoption happens when frontline staff feel the tool helps them."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "Deliver your 60-second opening pitch for 'Operational Efficiency, Digitalization, Information Technology/AI' at Grameen Bikas Laghubitta.",
+   "keyPoints": [
+    {
+     "label": "Business problem (15% cap, manual ops, NPL risk)",
+     "keywords": ["cap", "cost", "npl", "par", "manual", "efficiency"]
+    },
+    {
+     "label": "3-Horizon Roadmap (Stabilize → Digitize → AI)",
+     "keywords": ["90", "horizon", "tablet", "cib", "qr", "cbs", "dr"]
+    },
+    {
+     "label": "Measurable KPI impact (TAT, unit cost, PAR, security)",
+     "keywords": ["tat", "kpi", "cost", "security", "nrb", "early"]
+    }
+   ],
+   "modelAnswer": "Under Nepal's 15% interest cap and rising sector NPLs, technology at Grameen Bikas Laghubitta isn't just support — it is how we protect margins and asset quality. I propose a 3-Horizon Roadmap: in the first 90 days, stabilize CBS EOD speed, verify DR drills, enforce MFA/VLAN security and automate daily PAR-1/7 alerts. Over months 3–9, digitize the last mile with offline-first field tablets, live CIB/KYC APIs and QR repayments with 3-way reconciliation. By months 9–18, layer explainable AI early-warning and 100% audit anomaly checks — cutting turnaround time, lowering cost per loan and catching NPLs before they hurt profit."
+  },
+  {
+   "id": "ex2",
+   "prompt": "Answer the panel's hardest question: 'You haven't been an IT Manager inside an MFI before — why should we trust you with this Level 9 Senior Manager role?'",
+   "keyPoints": [
+    {
+     "label": "Honest + strong grasp of MFI core concepts",
+     "keywords": ["honest", "cbs", "par", "cib", "eod", "kendra", "centre"]
+    },
+    {
+     "label": "Security, forensics & coding edge",
+     "keywords": ["security", "forensic", "pentest", "python", "javascript", "api"]
+    },
+    {
+     "label": "Governance, vendor SLAs & 30-day audit",
+     "keywords": ["sla", "vendor", "uat", "governance", "audit", "30"]
+    }
+   ],
+   "modelAnswer": "I'll be straightforward: while I haven't sat inside an MFI branch desk, I've thoroughly mapped how Grameen operations work — from Kendra collections and CIB over-indebtedness checks to CBS EOD, PAR provisioning and NRB IT guidelines. What I bring at Level 9 is deep hands-on mastery of cybersecurity, penetration testing, forensics and software engineering. At a time when digitalizing MFIs face ransomware, fraud and vendor lock-in risks, I can evaluate vendors rigorously, enforce UAT and SLA discipline, build secure APIs and partner closely with Credit, Finance and Audit from day one."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "The live panel hot-seat",
+   "tagline": "Roll 306 — you're in front of the selection committee in Butwal. Handle 3 rapid-fire curveballs.",
+   "steps": [
+    {
+     "from": "Panel Chair",
+     "text": "\"We have 80+ branches and tight budgets. Why shouldn't we just freeze all IT spending for two years to save money?\"",
+     "ask": "Give the sharpest microeconomic + operational answer.",
+     "choices": [
+      {
+       "t": "Freezing IT keeps manual unit costs high and leaves us blind to rising NPLs and cyber risk — smart targeted IT pays for itself by cutting PAR provisions and field re-entry hours",
+       "ok": true,
+       "r": "Frames IT as cost-saving and risk-reducing, not an optional luxury."
+      },
+      {
+       "t": "Okay, let's freeze everything including backups",
+       "ok": false,
+       "r": "A single outage or ransomware hit costs 10× more than preventive IT."
+      },
+      {
+       "t": "Tell them IT managers deserve new laptops",
+       "ok": false,
+       "r": "Focus on institutional ROI, not gadgets."
+      },
+      {
+       "t": "Argue that 15% interest caps don't affect budgets",
+       "ok": false,
+       "r": "The cap is precisely why unit efficiency matters."
+      }
+     ]
+    },
+    {
+     "from": "IT / Audit Member",
+     "text": "\"If we give Field Officers offline tablets and they lose a tablet in a river crossing or theft, won't member data leak?\"",
+     "ask": "Show your security-by-design answer.",
+     "choices": [
+      {
+       "t": "The app stores data encrypted locally behind PIN/biometrics, uses short-lived device tokens, and Head Office can remotely wipe/revoke the lost device immediately",
+       "ok": true,
+       "r": "Encryption at rest + MDM remote wipe + token revocation keep lost hardware harmless."
+      },
+      {
+       "t": "We'll store everything in plain text Excel files on the tablet",
+       "ok": false,
+       "r": "Huge data breach if lost."
+      },
+      {
+       "t": "Tell officers never to take tablets outside the branch",
+       "ok": false,
+       "r": "Defeats the entire purpose of village Centre automation."
+      },
+      {
+       "t": "Disable screen locks so it's faster",
+       "ok": false,
+       "r": "Unsafe."
+      }
+     ]
+    },
+    {
+     "from": "CEO asks the closing question",
+     "text": "\"What is your #1 priority in your first 30 days if selected?\"",
+     "ask": "Pick the true Senior Manager response.",
+     "choices": [
+      {
+       "t": "Listen and audit: visit branches & Centres, review CBS EOD/uptime, verify DR backups & security gaps, check vendor SLAs, and present a quick-win 90-day plan",
+       "ok": true,
+       "r": "Respects existing reality first, verifies resilience immediately, and aligns with operations."
+      },
+      {
+       "t": "Fire everyone and rewrite the CBS from scratch in week 1",
+       "ok": false,
+       "r": "Reckless and guaranteed to fail."
+      },
+      {
+       "t": "Wait for someone else to assign tasks",
+       "ok": false,
+       "r": "A Senior Manager takes ownership proactively."
+      },
+      {
+       "t": "Buy an expensive AI chatbot before checking backups",
+       "ok": false,
+       "r": "Always secure core infrastructure and backups first."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Always connect IT back to unit cost, PAR, uptime and NRB security",
+    "Security-by-design handles lost devices via encryption + remote wipe",
+    "First 30 days: listen, visit branches, audit backups/DR/SLAs, deliver quick wins"
+   ]
+  }
+ ]
+}

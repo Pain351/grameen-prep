@@ -1,0 +1,620 @@
+{
+ "id": "d2-microfinance",
+ "title": "Microfinance: how it functions & operates",
+ "why": "You are interviewing for Senior Manager (IT) at Grameen Bikas Laghubitta. Knowing how an MFI funds itself, lends through centres, tracks PAR/NPL, and closes its books at EOD turns you from 'just IT' into a true banking leader.",
+ "chunks": [
+  {
+   "id": "mf1",
+   "title": "What microfinance is (and why Grameen exists)",
+   "body": "<p>A <b>Microfinance Institution (MFI / Laghubitta)</b> provides small loans, savings and micro-insurance to low-income households – especially rural women – who are excluded by commercial banks.</p><ul><li><b>No physical collateral</b> – most small farmers and micro-entrepreneurs don't own land titles to pledge.</li><li><b>Social collateral</b> – small groups of neighbours vouch for each other instead of pledging land.</li><li><b>Doorstep delivery</b> – field officers travel to village <b>centres</b> so members don't lose a day's wages travelling to town.</li></ul><p>In Nepal, MFIs are licensed as <b>'D' class</b> financial institutions regulated by <b>Nepal Rastra Bank (NRB)</b>.</p>",
+   "analogy": "A commercial bank asks for a house title before lending Rs. 500,000. A Grameen MFI lends Rs. 30,000–100,000 backed by 4 neighbours' trust and weekly discipline.",
+   "bank": "Grameen Bikas Laghubitta was modelled on Muhammad Yunus's Grameen Bank approach: empower rural households through productive credit, compulsory savings and group solidarity.",
+   "keyPoints": [
+    "Replaces land collateral with social collateral",
+    "Small loans, small frequent repayments, doorstep service",
+    "D-class financial institutions regulated by NRB"
+   ]
+  },
+  {
+   "id": "mf2",
+   "title": "How an MFI is funded and makes money",
+   "body": "<p>Unlike big commercial ('A' class) banks that hold huge public deposits, MFIs mainly fund loans from three sources:</p><ul><li><b>Wholesale borrowings</b> – loans from commercial banks (under NRB's deprived-sector lending rule) and apex bodies like RMDC/Sana Kisan.</li><li><b>Member deposits</b> – compulsory group savings plus voluntary member savings.</li><li><b>Shareholder equity</b> &amp; retained profits.</li></ul><p>An MFI earns revenue from <b>interest spread</b> plus small service fees:</p><p><b>Net Spread = Lending Interest Rate − Cost of Funds</b></p><p>That spread must pay for <b>Operating Expenses</b> (branch staff, travel, IT) and <b>Loan Loss Provisions</b>. Key health ratios:</p><ul><li><b>OSS (Operational Self-Sufficiency)</b> = Operating Income ÷ (Financial Cost + Operating Cost + Loan Loss Provision). Above 100% means it sustains itself.</li></ul>",
+   "analogy": "Think of a wholesale shop: you buy capital at 9–10%, lend it out at 15%, and run all your branches, staff and IT out of that 5% margin.",
+   "bank": "Because MFI margins are tight under NRB rate caps, inefficient manual branch work eats straight into profit. IT automation lowers operating cost per rupee lent.",
+   "keyPoints": [
+    "Funded by wholesale bank loans + member savings + equity",
+    "Spread = Interest earned minus Cost of funds",
+    "OSS > 100% means income covers all funding, ops and risk costs"
+   ]
+  },
+  {
+   "id": "mf3",
+   "title": "Debit, credit and double-entry bookkeeping",
+   "body": "<p>Every financial movement in a Core Banking System follows <b>double-entry bookkeeping</b>: every transaction has an equal <b>Debit (Dr)</b> and <b>Credit (Cr)</b>, keeping the fundamental equation always balanced:</p><p><b>Assets = Liabilities + Equity</b></p><p>Banking terms feel backwards until you remember the rule – <b>everything is from the bank's point of view</b>:</p><table><tr><th>Item</th><th>To the bank it is…</th><th>When it goes UP</th></tr><tr><td><b>Cash / Vault</b></td><td>An Asset</td><td>Debit (Dr)</td></tr><tr><td><b>Loan owed by member</b></td><td>An Asset</td><td>Debit (Dr)</td></tr><tr><td><b>Member's savings deposit</b></td><td>A Liability (bank owes member!)</td><td>Credit (Cr)</td></tr><tr><td><b>Interest income</b></td><td>Income (raises Equity)</td><td>Credit (Cr)</td></tr></table>",
+   "analogy": "When you deposit Rs. 2,000, the bank owes you Rs. 2,000 back – so your account is a <i>liability</i> to the bank and gets Credited. That's why an SMS says 'Your A/C has been credited'!",
+   "bank": "In CBS, you never change one balance alone. A deposit Debits the Branch Cash GL and Credits the Member Savings GL. If one side fails, the database transaction rolls back.",
+   "keyPoints": [
+    "Assets = Liabilities + Equity (always balances)",
+    "Every transaction has equal Debit and Credit",
+    "Member deposit = bank Liability (Credit); Member loan = bank Asset (Debit)"
+   ]
+  },
+  {
+   "id": "mf4",
+   "title": "Loans, interest (Flat vs Reducing) and lifecycle",
+   "body": "<p>A loan moves through a strict lifecycle: <b>Application → KYC &amp; CIB check → Appraisal → Approval → Disbursement → Installment collection → Closure</b>.</p><p>Two ways interest can be calculated:</p><ul><li><b>Flat rate</b> – interest is charged on the <i>entire original principal</i> every month, even after you've repaid half of it. Effective rate is nearly <b>double</b> the stated rate!</li><li><b>Reducing (declining) balance</b> – interest is charged only on the <i>remaining unpaid principal</i> each month. Early installments pay more interest; later ones pay mostly principal.</li></ul><p>NRB mandates transparent <b>reducing balance</b> interest and clear repayment schedules (EMI) so borrowers aren't misled.</p>",
+   "analogy": "Flat rate is like paying rent on a whole 4-room house even after you've handed 3 rooms back. Reducing balance charges only for the rooms you still hold.",
+   "bank": "CBS generates the repayment schedule automatically using reducing balance, splits every incoming installment into Principal + Interest (and penalty if overdue), and updates the General Ledger.",
+   "keyPoints": [
+    "Reducing balance charges interest only on remaining principal",
+    "Flat rate charges on original principal (nearly 2× effective cost)",
+    "Lifecycle: Apply → CIB/KYC → Approve → Disburse → Collect → Close"
+   ]
+  },
+  {
+   "id": "mf5",
+   "title": "PAR, NPL and loan loss provisioning",
+   "body": "<p>Portfolio quality is the lifeblood of an MFI. Two core metrics every manager watches daily:</p><ul><li><b>PAR (Portfolio at Risk)</b> – total remaining balance of all loans that have an installment overdue (e.g. <b>PAR &gt; 30 days</b>) ÷ Total Gross Loan Portfolio. Notice it counts the <i>entire remaining loan</i>, not just the missed installment!</li><li><b>NPL (Non-Performing Loan)</b> – loans overdue beyond the regulatory threshold (typically &gt; 90 days in Nepal).</li></ul><p>Under NRB rules, overdue loans require setting aside cash from profits as <b>Loan Loss Provision</b>:</p><table><tr><th>Category (typical NRB aging)</th><th>Overdue</th><th>Provision required</th></tr><tr><td><b>Pass (Good)</b></td><td>0–30 days</td><td>1% (general)</td></tr><tr><td><b>Watchlist</b></td><td>31–90 days</td><td>5%</td></tr><tr><td><b>Substandard</b></td><td>3–6 months</td><td>25%</td></tr><tr><td><b>Doubtful</b></td><td>6–12 months</td><td>50%</td></tr><tr><td><b>Loss (Bad)</b></td><td>&gt; 12 months</td><td>100%</td></tr></table>",
+   "analogy": "If a member owes Rs. 100,000 and misses one Rs. 5,000 installment, PAR counts the whole Rs. 100,000 as 'at risk' – because the rest of the loan may also go bad.",
+   "bank": "One Rs. 100,000 loan turning 100% Loss wipes out the net profit from roughly 20–30 healthy loans! That's why real-time PAR dashboards and AI early-warning alerts are top IT priorities.",
+   "keyPoints": [
+    "PAR counts the full remaining balance of overdue loans",
+    "NPLs trigger mandatory Loan Loss Provisions (up to 100%)",
+    "Early detection at 7–30 days saves profit before loans hit Loss"
+   ]
+  },
+  {
+   "id": "mf6",
+   "title": "How the Grameen group & centre operation works",
+   "body": "<p>Grameen microfinance runs on a clear field pyramid:</p><ul><li><b>5 Members = 1 Group (Samuha)</b> – members know each other, guarantee discipline and save weekly/monthly.</li><li><b>4–8 Groups = 1 Centre (Kendra)</b> – meets on a fixed day at a village house or community hall.</li><li><b>1 Field Officer (FO)</b> – handles ~4–6 centres per day, collecting savings, loan installments and screening new loan requests.</li></ul><p><b>Inside a Centre meeting:</b> roll call → passbook check → collect savings &amp; installments → handle any shortfall via group support → review new loan applications → sign centre sheet.</p><p>In a paper system, the FO carries cash back to the branch and types everything again at 3 PM (slow, error-prone). With an <b>offline-capable tablet app + Bluetooth thermal printer</b>, entries sync directly to CBS and send instant SMS receipts.</p>",
+   "analogy": "The Centre is like a mini mobile branch that pops up in the village for 45 minutes every week, led by peer discipline.",
+   "bank": "Hills in Nepal often lack mobile data during centre meetings. So the IT Manager's field app MUST work <b>offline-first</b> and sync securely over HTTPS once the FO reaches 4G or branch Wi-Fi.",
+   "keyPoints": [
+    "5 Members → Group → Centre (Kendra) → Field Officer → Branch",
+    "Meetings combine savings, collection and peer screening",
+    "Offline-first mobile/tablet apps eliminate manual re-entry and fraud"
+   ]
+  },
+  {
+   "id": "mf7",
+   "title": "KYC, AML and Credit Information Bureau (CIB)",
+   "body": "<p>Before disbursing a single rupee, three compliance and risk gates must pass:</p><ul><li><b>KYC (Know Your Customer)</b> – verify citizenship/National ID, photo, biometric/signature, address, family/nominee and income source. Prevents ghost loans and identity fraud.</li><li><b>AML / CFT (Anti-Money Laundering)</b> – screen against sanctions/PEP watchlists and monitor unusual cash transactions (Threshold &amp; Suspicious Transaction Reports to FIU-Nepal).</li><li><b>CIB (Credit Information Bureau / Karja Suchana Kendra)</b> – check how many loans the borrower <i>already has</i> at other banks and MFIs.</li></ul><p><b>Over-indebtedness</b> (one member borrowing from 4–5 MFIs to pay each other off – 'loan cycling') is Nepal's biggest microfinance risk. Real-time CBS-to-CIB API checks stop it before disbursement.</p>",
+   "analogy": "KYC checks who you are. CIB checks how much debt you're already carrying elsewhere so you don't drown.",
+   "bank": "Automating KYC OCR + biometric deduplication + live CIB API inside the Core Banking System prevents ghost members and multi-MFI over-indebtedness automatically.",
+   "keyPoints": [
+    "KYC = verify real identity and income source",
+    "AML = flag suspicious / threshold cash activity",
+    "CIB = catch hidden multi-MFI borrowing before loan approval"
+   ]
+  },
+  {
+   "id": "mf8",
+   "title": "How an MFI is organised and the daily EOD rhythm",
+   "body": "<p>An MFI runs as a tightly coordinated hierarchy from village to boardroom:</p><ul><li><b>Board of Directors → CEO</b> (strategy, NRB compliance, risk appetite).</li><li><b>Head Office Departments</b>: Operations/Credit, Finance &amp; Accounts, <b>Information Technology (IT)</b>, Risk &amp; Compliance, Internal Audit, HR.</li><li><b>Regional / Cluster Offices</b> supervise 10–20 <b>Branches</b> each.</li><li><b>Branches</b> (Branch Manager, Teller/Accountant, Field Officers) serve Centres &amp; Members.</li></ul><p><b>The Daily Operational Rhythm:</b></p><ul><li><b>9:30 AM</b> – Branch opens vault &amp; teller cash in CBS; Field Officers head to Centres.</li><li><b>10 AM – 3 PM</b> – Field collections, branch counter deposits, loan appraisals &amp; disbursements.</li><li><b>3:30 – 5 PM</b> – Cash &amp; tablet reconciliation: physical cash in drawer MUST match CBS total to the rupee.</li><li><b>5:30 PM – EOD (End-of-Day Batch)</b> – Head Office IT locks day transactions, runs CBS interest accrual, updates PAR/overdue aging, posts General Ledger, and replicates backups to DR!</li></ul>",
+   "analogy": "A branch is like an airline flight crew; Head Office IT is air traffic control running the evening maintenance and black-box backup after every flight lands.",
+   "bank": "If EOD fails or hangs at 6 PM, branches can't open cleanly tomorrow morning. As Senior Manager (IT), keeping CBS EOD fast, monitored and backed up to DR is mission-critical.",
+   "keyPoints": [
+    "Board → CEO → HO Depts (IT, Credit, Finance, Audit) → Regions → Branches → Centres",
+    "Daily cash must reconcile to CBS before EOD",
+    "CBS EOD calculates interest, updates PAR aging, balances GL and backs up to DR"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What class of financial institution is a Microfinance (Laghubitta) in Nepal?",
+   "back": "<b>'D' class</b> licensed and regulated by Nepal Rastra Bank (NRB)."
+  },
+  {
+   "id": "f2",
+   "front": "What replaces land/property collateral in the Grameen model?",
+   "back": "<b>Social collateral</b> – small groups of 5 members mutually guaranteeing discipline and repayment."
+  },
+  {
+   "id": "f3",
+   "front": "How is an MFI mainly funded?",
+   "back": "Wholesale loans from A/B/C banks (deprived sector lending), member savings/deposits, and shareholder equity."
+  },
+  {
+   "id": "f4",
+   "front": "What is Interest Spread?",
+   "back": "Interest Rate earned on loans minus Cost of Funds paid on borrowings and deposits."
+  },
+  {
+   "id": "f5",
+   "front": "What does OSS > 100% mean?",
+   "back": "<b>Operational Self-Sufficiency</b>: operating income covers financial costs + operating expenses + loan loss provisions."
+  },
+  {
+   "id": "f6",
+   "front": "In bank accounting, is a member's savings deposit an Asset or a Liability?",
+   "back": "A <b>Liability</b> (the MFI owes that money back to the member). A <b>Loan</b> owed by a member is an <b>Asset</b>."
+  },
+  {
+   "id": "f7",
+   "front": "State the fundamental accounting equation.",
+   "back": "<b>Assets = Liabilities + Equity</b> (kept balanced by equal Debits and Credits)."
+  },
+  {
+   "id": "f8",
+   "front": "Flat rate vs Reducing balance interest?",
+   "back": "<b>Flat</b> charges interest on the original principal all the way (~2× effective cost). <b>Reducing balance</b> charges interest only on remaining unpaid principal."
+  },
+  {
+   "id": "f9",
+   "front": "How is PAR (Portfolio at Risk) calculated?",
+   "back": "Full remaining principal balance of all loans with overdue installments ÷ Total Gross Loan Portfolio."
+  },
+  {
+   "id": "f10",
+   "front": "Why does one Loan turning 'Loss' (100% provision) hurt so much?",
+   "back": "You lose both the principal and interest, and must set aside 100% of the balance from profits – wiping out profit from dozens of good loans."
+  },
+  {
+   "id": "f11",
+   "front": "Describe the Grameen field hierarchy.",
+   "back": "5 Members = 1 Group (Samuha) → 4–8 Groups = 1 Centre (Kendra) → Field Officer → Branch."
+  },
+  {
+   "id": "f12",
+   "front": "Why must a field collection mobile app be 'offline-first'?",
+   "back": "Rural villages and hill centres often have weak or zero 4G signal; data must save locally and sync securely to CBS later."
+  },
+  {
+   "id": "f13",
+   "front": "KYC vs CIB – what is each for?",
+   "back": "<b>KYC</b> verifies identity/income and stops ghost loans. <b>CIB</b> checks existing loans across other banks/MFIs to stop over-indebtedness."
+  },
+  {
+   "id": "f14",
+   "front": "What happens during CBS End-of-Day (EOD)?",
+   "back": "Locks daily transactions, accrues daily interest, updates overdue/PAR aging, posts GL balances, and triggers backup/DR replication."
+  },
+  {
+   "id": "f15",
+   "front": "What is AML / CFT?",
+   "back": "Anti-Money Laundering / Combating Financing of Terrorism – screening watchlists and reporting suspicious or threshold cash transactions."
+  },
+  {
+   "id": "f16",
+   "front": "What is 'loan cycling' (over-indebtedness)?",
+   "back": "Borrowing from MFI B to pay off MFI A without real business cash flow – caught by real-time CIB checks."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "In the Grameen model, what takes the place of land or house collateral?",
+   "options": [
+    "Cryptocurrency",
+    "Social collateral (group guarantee & peer discipline)",
+    "Stock market shares",
+    "Gold bars stored in branches"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – 5-member peer groups provide social collateral.",
+    "",
+    ""
+   ],
+   "explain": "Microfinance reaches unbanked households by replacing physical collateral with group trust, frequent repayments and dynamic incentives."
+  },
+  {
+   "id": "q2",
+   "q": "An MFI lends at 15% and pays 9.5% on its wholesale borrowings and deposits. What is its gross interest spread?",
+   "options": [
+    "24.5%",
+    "5.5%",
+    "9.5%",
+    "1.5%"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – 15% − 9.5% = 5.5% to cover staff, branches, IT and provisions.",
+    "",
+    ""
+   ],
+   "explain": "Interest Spread = Lending Yield − Cost of Funds."
+  },
+  {
+   "id": "q3",
+   "q": "A member deposits Rs. 3,000 into her savings account. How does the MFI's Core Banking System treat that Rs. 3,000 balance?",
+   "options": [
+    "As an Asset, so it Debits her savings account",
+    "As a Liability (the MFI owes her the money), so it Credits her savings account",
+    "As Shareholder Equity",
+    "As an Operating Expense"
+   ],
+   "answer": 1,
+   "why": [
+    "Loans are assets; customer deposits are liabilities.",
+    "Correct – bank debits Cash (Asset up) and credits Member Savings (Liability up).",
+    "",
+    ""
+   ],
+   "explain": "Accounting is always from the institution's perspective: deposits are liabilities owed to members."
+  },
+  {
+   "id": "q4",
+   "q": "Two loans are both Rs. 100,000 for 1 year at a '12%' quoted rate. Loan A is Flat; Loan B is Reducing Balance. Which costs the borrower less total interest?",
+   "options": [
+    "Loan A (Flat)",
+    "Loan B (Reducing Balance)",
+    "They cost the exact same",
+    "Depends on the printer used"
+   ],
+   "answer": 1,
+   "why": [
+    "Flat charges 12% on the full Rs. 100,000 all year (~Rs. 12,000).",
+    "Correct – Reducing Balance only charges interest on remaining unpaid principal (~Rs. 6,619).",
+    "",
+    ""
+   ],
+   "explain": "Reducing balance recalculates interest on the shrinking principal each installment."
+  },
+  {
+   "id": "q5",
+   "q": "A member has Rs. 80,000 remaining on her loan and misses one Rs. 4,000 installment by 40 days. How much enters PAR > 30?",
+   "options": [
+    "Rs. 4,000 (just the missed installment)",
+    "Rs. 80,000 (the entire remaining loan principal)",
+    "Rs. 0 until 1 year passes",
+    "Rs. 40,000"
+   ],
+   "answer": 1,
+   "why": [
+    "Common mistake – PAR measures total exposure at risk, not just the missed payment.",
+    "Correct – the full Rs. 80,000 outstanding balance is counted in PAR > 30.",
+    "",
+    ""
+   ],
+   "explain": "Portfolio at Risk counts the entire remaining balance of any loan with an overdue installment."
+  },
+  {
+   "id": "q6",
+   "q": "Under NRB aging rules, roughly what loan loss provision is required once a loan becomes a 'Loss' (> 12 months overdue)?",
+   "options": [
+    "1%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "answer": 3,
+   "why": [
+    "1% is for Pass/Good loans.",
+    "25% is Substandard.",
+    "50% is Doubtful.",
+    "Correct – 100% of the unpaid balance must be provisioned from profit."
+   ],
+   "explain": "Provision rises sharply with overdue age: 1% (Pass) → 5% (Watchlist) → 25% (Substandard) → 50% (Doubtful) → 100% (Loss)."
+  },
+  {
+   "id": "q7",
+   "q": "What is the typical structure of a Grameen Centre (Kendra)?",
+   "options": [
+    "1 member = 1 centre",
+    "5 members form a Group; 4–8 Groups form a Centre served by a Field Officer",
+    "100 branches form 1 group",
+    "Only head office staff attend centres"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – Member → Group (5) → Centre (4–8 groups) → Field Officer → Branch.",
+    "",
+    ""
+   ],
+   "explain": "Groups sit inside Centres where weekly/monthly collections and peer approvals take place."
+  },
+  {
+   "id": "q8",
+   "q": "Which check specifically prevents a borrower from secretly taking loans from 4 different MFIs at the same time?",
+   "options": [
+    "Changing the Wi-Fi password",
+    "Checking the Credit Information Bureau (CIB / Karja Suchana Kendra)",
+    "Printing a passbook",
+    "Increasing RAM"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – CIB aggregates loan exposures across licensed banks and MFIs.",
+    "",
+    ""
+   ],
+   "explain": "CIB integration before approval catches over-indebtedness and loan cycling."
+  },
+  {
+   "id": "q9",
+   "q": "Why must a branch reconcile physical cash against CBS before running End-of-Day (EOD)?",
+   "options": [
+    "To make the printer warmer",
+    "To verify that every rupee collected or paid in cash matches the digital General Ledger with zero missing or duplicate entries",
+    "Because EOD deletes all cash records",
+    "Only commercial banks reconcile"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – daily cash-to-GL reconciliation catches errors or fraud the very same day.",
+    "",
+    ""
+   ],
+   "explain": "Reconciling cash against CBS before EOD keeps accounting accurate and prevents hidden shortages."
+  },
+  {
+   "id": "q10",
+   "q": "Which single IT improvement has the biggest immediate impact on both field collection errors and centre speed?",
+   "options": [
+    "Buying larger desktop monitors at head office",
+    "An offline-capable mobile/tablet field app synced to CBS with instant thermal receipt & SMS",
+    "Writing numbers twice in two paper ledgers",
+    "Disabling SMS notifications"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – captures transactions once at the village centre, removes manual branch re-entry and gives members instant proof.",
+    "",
+    ""
+   ],
+   "explain": "Offline-first mobile field capture + instant SMS prevents ghost collections and saves hours of branch data entry every afternoon."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "Explain how a Microfinance Institution (MFI) funds itself, makes money, and why NPLs hurt its profit so badly.",
+   "keyPoints": [
+    {
+     "label": "Funding: wholesale loans + member deposits + equity",
+     "keywords": ["wholesale", "borrow", "deposit", "saving", "equity"]
+    },
+    {
+     "label": "Interest spread (yield minus cost of funds)",
+     "keywords": ["spread", "margin", "cost of funds", "lending rate"]
+    },
+    {
+     "label": "Operating costs + Loan Loss Provision (NPL/PAR)",
+     "keywords": ["operating", "provision", "npl", "par", "loss", "overdue"]
+    }
+   ],
+   "modelAnswer": "An MFI funds its loans mainly from wholesale borrowings from commercial banks, member deposits and equity. It makes money from the interest spread – the lending rate minus its cost of funds – which must cover branch/IT operating expenses and loan loss provisions. When loans become overdue (measured by PAR and NPL), NRB rules force the MFI to set aside up to 100% of the unpaid balance as a provision from profit, so just a few bad loans can wipe out the earnings of dozens of healthy ones."
+  },
+  {
+   "id": "ex2",
+   "prompt": "Walk through a Grameen Centre (Kendra) meeting and explain how an offline tablet app improves both operations and fraud control.",
+   "keyPoints": [
+    {
+     "label": "5-member groups inside a Centre",
+     "keywords": ["group", "5", "five", "centre", "kendra", "samuha"]
+    },
+    {
+     "label": "Attendance, savings, installments, new loan proposals",
+     "keywords": ["saving", "installment", "collection", "meeting", "proposal"]
+    },
+    {
+     "label": "Offline-first sync in rural areas",
+     "keywords": ["offline", "sync", "signal", "internet", "tablet", "app"]
+    },
+    {
+     "label": "Instant receipt / SMS stops fake entries & re-entry errors",
+     "keywords": ["sms", "receipt", "error", "fraud", "re-entry", "reentry"]
+    }
+   ],
+   "modelAnswer": "In the Grameen model, 5 members form a Group and 4–8 Groups meet at a village Centre with a Field Officer. They mark attendance, collect savings and loan installments, handle peer guarantees and review new loan applications. In rural hills without reliable 4G, an offline-first tablet app lets the Field Officer record every collection once on the spot, print a receipt or trigger an SMS when synced, and push entries straight into CBS – eliminating afternoon paper re-entry errors and preventing unrecorded or ghost collections."
+  },
+  {
+   "id": "ex3",
+   "prompt": "What happens during a branch's End-of-Day (EOD) in the Core Banking System, and why are KYC and CIB important beforehand?",
+   "keyPoints": [
+    {
+     "label": "KYC (identity) + CIB (multi-MFI debt) before lending",
+     "keywords": ["kyc", "cib", "identity", "over-indebted", "multiple"]
+    },
+    {
+     "label": "Cash reconciliation to CBS",
+     "keywords": ["reconcil", "cash", "balance", "match"]
+    },
+    {
+     "label": "EOD: interest accrual, PAR aging, GL, backup/DR",
+     "keywords": ["eod", "interest", "par", "aging", "gl", "backup", "dr"]
+    }
+   ],
+   "modelAnswer": "Before a loan is ever approved, KYC verifies the member's real identity and CIB checks whether they already have loans at other institutions to prevent over-indebtedness. At the end of each working day, every branch must reconcile physical vault/teller cash with CBS. Then Head Office IT runs CBS End-of-Day (EOD): it locks the day's books, calculates daily interest, updates PAR/overdue aging and General Ledger balances, and replicates backups to the DR site so branches start cleanly the next morning."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "The missing collection & ghost loan",
+   "tagline": "A member received an overdue SMS even though she paid cash at her Tuesday Centre meeting.",
+   "steps": [
+    {
+     "from": "Angry member calls Branch Manager, Dang",
+     "text": "\"I paid Rs. 4,500 cash at Tuesday's Centre meeting! Why did CBS send me an overdue warning SMS today?\"<br>You inspect the logs:",
+     "terminal": "Paper Centre Sheet:  Sita Devi — Paid Rs. 4,500 (Tue)\nCBS Member Ledger:   Sita Devi — Rs. 0 posted (PAR = 8 days)\nField Officer entry: Manually typed at 4:40 PM on Wed, skipped line 14",
+     "ask": "What operational weakness caused this?",
+     "choices": [
+      {
+       "t": "Double handling: paper collection at the village followed by manual re-entry at the branch caused a missed/delayed posting",
+       "ok": true,
+       "r": "Manual re-entry creates both human errors and a window where cash isn't reflected in CBS."
+      },
+      {
+       "t": "CBS doesn't allow Tuesday payments",
+       "ok": false,
+       "r": "CBS accepts payments any working day — it simply never received the entry."
+      },
+      {
+       "t": "The member's savings account is an Asset",
+       "ok": false,
+       "r": "Unrelated accounting definition."
+      },
+      {
+       "t": "DNS resolved the wrong bank",
+       "ok": false,
+       "r": "The branch posted the rest of the sheet fine — line 14 was skipped manually."
+      }
+     ]
+    },
+    {
+     "from": "Internal Audit checks the same Centre",
+     "text": "Audit also notices 3 members in that Centre hold active loans at <b>4 other MFIs</b> and are borrowing here to pay another MFI's installment!",
+     "ask": "Which control was bypassed before disbursement?",
+     "choices": [
+      {
+       "t": "Mandatory real-time CIB (Karja Suchana Kendra) check + CBS hard-stop rule for over-indebtedness",
+       "ok": true,
+       "r": "Automating CIB lookup inside CBS stops loan cycling before the money leaves the vault."
+      },
+      {
+       "t": "Changing from reducing balance to flat interest",
+       "ok": false,
+       "r": "Flat interest actually raises the borrower's burden and is restricted by NRB."
+      },
+      {
+       "t": "Turning off SMS alerts",
+       "ok": false,
+       "r": "SMS alerts actually helped uncover the missed posting!"
+      },
+      {
+       "t": "Skipping KYC photos",
+       "ok": false,
+       "r": "Weakening KYC makes ghost loans and duplicate IDs worse."
+      }
+     ]
+    },
+    {
+     "from": "CEO asks for a permanent IT fix",
+     "text": "\"Give me a clean operational + IT design so this stops across all 80+ branches.\"",
+     "ask": "What do you roll out?",
+     "choices": [
+      {
+       "t": "Offline-first field tablet app synced to CBS + instant Bluetooth/SMS receipt + mandatory CIB/KYC API gate before loan approval",
+       "ok": true,
+       "r": "Single-point capture in the village + instant member proof + automated CIB/KYC gates close both gaps cleanly."
+      },
+      {
+       "t": "Ask Field Officers to write on 3 copies of carbon paper",
+       "ok": false,
+       "r": "More paper slows down branches and doesn't stop skipped CBS postings."
+      },
+      {
+       "t": "Disable EOD so PAR never shows up",
+       "ok": false,
+       "r": "Hiding PAR violates NRB rules and destroys visibility."
+      },
+      {
+       "t": "Only check CIB once a year",
+       "ok": false,
+       "r": "CIB must be checked at loan appraisal before every disbursement."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Capture collections once at the Centre via offline-first tablet apps",
+    "Instant receipts/SMS turn members into real-time auditors of their own accounts",
+    "Enforce KYC + CIB API checks inside CBS before approval"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "The PAR 30 & EOD crunch",
+   "tagline": "Overdue loans are creeping up and EOD is taking 3 hours — the Board wants answers.",
+   "steps": [
+    {
+     "from": "Finance Head",
+     "text": "Our gross portfolio is Rs. 500 crore. Loans totalling Rs. 20 crore just crossed 95 days overdue (Substandard: 25% provision), and another Rs. 5 crore crossed 1 year (Loss: 100%).<br>What is the mandatory Loan Loss Provision hit on these two buckets alone?",
+     "terminal": "Substandard (25% of Rs. 20 Cr) = ?\nLoss       (100% of Rs.  5 Cr) = ?",
+     "ask": "Calculate the provision hit to profit.",
+     "choices": [
+      {
+       "t": "Rs. 10 crore (Rs. 5 Cr + Rs. 5 Cr) locked out of profit!",
+       "ok": true,
+       "r": "25% of 20 Cr is 5 Cr, plus 100% of 5 Cr is 5 Cr = Rs. 10 crore hit straight to the bottom line."
+      },
+      {
+       "t": "Rs. 25 lakh",
+       "ok": false,
+       "r": "Check the percentages again: 25% of 20 Cr alone is 5 Cr."
+      },
+      {
+       "t": "Rs. 0 because members promised to pay next year",
+       "ok": false,
+       "r": "NRB provisioning is mandatory based on overdue days, regardless of verbal promises."
+      },
+      {
+       "t": "Rs. 500 crore",
+       "ok": false,
+       "r": "That's the entire loan book, not the overdue buckets."
+      }
+     ]
+    },
+    {
+     "from": "Head of Operations",
+     "text": "\"Branch Managers say they only discover troubled borrowers at month-end when Finance prints a spreadsheet. By then they're already 45 days overdue!\"",
+     "ask": "How does IT catch defaults earlier?",
+     "choices": [
+      {
+       "t": "Build daily automated PAR-1 / PAR-7 alerts from CBS EOD to Branch Managers + AI early-warning risk scoring on partial/late payment patterns",
+       "ok": true,
+       "r": "Spotting trouble at day 1–7 lets Field Officers visit immediately before loans age into 25%–100% provisioning buckets."
+      },
+      {
+       "t": "Wait for the annual external audit",
+       "ok": false,
+       "r": "An annual audit is 11 months too late."
+      },
+      {
+       "t": "Switch from double-entry to single-entry bookkeeping",
+       "ok": false,
+       "r": "Single-entry breaks banking integrity."
+      },
+      {
+       "t": "Stop running EOD completely",
+       "ok": false,
+       "r": "You need EOD daily to calculate interest and PAR."
+      }
+     ]
+    },
+    {
+     "from": "IT Operations",
+     "text": "\"One more problem: CBS EOD currently runs from 5:30 PM to 8:30 PM on a slow single-core server with spinning HDDs, delaying nightly DR backups!\"",
+     "ask": "What is the right technical fix?",
+     "choices": [
+      {
+       "t": "Profile the slow EOD SQL queries, move CBS database to fast SSD storage with proper RAM/cores, and automate verified DR backup right after EOD",
+       "ok": true,
+       "r": "Batch interest & PAR calculation is CPU/disk I/O heavy – indexing SQL + SSDs + multi-core shrinks 3 hours to minutes."
+      },
+      {
+       "t": "Ask branches to stop taking deposits after 11 AM",
+       "ok": false,
+       "r": "Hurts members and cuts revenue."
+      },
+      {
+       "t": "Skip backups on busy days",
+       "ok": false,
+       "r": "Skipping backups on high-volume days is catastrophic risk."
+      },
+      {
+       "t": "Switch off the firewall during EOD",
+       "ok": false,
+       "r": "Firewall has nothing to do with local batch speed and exposes the server."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "NPL aging destroys profit fast: 25% → 50% → 100% provision",
+    "Daily PAR-1 / PAR-7 alerts + AI early warning stop loans before they turn Loss",
+    "EOD performance directly affects branch readiness and DR backup windows"
+   ]
+  }
+ ]
+}

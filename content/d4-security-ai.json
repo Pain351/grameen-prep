@@ -1,0 +1,576 @@
+{
+ "id": "d4-security-ai",
+ "title": "Cybersecurity & AI in finance",
+ "why": "As Senior Manager (IT), you are both the MFI's chief cyber defender and the leader turning CBS data into smart AI controls. Here's how modern threats, NRB security compliance and practical AI fit together.",
+ "chunks": [
+  {
+   "id": "s1",
+   "title": "Top threats to banks and MFIs",
+   "body": "<p>Financial institutions face three everyday dangers – most start with humans, not Hollywood hackers:</p><ul><li><b>Phishing &amp; Social Engineering</b> – fake NRB/CEO emails, look-alike domains (<code>gb1bs.com.np</code>) or phone scams tricking staff into handing over credentials or OTPs.</li><li><b>Ransomware</b> – malware enters via one branch PC, spreads across a flat network, encrypts servers and backups, and demands ransom.</li><li><b>Insider Risk</b> – shared teller passwords, unlocked terminals at lunch, unrevoked access for staff who resigned, or intentional fraud by someone with excessive privileges.</li></ul>",
+   "analogy": "Phishing is a thief wearing a courier uniform at the gate. Ransomware is locking every filing cabinet inside once they sneak in. Insider risk is an employee who still keeps a copy of the vault key after leaving.",
+   "bank": "In a 90-branch MFI, one teller clicking an email invoice macro can infect the whole WAN unless branch VLANs are segmented and accounts obey least privilege.",
+   "keyPoints": [
+    "Phishing targets people; ransomware exploits flat networks",
+    "Insider risk = excessive rights, shared logins, unrevoked ex-staff",
+    "Assume breach will be attempted — contain blast radius"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Security controls: Defense-in-Depth",
+   "body": "<p>Never rely on one single lock. <b>Defense-in-Depth</b> stacks independent controls so if one fails, the next catches the attacker:</p><ul><li><b>Identity (IAM + MFA)</b> – Multi-Factor Authentication on VPN, email and admin consoles; zero shared logins; instant offboarding when staff leave.</li><li><b>Endpoint &amp; Patching</b> – EDR (Endpoint Detection &amp; Response), automatic OS/app patching, USB port restrictions on teller PCs.</li><li><b>Network Segmentation</b> – separate VLANs for CBS servers, branch PCs, CCTV and guest Wi-Fi; firewall rules blocking unused ports like RDP (3389).</li><li><b>Immutable Backups</b> – offline / write-once backups ransomware cannot encrypt, tested with regular restores.</li><li><b>Monitoring (SIEM / Logs)</b> – central log collection alerting on brute-force logins, after-hours exports or unusual transfers.</li></ul>",
+   "analogy": "A bank vault has a gate guard, badge doors, CCTV, time-locked vault and motion sensors. One layer failing doesn't empty the vault.",
+   "bank": "Turning on MFA for all VPN/admin logins + segmenting branch Wi-Fi from CBS servers + keeping immutable DR backups eliminates 90%+ of catastrophic ransomware risk.",
+   "keyPoints": [
+    "Defense-in-Depth = layered controls (Identity, Endpoint, Network, Data, Monitoring)",
+    "MFA + Least Privilege + Segmentation + Immutable Backups",
+    "Centralized logs (SIEM) detect attacks early"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "NRB IT Guidelines, VAPT and Governance",
+   "body": "<p>In Nepal, <b>Nepal Rastra Bank (NRB)</b> requires licensed financial institutions to enforce strict IT &amp; Cyber governance:</p><ul><li><b>VAPT (Vulnerability Assessment &amp; Penetration Testing)</b> – regular external/internal security testing of web apps, mobile banking, APIs and servers, with tracked remediation.</li><li><b>Maker–Checker &amp; Audit Trails</b> – immutable logs showing who created, modified or viewed sensitive records.</li><li><b>BCP / DR Drills</b> – documented Business Continuity Plan with periodic failover tests, not just paper policies.</li><li><b>Change &amp; Access Reviews</b> – quarterly user access audits (removing ex-staff/transferred roles) and formal UAT before Production changes.</li></ul>",
+   "analogy": "VAPT is hiring a friendly locksmith to try every window and door before real burglars show up — and proving to the regulator that you fixed what they found.",
+   "bank": "Your hands-on background in penetration testing, Windows forensics and security gives you a huge edge here: you can read VAPT reports critically and verify real fixes instead of blindly trusting vendors.",
+   "keyPoints": [
+    "Regular VAPT + tracked remediation of findings",
+    "Immutable audit trails + quarterly access reviews",
+    "Tested BCP/DR drills satisfy NRB supervision"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "How AI & Machine Learning actually work",
+   "body": "<p>Strip away the buzzwords – practical AI in banking comes down to two families:</p><ul><li><b>Traditional Rules</b> – human writes fixed logic: <code>IF overdue &gt; 30 days THEN flag</code>. Clear, but misses subtle combinations.</li><li><b>Machine Learning (ML)</b> – learns patterns from historical CBS data (features like age of loan, partial payments, savings drop, seasonality) and outputs a probability score.</li><li><b>Anomaly Detection</b> – learns what 'normal' looks like (normal branch cash, normal login hours) and flags outliers in real time.</li></ul><p><b>Golden rule of AI:</b> <i>Garbage in, garbage out.</i> Clean, unified CBS + KYC + repayment data beats fancy algorithms every time.</p>",
+   "analogy": "Rules are a rigid checklist; ML is a veteran branch manager who has seen 50,000 loans and instinctively notices five small warning signs together.",
+   "bank": "Before buying expensive 'AI' tools, an IT Manager cleans CBS data pipelines, enforces structured KYC fields and builds a single clean data warehouse.",
+   "keyPoints": [
+    "Rules = fixed thresholds; ML = pattern learning from historical data",
+    "Anomaly detection flags unusual behaviour without pre-written rules",
+    "Clean CBS data is prerequisite #1 for any AI project"
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "AI for credit scoring & early-warning NPL detection",
+   "body": "<p>Where does AI deliver the highest ROI in microfinance? <b>Preventing NPLs before they hit 90 days!</b></p><ul><li><b>Credit Scoring (Pre-Loan)</b> – combines past cycle timeliness, savings regularity, business cashflow stability, CIB debt load and local centre health to recommend safe loan limits.</li><li><b>Early Warning System (Post-Loan)</b> – predicts trouble <i>before</i> full default using subtle signals: shrinking voluntary savings, paying 2–3 days late repeatedly, missed centre attendance, or peer stress in the same group.</li><li><b>Smart Recovery Routing</b> – prioritizes which overdue accounts need an immediate Field Officer visit vs a gentle automated Nepali SMS reminder.</li></ul>",
+   "analogy": "Don't wait until the patient collapses in the ICU (PAR > 90). Early warning spots the mild fever at day 3 so treatment costs almost nothing.",
+   "bank": "Even a 0.5% reduction in NPLs on a Rs. 500 crore portfolio saves crores in mandatory NRB Loan Loss Provisions – easily paying for the entire IT &amp; AI roadmap.",
+   "keyPoints": [
+    "Pre-loan scoring predicts safe credit capacity",
+    "Early-warning signals (savings drop, slight delays) catch risk before PAR-30",
+    "Small NPL drops save huge mandatory provision cash"
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "AI for fraud detection & internal audit",
+   "body": "<p>Internal audit used to sample 5% of paper vouchers months later. AI inspects <b>100% of CBS transactions every night</b>:</p><ul><li><b>Split transactions</b> – detecting someone breaking Rs. 2,00,000 into smaller approvals just under a Checker limit.</li><li><b>Ghost members &amp; duplicate KYC</b> – face/photo similarity + phone/citizenship clustering catching duplicate identities across branches.</li><li><b>Dormant account wake-ups &amp; after-hours edits</b> – flagging unusual adjustments at 9:15 PM or sudden withdrawals on inactive savings accounts.</li><li><b>Field Officer risk</b> – noticing one officer whose centres always reconcile late or show suspiciously identical signatures.</li></ul>",
+   "analogy": "Instead of checking 1 suitcase out of 20 by hand, AI X-rays every bag on the conveyor belt and hands the inspector only the 3 suspicious ones.",
+   "bank": "Pairing AI anomaly alerts with Internal Audit turns IT from a 'cost centre' into the institution's strongest fraud shield.",
+   "keyPoints": [
+    "AI audits 100% of transactions instead of random 5% samples",
+    "Catches split limits, duplicate KYC, ghost loans and after-hours tampering",
+    "Alerts feed directly into Internal Audit and Risk teams"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "How AI is changing cyber attacks and defence",
+   "body": "<p>AI is a double-edged sword in cybersecurity:</p><ul><li><b>AI-Powered Attacks</b> – flawless Nepali/English phishing emails with zero typos, voice-cloning ('CEO urgent transfer' deepfakes), automated vulnerability scanning, and polymorphic malware.</li><li><b>AI-Powered Defence</b> – automated SIEM log correlation (spotting an attack in seconds instead of days), smart spam/phishing filters, biometric <b>liveness detection</b> for digital KYC (blocking printed photos/deepfakes), and AI coding assistants helping IT teams write safer automation scripts faster.</li></ul>",
+   "analogy": "Burglars got better lockpicks, so banks upgraded to biometric doors and smart alarms that alert security the second a lock is touched.",
+   "bank": "Never verify a high-value transfer or password reset by voice or email alone – enforce out-of-band callback and strict Maker–Checker in CBS.",
+   "keyPoints": [
+    "Attackers use AI for realistic phishing and voice deepfakes",
+    "Defenders use AI for log triage, phishing detection and KYC liveness",
+    "Verify unusual requests out-of-band — never trust voice/email alone"
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Responsible AI, explainability and data privacy",
+   "body": "<p>Using AI in a regulated financial institution requires strict guardrails:</p><ul><li><b>Explainability</b> – if an AI model rejects or flags a rural member's loan, staff and regulators must see <i>why</i> (e.g. 'high CIB debt ratio + recent overdue'), not a blind black box.</li><li><b>Fairness &amp; No Bias</b> – never train on discriminatory proxies; monitor outcomes across districts and demographics.</li><li><b>Human-in-the-Loop</b> – AI <i>advises</i> and prioritizes; trained Credit Officers and Managers make final loan decisions.</li><li><b>Data Privacy</b> – <b>NEVER paste member citizenship numbers, phone numbers, balances or CBS logs into public ChatGPT/cloud LLMs!</b> Run analytics inside private/approved infrastructure.</li></ul>",
+   "analogy": "AI is like an experienced co-pilot giving navigation warnings — the human captain still holds the controls and is accountable to passengers and regulators.",
+   "keyPoints": [
+    "Explainable factors > opaque black boxes",
+    "Human-in-the-loop makes final credit decisions",
+    "Never leak member PII or CBS data into public AI tools"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "front": "What is Defense-in-Depth?",
+   "back": "Stacking multiple independent security layers (Identity/MFA, Endpoint, Network Segmentation, Backups, Monitoring) so one failure isn't fatal."
+  },
+  {
+   "id": "f2",
+   "front": "How do you stop ransomware from encrypting backups too?",
+   "back": "Keep at least one <b>offline or immutable</b> backup copy (3-2-1 rule) that live servers cannot overwrite or delete."
+  },
+  {
+   "id": "f3",
+   "front": "What is VAPT?",
+   "back": "<b>Vulnerability Assessment &amp; Penetration Testing</b> – authorized security testing of apps, APIs and networks to find and fix flaws before attackers do."
+  },
+  {
+   "id": "f4",
+   "front": "Why is network segmentation (VLANs) vital in an MFI branch?",
+   "back": "It isolates CBS servers, staff PCs, CCTV and guest Wi-Fi so malware on one PC can't jump straight to core banking."
+  },
+  {
+   "id": "f5",
+   "front": "Three biggest insider-risk gaps in branches?",
+   "back": "Shared passwords, unlocked unattended teller PCs, and failing to revoke access when staff resign or transfer."
+  },
+  {
+   "id": "f6",
+   "front": "Rules vs Machine Learning in finance?",
+   "back": "<b>Rules</b> check fixed thresholds (IF overdue &gt; 30); <b>ML</b> learns subtle multi-factor patterns from historical data."
+  },
+  {
+   "id": "f7",
+   "front": "What is an Early Warning System (EWS) for NPLs?",
+   "back": "Using subtle signals (shrinking savings, slight late payments, group stress) to predict default risk <i>before</i> loans hit PAR-30/90."
+  },
+  {
+   "id": "f8",
+   "front": "How does AI help Internal Audit?",
+   "back": "Continuously scans 100% of CBS transactions for split approvals, after-hours edits, duplicate KYC and ghost accounts."
+  },
+  {
+   "id": "f9",
+   "front": "What is biometric liveness detection?",
+   "back": "An AI check during digital KYC that confirms a real live person is in front of the camera — blocking photos, masks or deepfakes."
+  },
+  {
+   "id": "f10",
+   "front": "What is the golden rule before using public AI tools like ChatGPT at a bank?",
+   "back": "<b>NEVER</b> enter member PII (names, citizenship IDs, phone numbers, balances) or confidential CBS logs into public external LLMs."
+  },
+  {
+   "id": "f11",
+   "front": "What does 'human-in-the-loop' mean in AI lending?",
+   "back": "AI scores risk and recommends, while accountable human officers review and make the final approval/rejection decision."
+  },
+  {
+   "id": "f12",
+   "front": "What is SIEM?",
+   "back": "<b>Security Information and Event Management</b> – centralizing logs from firewalls, servers and CBS to detect and investigate attacks fast."
+  },
+  {
+   "id": "f13",
+   "front": "How do you defend against AI voice-cloning / CEO phishing scams?",
+   "back": "Never approve fund transfers or password resets from voice/email alone — enforce out-of-band callback + CBS Maker–Checker."
+  },
+  {
+   "id": "f14",
+   "front": "Prerequisite #1 before building AI models in an MFI?",
+   "back": "Clean, consistent, centralized CBS, KYC and repayment data ('garbage in, garbage out')."
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "q1",
+   "q": "A branch teller clicks a fake 'NRB Circular.xlsm' email attachment. Which single combination best stops it from encrypting the entire MFI?",
+   "options": [
+    "Bigger monitors and faster Wi-Fi",
+    "Least-privilege user accounts + EDR endpoint protection + network VLAN segmentation + immutable offline backups",
+    "Turning off the firewall so updates download",
+    "Sharing one administrator password across all branches"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – Defense-in-Depth limits execution, stops lateral spread and guarantees clean recovery.",
+    "",
+    ""
+   ],
+   "explain": "Ransomware survival depends on least privilege, EDR, segmentation and immutable backups."
+  },
+  {
+   "id": "q2",
+   "q": "An employee resigned two months ago, yet their CBS login is still active. Which security control failed?",
+   "options": [
+    "Offboarding & periodic User Access Review",
+    "DNS caching",
+    "Flat rate interest",
+    "GPU parallelization"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – HR-to-IT offboarding and quarterly access reviews must revoke departed accounts on day one.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Dormant ex-employee accounts are a major insider threat and NRB audit finding."
+  },
+  {
+   "id": "q3",
+   "q": "Why must an MFI perform regular VAPT (Vulnerability Assessment & Penetration Testing)?",
+   "options": [
+    "To make the website colourful",
+    "To proactively discover and fix security weaknesses in apps, APIs and networks and meet NRB compliance",
+    "To replace all backups",
+    "To increase loan interest rates"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – VAPT finds exploitable flaws before attackers do and satisfies regulator oversight.",
+    "",
+    ""
+   ],
+   "explain": "Testing + tracked remediation are core NRB cybersecurity requirements."
+  },
+  {
+   "id": "q4",
+   "q": "Which scenario is best suited for Machine Learning rather than a simple static rule?",
+   "options": [
+    "Checking if 2 + 2 equals 4",
+    "Combining 20 subtle signals (savings drop, 2-day delays, centre attendance, CIB load) to predict which loans will go NPL next month",
+    "Checking if a date is Sunday",
+    "Counting how many branches exist"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – ML excels at combining many weak signals into an early-warning risk score.",
+    "",
+    ""
+   ],
+   "explain": "Static rules handle exact thresholds; ML spots complex multi-variable risk patterns."
+  },
+  {
+   "id": "q5",
+   "q": "What is the biggest bottleneck stopping most MFIs from getting accurate AI credit scoring?",
+   "options": [
+    "Lack of RGB keyboards",
+    "Messy, inconsistent or incomplete historical CBS and KYC data",
+    "Using HTTPS instead of HTTP",
+    "Too many backups"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – AI models depend entirely on clean, structured historical data.",
+    "",
+    ""
+   ],
+   "explain": "Data hygiene and unified CBS records always come before advanced AI."
+  },
+  {
+   "id": "q6",
+   "q": "Internal Audit wants AI to help catch fraud faster. What should the anomaly model flag first?",
+   "options": [
+    "Normal daytime deposits",
+    "Split transactions just below Checker limits, after-hours ledger edits and duplicate citizenship/phone clusters",
+    "Scheduled EOD backups",
+    "Routine SMS alerts"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – those are classic internal fraud and ghost-loan patterns.",
+    "",
+    ""
+   ],
+   "explain": "Anomaly detection scans 100% of CBS logs to surface suspicious outlier patterns for human auditors."
+  },
+  {
+   "id": "q7",
+   "q": "The CEO receives an urgent phone call that sounds exactly like the Finance Head asking to transfer Rs. 15 lakh immediately. What could this be, and what stops it?",
+   "options": [
+    "AI voice-cloning / social engineering — stopped by out-of-band verification and strict CBS Maker–Checker",
+    "Normal DNS lookup",
+    "Economies of scale",
+    "Port 80 timeout"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – never bypass dual control or verify high-value requests by voice alone.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "AI voice deepfakes make procedural out-of-band verification essential."
+  },
+  {
+   "id": "q8",
+   "q": "A developer pastes real member names, citizenship numbers and loan balances into a public free AI chatbot to write a SQL query. What went wrong?",
+   "options": [
+    "Nothing — public AI tools delete everything instantly",
+    "Severe data privacy & NRB confidentiality breach (member PII leaked to an external third-party cloud)",
+    "It used too much RAM",
+    "It broke TCP"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct – never put real member PII or sensitive CBS data into public LLMs; anonymize schemas or use private deployments.",
+    "",
+    ""
+   ],
+   "explain": "Customer financial and identity data must stay strictly inside authorized, compliant environments."
+  },
+  {
+   "id": "q9",
+   "q": "Why should an AI credit-scoring tool in a microfinance institution be 'explainable' rather than a black box?",
+   "options": [
+    "So Credit Officers, borrowers and NRB auditors understand the exact reasons behind a risk score or rejection",
+    "So it runs without electricity",
+    "To hide bias",
+    "To avoid needing KYC"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – transparent reason codes support fair human judgment and regulatory accountability.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Regulated lending demands explainable, auditable decisions with a human-in-the-loop."
+  },
+  {
+   "id": "q10",
+   "q": "How does saving just 0.5% in NPLs via AI early-warning pay for IT investments at an MFI?",
+   "options": [
+    "It reduces mandatory Loan Loss Provisions directly, protecting millions of rupees in net profit",
+    "It increases electricity usage",
+    "It doubles flat interest",
+    "It eliminates branches"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct – lower NPLs free up huge provision capital and preserve interest income.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Asset quality improvement is one of the highest-ROI uses of IT and AI in microfinance."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ex1",
+   "prompt": "If ransomware hits one branch PC tomorrow, what Defense-in-Depth controls stop it from destroying the MFI?",
+   "keyPoints": [
+    {
+     "label": "Least privilege & EDR on endpoint",
+     "keywords": ["least privilege", "edr", "antivirus", "patch", "usb"]
+    },
+    {
+     "label": "Network segmentation / VLANs stop spread",
+     "keywords": ["segment", "vlan", "isolat", "firewall", "spread"]
+    },
+    {
+     "label": "Immutable / offline 3-2-1 backups + DR",
+     "keywords": ["immutable", "offline", "backup", "dr", "3-2-1"]
+    }
+   ],
+   "modelAnswer": "Defense-in-Depth protects us at every step. First, least privilege and EDR on the branch PC stop unknown executables from running or gaining admin rights. Second, VLAN segmentation and firewall rules isolate branch PCs from Head Office CBS servers so malware cannot spread across the WAN. Third, even if local files are encrypted, immutable offsite backups (3-2-1 rule) and our DR site let us restore cleanly without paying a single rupee in ransom."
+  },
+  {
+   "id": "ex2",
+   "prompt": "How can AI practically improve microfinance operations without breaking NRB compliance or member privacy?",
+   "keyPoints": [
+    {
+     "label": "Early-warning NPL & credit scoring",
+     "keywords": ["early", "npl", "par", "credit scor", "predict"]
+    },
+    {
+     "label": "100% transaction fraud / audit anomaly checks",
+     "keywords": ["fraud", "audit", "anomaly", "duplicate", "split"]
+    },
+    {
+     "label": "Explainability, human-in-the-loop & no PII in public LLMs",
+     "keywords": ["explain", "human", "privacy", "pii", "public", "bias"]
+    }
+   ],
+   "modelAnswer": "AI adds the biggest value in two areas: an Early Warning System that spots subtle repayment or savings drops before loans hit PAR-30, and automated audit anomaly detection scanning 100% of CBS logs for split approvals or duplicate KYC. To stay compliant, models must give explainable reason codes with a human officer making the final call, and member PII must never leave our secure environment into public AI tools."
+  },
+  {
+   "id": "ex3",
+   "prompt": "How does your cybersecurity background help you succeed as Senior Manager (IT) in a financial institution?",
+   "keyPoints": [
+    {
+     "label": "Proactive risk & VAPT oversight",
+     "keywords": ["vapt", "risk", "vulnerab", "penetration", "proactive"]
+    },
+    {
+     "label": "Forensics, incident response & audit readiness",
+     "keywords": ["forensic", "incident", "audit", "nrb", "log"]
+    },
+    {
+     "label": "Secure-by-design digitalization",
+     "keywords": ["secure", "design", "digital", "trust", "governance"]
+    }
+   ],
+   "modelAnswer": "Digitalization without security creates fragility. My hands-on training in ethical hacking, mobile app security and forensics means I don't just buy tools — I can review VAPT findings critically, design segmented networks and APIs securely from day one, lead calm incident response and forensic investigation if fraud or malware occurs, and satisfy NRB IT governance with real controls rather than checkbox paperwork."
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "title": "6:15 AM: Branch ransomware alert",
+   "tagline": "A branch accountant opened a fake 'Audit_Notice.exe' and files on the shared folder are turning into .locked.",
+   "steps": [
+    {
+     "from": "Branch Manager panics on phone",
+     "text": "\"Sir! Two PCs in Kohalpur branch show a red ransom note demanding Bitcoin! Can our teller still open CBS?\"",
+     "terminal": "EDR Alert: Suspicious encryption on 10.1.14.22 (Kohalpur-PC2)\nWAN Tunnel: Kohalpur ↔ Head Office UP\nCBS Server: Normal (no alerts yet)",
+     "ask": "What is your FIRST containment action?",
+     "choices": [
+      {
+       "t": "Isolate the infected PCs/branch subnet from the WAN immediately (kill VPN/switch port) while keeping Head Office CBS protected",
+       "ok": true,
+       "r": "Fast containment stops lateral movement across the WAN before it reaches Head Office servers."
+      },
+      {
+       "t": "Pay the Bitcoin ransom right away",
+       "ok": false,
+       "r": "Never pay ransom first — isolate immediately and check immutable backups."
+      },
+      {
+       "t": "Copy files from the infected PC onto your USB and plug it into the CBS server",
+       "ok": false,
+       "r": "That would manually carry ransomware straight into the data centre!"
+      },
+      {
+       "t": "Ignore it until 5 PM EOD",
+       "ok": false,
+       "r": "Ransomware spreads in minutes, not hours."
+      }
+     ]
+    },
+    {
+     "from": "Forensic check",
+     "text": "You contained Kohalpur in 4 minutes — CBS and all other 80 branches are 100% untouched! Why didn't it reach Head Office?",
+     "ask": "Which pre-existing control saved the core?",
+     "choices": [
+      {
+       "t": "VLAN segmentation + firewall rules blocking SMB/RDP between branch PCs and Head Office CBS servers, plus MFA on admin accounts",
+       "ok": true,
+       "r": "Segmentation + blocked lateral ports + MFA stop branch infections from jumping to the data centre."
+      },
+      {
+       "t": "Using flat interest rates",
+       "ok": false,
+       "r": "Unrelated."
+      },
+      {
+       "t": "Turning off Windows updates for 3 years",
+       "ok": false,
+       "r": "Unpatched systems make ransomware spread faster."
+      },
+      {
+       "t": "Giving tellers local administrator rights",
+       "ok": false,
+       "r": "Admin rights let ransomware run unhindered."
+      }
+     ]
+    },
+    {
+     "from": "Recovery",
+     "text": "How do you bring Kohalpur branch back online cleanly?",
+     "ask": "Pick the safe recovery path.",
+     "choices": [
+      {
+       "t": "Wipe & re-image the two PCs cleanly, reset branch passwords/sessions, restore branch docs from last night's immutable backup, and keep the incident log for NRB",
+       "ok": true,
+       "r": "Re-imaging + credential reset + immutable backup restore guarantees no backdoor remains."
+      },
+      {
+       "t": "Just rename the .locked files back to .xlsx",
+       "ok": false,
+       "r": "Renaming encrypted files doesn't decrypt them and leaves the malware active."
+      },
+      {
+       "t": "Disable antivirus so staff don't see red alerts",
+       "ok": false,
+       "r": "Hiding alerts is dangerous."
+      },
+      {
+       "t": "Hide the incident from management",
+       "ok": false,
+       "r": "Transparency and incident reporting are required for banking governance."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Containment first: isolate infected hosts/VLANs to protect Head Office CBS",
+    "Segmentation + least privilege + MFA stop ransomware lateral spread",
+    "Recover via clean re-image + credential reset + immutable backups"
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Deploying AI early warning safely",
+   "tagline": "Management wants an AI tool to cut NPLs by next quarter. Avoid the classic traps.",
+   "steps": [
+    {
+     "from": "Vendor pitches you",
+     "text": "\"Just export all 150,000 members' names, citizenship IDs, phone numbers and balances to our free public cloud demo tonight — we'll run it through a public LLM!\"",
+     "ask": "How do you respond?",
+     "choices": [
+      {
+       "t": "Reject! Never send raw member PII outside without governance; use anonymized IDs or an approved private environment under NDA & NRB compliance",
+       "ok": true,
+       "r": "Protecting customer privacy and regulatory confidentiality comes first."
+      },
+      {
+       "t": "Upload the full CSV right away to save time",
+       "ok": false,
+       "r": "Massive privacy and NRB compliance breach."
+      },
+      {
+       "t": "Post the CSV on GitHub public repo",
+       "ok": false,
+       "r": "Catastrophic data leak!"
+      },
+      {
+       "t": "Disable CBS passwords for faster export",
+       "ok": false,
+       "r": "Breaks security."
+      }
+     ]
+    },
+    {
+     "from": "Pilot design",
+     "text": "You build an internal, privacy-safe Early Warning model on anonymized CBS repayment + savings history. A Credit Officer asks: \"If AI flags a borrower as High Risk, do we reject them automatically?\"",
+     "ask": "Define the right operational rule.",
+     "choices": [
+      {
+       "t": "No — show clear reason codes (e.g. '3 late cycles + savings drop') so a human Credit Officer investigates and makes the final decision",
+       "ok": true,
+       "r": "Explainable AI + human-in-the-loop keeps decisions fair, accurate and auditable."
+      },
+      {
+       "t": "Yes, auto-reject with zero explanation allowed",
+       "ok": false,
+       "r": "Opaque black-box rejections frustrate good members and fail regulatory fairness."
+      },
+      {
+       "t": "Ignore the alerts completely",
+       "ok": false,
+       "r": "Then the model adds no operational value."
+      },
+      {
+       "t": "Only flag branches alphabetically",
+       "ok": false,
+       "r": "Not data-driven."
+      }
+     ]
+    }
+   ],
+   "debrief": [
+    "Never expose real member PII to public AI clouds",
+    "Pair explainable risk codes with human-in-the-loop review"
+   ]
+  }
+ ]
+}
