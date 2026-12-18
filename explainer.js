@@ -65,7 +65,7 @@
       <div class="label" style="margin-top:8px">Chapters</div><ol class="xchap" id="xchap"></ol>
       ${opts.embedded ? "" : `<div class="row"><a class="btn" href="#/t/${key}">Go to the ${esc(track?.title || "")} modules</a></div>`}`;
 
-    load().then(d => {
+    load().then(async d => {
       if (!alive) return;
       const X = d[key]; if (!X) { $("xscene").innerHTML = `<div class="xpad"><h2 class="xh">No video for this module yet.</h2></div>`; return; }
       const S = X.scenes;
@@ -151,7 +151,7 @@
       $("xcc").onclick = () => { $("xcc").classList.toggle("on"); $("xcap").classList.toggle("hide"); };
 
       // voices: recorded clips if present, then this browser's English voices, natural / Indian English first
-      const VKEY = "explainer-voice", RKEY = "explainer-rate";
+      const VKEY = "explainer-voice-v2", RKEY = "explainer-rate";
       $("xrate").value = localStorage.getItem(RKEY) || "1";
       $("xrate").onchange = () => { localStorage.setItem(RKEY, $("xrate").value); audio.playbackRate = rate(); if (playing && usingTTS) start(); };
       const score = v => { const n = v.name.toLowerCase(); let s = 0;
@@ -168,7 +168,6 @@
       $("xvoice").onchange = () => { voiceChoice = $("xvoice").value; localStorage.setItem(VKEY, voiceChoice); if (playing) start(); };
       fillVoices();
       if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => { const was = voiceChoice; fillVoices(); if (was !== voiceChoice && playing) start(); };
-      fetch(`audio/${key}-01.mp3`, { method: "HEAD" }).then(r => { if (r.ok && alive) { studio = true; fillVoices(); } }).catch(() => {});
 
       const onKey = e => {
         if (e.target.closest("input,textarea,select")) return;
@@ -180,6 +179,10 @@
       cleanup.push(() => document.removeEventListener("keydown", onKey));
       i = Math.min(Math.max(opts.start || 0, 0), S.length - 1);
       render(); progress();
+      // recorded narration (Kokoro, voice af_heart) is the default whenever the clips exist
+      const head = await fetch(`audio/${key}-01.mp3`, { method: "HEAD" }).then(r => r.ok).catch(() => false);
+      if (!alive) return;
+      if (head) { studio = true; fillVoices(); if (!localStorage.getItem(VKEY)) { voiceChoice = "studio"; $("xvoice").value = "studio"; } }
       if (document.body.classList.contains("static")) { $("xscene").querySelectorAll(".rv").forEach(el => el.classList.add("on")); return; } // screenshot mode
       if (opts.autoplay !== false) start();
     });
