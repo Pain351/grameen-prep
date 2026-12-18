@@ -261,3 +261,7 @@ textarea:focus { outline: none; border-color: var(--ink); }
 @keyframes xdraw { to { stroke-dashoffset: 0 } }
 @media (max-width: 700px) { .xstage { aspect-ratio: 4 / 5; } .xscene { grid-template-columns: 1fr; grid-template-rows: auto 1fr; padding: 7% 7%; }
   .xart { grid-row: 1; width: 48%; } }
+.xsel { display: inline-flex; align-items: center; gap: 6px; font: 11px var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.xsel select { font: 13px var(--sans); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 6px; height: 34px; padding: 0 8px; max-width: 220px; cursor: pointer; }
+.xsel select:hover { border-color: var(--ink); }
+@media (max-width: 700px) { .xbar { flex-wrap: wrap; } .xsel select { max-width: 150px; } }
