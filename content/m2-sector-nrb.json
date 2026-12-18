@@ -1,0 +1,399 @@
+{
+ "id": "m2-sector-nrb",
+ "title": "Nepal's microfinance sector, the crisis and NRB rules",
+ "why": "Your compulsory paper is about exactly this. Know the numbers, the six problems, the cycle that links them, and the rules NRB has made in response.",
+ "chunks": [
+  {
+   "id": "sn1",
+   "title": "How the sector is built",
+   "body": "<ul><li><b>Early 1990s:</b> the state-led regional <b>Grameen Bikas Banks</b> copied Bangladesh's Grameen model. Their 2014 merger created GBLBS.</li><li>Microfinances are <b>Class D</b> institutions licensed by NRB under <b>BAFIA 2073</b>, with rules in the <b>NRB Unified Directive</b> for MFIs.</li><li><b>Funding:</b> member savings plus <b>borrowing from commercial banks</b>. Banks must lend a share of their loans to the <b>deprived sector</b>, and MFIs are a channel for it.</li><li><b>Consolidation:</b> NRB pushed mergers. The number of MFIs fell from <b>91 (Dec 2019) to about 52</b>.</li></ul>",
+   "keyPoints": [
+    "Class D under BAFIA 2073",
+    "Funded by member savings + bank borrowing (deprived-sector lending)",
+    "MFIs fell from 91 to about 52 through mergers"
+   ],
+   "img": "meeting"
+  },
+  {
+   "id": "sn2",
+   "title": "The crisis in numbers",
+   "body": "<table><tr><th>Indicator</th><th>Figure</th></tr><tr><td>Sector NPL</td><td><b>2.6%</b> (mid-Jul 2022) → <b>7.2%</b> (mid-Apr 2025): nearly 3×</td></tr><tr><td>MFIs above 10% NPL</td><td><b>18</b> by May 2026</td></tr><tr><td>Microfinance borrowers blacklisted by CIB</td><td>3,600 (2023/24) → 5,800 (2024/25) → <b>21,600</b> (2025/26): 6× in two years</td></tr></table><p>Sources: FinDev Gateway citing NRB; Kathmandu Post / Asia News Network. A lawmaker's claim of a “true NPL of 20–25%” is unverified. Don't quote it as fact.</p>",
+   "keyPoints": [
+    "Sector NPL 2.6% → 7.2%",
+    "18 MFIs above 10% NPL",
+    "Blacklisted 3,600 → 21,600"
+   ],
+   "img": "debt"
+  },
+  {
+   "id": "sn3",
+   "title": "The six problems",
+   "body": "<ol><li><b>Over-indebtedness and multiple borrowing</b>: one household, many lenders; loans sized to targets, not cash flow.</li><li><b>Trust and backlash</b>: anti-microfinance protests since 2023, loan-waiver demands, wilful default.</li><li><b>Pricing and profitability</b>: the cap was replaced by base rate + ≤3 pp; provisions eat profit.</li><li><b>Funding and liquidity</b>: dependence on bank borrowing, so cost of funds follows bank liquidity.</li><li><b>Governance and mission drift</b>: growth targets, crowding into the same easy areas, weak internal control, shallow post-merger integration.</li><li><b>Operations and technology</b>: cash-heavy, paper, manual re-entry, fraud and cyber risk, low digital literacy.</li></ol>",
+   "keyPoints": [
+    "Over-indebtedness · trust · pricing · funding · governance · technology",
+    "Over-indebtedness is the root"
+   ]
+  },
+  {
+   "id": "sn4",
+   "title": "The vicious cycle, and where to break it",
+   "body": "<p><b>Growth targets</b> → <b>multiple loans</b> to the same borrower → <b>over-indebtedness</b> → <b>defaults</b> → provisions up, profit down → credit tightens, <b>trust is lost</b> → pressure to grow again.</p><p><b>Break it at three points:</b></p><ul><li><b>Before the loan:</b> responsible lending: CIB check, cash-flow appraisal, loan size linked to repayment capacity.</li><li><b>During the loan:</b> early warning: act at day 1–30, not day 90.</li><li><b>Throughout:</b> trust: transparent pricing in Nepali, fair collection, grievance handling.</li></ul>",
+   "keyPoints": [
+    "The cycle: targets → multiple loans → over-debt → defaults → lost trust",
+    "Break it: responsible lending · early warning · trust"
+   ]
+  },
+  {
+   "id": "sn5",
+   "title": "NRB's rules you must know",
+   "body": "<table><tr><th>Rule</th><th>Detail</th></tr><tr><td>Multiple borrowing</td><td>A borrower may owe at most <b>2 MFIs</b>; total MFI debt per borrower is capped</td></tr><tr><td>Group-loan ceiling</td><td><b>NPR 7 lakh</b> (raised from 5 lakh)</td></tr><tr><td>Pricing (from mid-July 2025)</td><td><b>Base rate + at most 3 percentage points</b>; base rate recalculated <b>quarterly</b>. Replaced the old flat interest cap</td></tr><tr><td>Dividend</td><td><b>No dividend if NPL &gt; 15%</b> (Aug 2025)</td></tr><tr><td>IT</td><td><b>IT Guidelines 2012</b>; <b>Cyber Resilience Guidelines 2023</b></td></tr><tr><td>AI</td><td><b>Draft</b> AI guidelines (Dec 2025): risk classification, AI steering committee, explainability, annual report to NRB</td></tr></table>",
+   "keyPoints": [
+    "Max 2 MFIs per borrower",
+    "Group loan ceiling NPR 7 lakh",
+    "Base rate + ≤3 pp, recalculated quarterly",
+    "No dividend above 15% NPL"
+   ]
+  },
+  {
+   "id": "sn6",
+   "title": "Client protection: the seven principles",
+   "body": "<ol><li>Appropriate product design and delivery</li><li><b>Prevention of over-indebtedness</b></li><li>Transparency (clear price and terms in the member's language)</li><li>Responsible pricing</li><li>Fair and respectful treatment (no abusive collection)</li><li>Privacy of client data</li><li>Complaint resolution mechanisms</li></ol><p>For GBLBS: Nepali repayment schedules (the CBS already prints them), SMS receipts, a grievance hotline with tracking, a staff code of conduct on collection, and financial-literacy minutes at every center meeting.</p>",
+   "keyPoints": [
+    "7 client-protection principles (Cerise+SPTF)",
+    "Trust is the sector's weakest point"
+   ]
+  },
+  {
+   "id": "sn7",
+   "title": "Solutions: problem by problem",
+   "body": "<table><tr><th>Problem</th><th>Solution</th></tr><tr><td>Over-indebtedness</td><td>CIB check on every loan, cash-flow appraisal, loan size linked to repayment capacity</td></tr><tr><td>Trust</td><td>Client protection, transparent pricing in Nepali, grievance hotline, financial literacy</td></tr><tr><td>Pricing and profit</td><td>Risk-based pricing within the base-rate framework; lower cost per client through digital</td></tr><tr><td>Funding</td><td>Grow member savings, long-term wholesale funds, asset-liability management</td></tr><tr><td>Governance</td><td>Independent board oversight, risk-based internal audit, real post-merger integration</td></tr><tr><td>Technology</td><td>Digital collections and receipts, strong CBS controls, cyber resilience</td></tr></table>",
+   "keyPoints": [
+    "Every problem has an institution-level fix",
+    "Policy-level fixes are NRB's job: mention briefly"
+   ],
+   "img": "shop"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "snf1",
+   "front": "Licence class and law for MFIs?",
+   "back": "<b>Class D</b> under <b>BAFIA 2073</b>"
+  },
+  {
+   "id": "snf2",
+   "front": "Sector NPL trend?",
+   "back": "<b>2.6%</b> (Jul 2022) → <b>7.2%</b> (Apr 2025)"
+  },
+  {
+   "id": "snf3",
+   "front": "Blacklisted MFI borrowers?",
+   "back": "3,600 → 5,800 → <b>21,600</b> (2023/24 → 2025/26)"
+  },
+  {
+   "id": "snf4",
+   "front": "MFIs above 10% NPL by May 2026?",
+   "back": "<b>18</b>"
+  },
+  {
+   "id": "snf5",
+   "front": "Max MFIs one borrower may owe?",
+   "back": "<b>2</b>"
+  },
+  {
+   "id": "snf6",
+   "front": "Group-loan ceiling?",
+   "back": "<b>NPR 7 lakh</b>"
+  },
+  {
+   "id": "snf7",
+   "front": "Pricing rule since July 2025?",
+   "back": "<b>Base rate + at most 3 pp</b>, base rate recalculated quarterly"
+  },
+  {
+   "id": "snf8",
+   "front": "Dividend rule?",
+   "back": "No dividend if NPL &gt; <b>15%</b>"
+  },
+  {
+   "id": "snf9",
+   "front": "The six problems?",
+   "back": "Over-indebtedness · trust · pricing · funding · governance · technology"
+  },
+  {
+   "id": "snf10",
+   "front": "Where to break the cycle?",
+   "back": "Responsible lending · early warning · trust"
+  },
+  {
+   "id": "snf11",
+   "front": "How many MFIs remain after mergers?",
+   "back": "About <b>52</b>, down from 91 (Dec 2019)"
+  },
+  {
+   "id": "snf12",
+   "front": "NRB IT and cyber documents?",
+   "back": "IT Guidelines <b>2012</b> · Cyber Resilience Guidelines <b>2023</b> · draft AI guidelines Dec 2025"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "snq1",
+   "q": "Sector NPL went from 2.6% (2022) to…",
+   "options": [
+    "4.1%",
+    "7.2%",
+    "11.9%",
+    "25%"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "7.2% by mid-April 2025."
+  },
+  {
+   "id": "snq2",
+   "q": "Under current NRB rules, a borrower may owe at most…",
+   "options": [
+    "1 MFI",
+    "2 MFIs",
+    "3 MFIs",
+    "No limit"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Two MFIs."
+  },
+  {
+   "id": "snq3",
+   "q": "The group-loan ceiling is…",
+   "options": [
+    "NPR 3 lakh",
+    "NPR 5 lakh",
+    "NPR 7 lakh",
+    "NPR 15 lakh"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Raised from 5 to 7 lakh."
+  },
+  {
+   "id": "snq4",
+   "q": "Since mid-July 2025, MFI lending rates are set by…",
+   "options": [
+    "A flat 15% cap",
+    "Base rate + up to 3 pp",
+    "The market, freely",
+    "The Finance Ministry"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Base rate + at most 3 percentage points."
+  },
+  {
+   "id": "snq5",
+   "q": "No dividend is allowed if NPL is above…",
+   "options": [
+    "5%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "15% (Aug 2025)."
+  },
+  {
+   "id": "snq6",
+   "q": "The root problem of the crisis is…",
+   "options": [
+    "Too much IT",
+    "Over-indebtedness and multiple borrowing",
+    "Low interest rates",
+    "Too few branches"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "One household, many lenders."
+  },
+  {
+   "id": "snq7",
+   "q": "CIB-blacklisted microfinance borrowers in 2025/26 were about…",
+   "options": [
+    "3,600",
+    "5,800",
+    "21,600",
+    "100,000"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Six times higher in two years."
+  },
+  {
+   "id": "snq8",
+   "q": "Which is a client-protection principle?",
+   "options": [
+    "Maximise disbursement",
+    "Prevention of over-indebtedness",
+    "Hide pricing",
+    "Collect at any cost"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "One of the seven principles."
+  },
+  {
+   "id": "snq9",
+   "q": "MFIs are funded mainly by…",
+   "options": [
+    "Government grants only",
+    "Member savings and borrowing from banks",
+    "Foreign donations only",
+    "Stock market"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Plus equity. Banks lend to MFIs under deprived-sector rules."
+  },
+  {
+   "id": "snq10",
+   "q": "NRB's AI guidelines are currently…",
+   "options": [
+    "Final law",
+    "A draft (Dec 2025)",
+    "Not planned",
+    "Only for banks"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Say “draft” unless you've seen a final version."
+  }
+ ],
+ "explain": [
+  {
+   "id": "snx1",
+   "prompt": "What are the major problems facing Nepal's microfinance sector? (Your paper, in two minutes.)",
+   "modelAnswer": "Credit quality has broken: sector NPL went from 2.6% in 2022 to 7.2% in 2025, 18 MFIs are above 10%, and CIB blacklisting rose from 3,600 to 21,600 borrowers. The root is over-indebtedness: one household borrowing from many lenders, with loans sized to targets. Around it sit five more problems: trust and backlash, pricing and profitability under the base-rate framework, dependence on bank funding, governance and mission drift, and paper-and-cash operations with rising fraud and cyber risk. They form a cycle — targets, multiple loans, over-debt, defaults, lost trust — that we must break with responsible lending, early warning and trust.",
+   "keyPoints": [
+    {
+     "label": "Numbers",
+     "keywords": [
+      "7.2",
+      "2.6",
+      "21,600",
+      "21600"
+     ]
+    },
+    {
+     "label": "Over-indebtedness root",
+     "keywords": [
+      "over-indebted",
+      "multiple"
+     ]
+    },
+    {
+     "label": "Other problems",
+     "keywords": [
+      "trust",
+      "pricing",
+      "funding",
+      "governance"
+     ]
+    },
+    {
+     "label": "Cycle + break points",
+     "keywords": [
+      "cycle",
+      "loop",
+      "early warning",
+      "responsible"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snx2",
+   "prompt": "Explain NRB's main recent rules for microfinance and why each exists.",
+   "modelAnswer": "A borrower may owe at most two MFIs, and total MFI debt is capped, to stop multiple borrowing. The group-loan ceiling is NPR 7 lakh, to keep loans within the group-guarantee model. Pricing moved from a flat cap to base rate plus at most 3 percentage points, recalculated quarterly, so prices reflect real costs but stay disciplined. No dividend is allowed when NPL is above 15%, so weak institutions keep capital. Plus the IT Guidelines 2012, the Cyber Resilience Guidelines 2023 and draft AI guidelines.",
+   "keyPoints": [
+    {
+     "label": "2 MFIs",
+     "keywords": [
+      "two mfi",
+      "2 mfi",
+      "two micro"
+     ]
+    },
+    {
+     "label": "7 lakh",
+     "keywords": [
+      "7 lakh",
+      "seven lakh"
+     ]
+    },
+    {
+     "label": "Base rate + 3pp",
+     "keywords": [
+      "base rate"
+     ]
+    },
+    {
+     "label": "15% dividend",
+     "keywords": [
+      "15"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

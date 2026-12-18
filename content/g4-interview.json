@@ -1,0 +1,339 @@
+{
+ "id": "g4-interview",
+ "title": "Interview drill: what they'll ask and how to answer",
+ "why": "The last stretch: your story, the hard questions, and calm structured answers. Practise the Explain tab out loud.",
+ "chunks": [
+  {
+   "id": "iv1",
+   "title": "How the day runs",
+   "body": "<ul><li><b>When:</b> Saturday 2083/09/04 (19 Dec 2026), from <b>1:15 PM</b>, GBLBS head office, Butwal. <b>Roll 306.</b> Arrive 45 minutes early.</li><li><b>Format:</b> presentation(s) first, then panel questions. The compulsory paper has a <b>10-slide maximum</b>; the IT presentation has no slide limit.</li><li><b>Carry:</b> admit card, citizenship, certificates (originals and copies), both decks on a USB stick <b>and</b> as PDFs, plus a printed copy of the slides.</li><li><b>Dress and manner:</b> formal; greet the panel; sit when invited; speak slowly; it's fine to say “Let me think for a second”.</li></ul>",
+   "keyPoints": [
+    "1:15 PM, Butwal HO, roll 306, arrive early",
+    "USB + PDF + printout of both decks",
+    "Slow, structured, honest"
+   ],
+   "img": "team"
+  },
+  {
+   "id": "iv2",
+   "title": "Your story: tell me about yourself (60–90 seconds)",
+   "body": "<p><b>Structure: Past → Present → Why this role.</b></p><ol><li><b>Past:</b> BSc (Hons) in <b>Ethical Hacking and Cybersecurity</b>, First Class, Softwarica College / Coventry University (2025). Hands-on practice through security certifications (TCM) and labs on Hack The Box and TryHackMe.</li><li><b>Present:</b> what I do now, and the most relevant project: something I secured, built or improved.</li><li><b>Why this role:</b> microfinance is where technology changes real lives; GBLBS is at a turning point (merger, NPL, digital); my security strength plus a practical operations mindset fit what the role needs now.</li></ol><p>End with one sentence: <i>“I want to help Grameen Bikas become faster, safer and more trusted.”</i></p>",
+   "keyPoints": [
+    "Past → present → why this role",
+    "Lead with security strength, bridge to operations",
+    "End with a one-sentence purpose"
+   ]
+  },
+  {
+   "id": "iv3",
+   "title": "The hard questions, answered",
+   "body": "<table><tr><th>Question</th><th>Core of the answer</th></tr><tr><td>You have little banking experience.</td><td>True, so I studied our operations in depth (CBS manual, workflow, Day End entries, NPL). Security and systems thinking transfer directly; I learn fast and will lean on operations colleagues.</td></tr><tr><td>Should we replace Uranus?</td><td>Not first. Write a requirements catalogue (fit–gap), build an integration layer and our own data warehouse, and strengthen the contract (SLA, data export, change board, audit, exit). Replace only if critical gaps remain.</td></tr><tr><td>How can IT reduce NPL?</td><td>Capture collections in real time; PAR 1–30 dashboards weekly; CIB check on every loan; flag top-ups to borrowers in arrears; an explainable early-warning model using attendance codes; SMS reminders in Nepali.</td></tr><tr><td>Limited budget: what first?</td><td>Security and data basics (MFA, access review, exception reports, DR test). They are cheap and high-impact. Then use the DFA and tablet modules we already pay for.</td></tr><tr><td>A cyber incident happens. What do you do?</td><td>Contain, preserve evidence, inform management and NRB as required, restore from clean backups, communicate with members, then a lessons-learned review.</td></tr><tr><td>How do you lead a team?</td><td>Clear priorities, written SOPs, regular check-ins, training, measure results, and credit the team.</td></tr></table>",
+   "keyPoints": [
+    "Admit gaps, then show what you did about them",
+    "Never 'replace everything': fix fit, data, controls",
+    "Answer with steps and measures"
+   ]
+  },
+  {
+   "id": "iv4",
+   "title": "Technical rapid-fire: one-line answers",
+   "body": "<table><tr><th>Term</th><th>One line</th></tr><tr><td>CBS</td><td>One central system recording every customer, account and transaction for all branches in real time</td></tr><tr><td>Maker-checker</td><td>One person enters, a second approves: no single person can complete a sensitive transaction</td></tr><tr><td>RPO / RTO</td><td>Maximum data loss tolerated / maximum downtime tolerated</td></tr><tr><td>MFA</td><td>Login needs two kinds of proof: something you know + something you have or are</td></tr><tr><td>VAPT</td><td>Vulnerability assessment and penetration testing</td></tr><tr><td>PAR 30</td><td>Outstanding balance of loans more than 30 days overdue ÷ total portfolio</td></tr><tr><td>NPL</td><td>Loans overdue beyond the regulatory threshold (non-performing)</td></tr><tr><td>Base rate</td><td>NRB pricing floor; lending rate ≤ base rate + 3 percentage points</td></tr><tr><td>Digitization vs digitalization</td><td>Paper to digital vs changing the process itself with digital</td></tr><tr><td>API</td><td>A defined way for two systems to talk to each other</td></tr></table>",
+   "keyPoints": [
+    "Short definitions, then a GBLBS example",
+    "RPO = data, RTO = time"
+   ]
+  },
+  {
+   "id": "iv5",
+   "title": "Questions to ask the panel at the end",
+   "body": "<ul><li>“What would success in this role look like after the first year?”</li><li>“How far has the Samaj data and code integration come?”</li><li>“Which Uranus digital modules are already live in the branches?”</li><li>“How is the IT team structured today?”</li></ul><p>Ask one or two, not all four. It shows you are already thinking like the person in the job.</p>",
+   "keyPoints": [
+    "Ask 1–2 thoughtful questions",
+    "Show you're already thinking about the job"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ivf1",
+   "front": "Interview time and place?",
+   "back": "Sat 2083/09/04, <b>1:15 PM</b>, GBLBS head office, <b>Butwal</b>. Roll <b>306</b>"
+  },
+  {
+   "id": "ivf2",
+   "front": "Structure for 'Tell me about yourself'?",
+   "back": "<b>Past → present → why this role</b>, 60–90 seconds"
+  },
+  {
+   "id": "ivf3",
+   "front": "Your degree?",
+   "back": "BSc (Hons) <b>Ethical Hacking and Cybersecurity</b>, First Class, Softwarica / Coventry (2025)"
+  },
+  {
+   "id": "ivf4",
+   "front": "Should we replace Uranus? (short)",
+   "back": "Not first: fit–gap, integration layer, own data warehouse, stronger contract. Replace only if critical gaps remain"
+  },
+  {
+   "id": "ivf5",
+   "front": "First thing with a limited budget?",
+   "back": "MFA, access review, exception reports, DR test; then the DFA and tablet modules already paid for"
+  },
+  {
+   "id": "ivf6",
+   "front": "RPO vs RTO?",
+   "back": "RPO = max <b>data</b> loss · RTO = max <b>downtime</b>"
+  },
+  {
+   "id": "ivf7",
+   "front": "Maker-checker?",
+   "back": "One enters, another approves"
+  },
+  {
+   "id": "ivf8",
+   "front": "Incident response order?",
+   "back": "Prepare → detect → contain → eradicate → recover → lessons learned"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "ivq1",
+   "q": "The panel says, “You don't have banking experience.” Best response?",
+   "options": [
+    "Disagree strongly",
+    "Admit it, show how you studied operations, and link your strengths",
+    "Change the subject",
+    "Say banking is easy"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Honest + evidence + bridge."
+  },
+  {
+   "id": "ivq2",
+   "q": "Asked “Should we replace our CBS?”, the strongest answer is…",
+   "options": [
+    "Yes, immediately",
+    "Never",
+    "Not first: fit–gap, integration layer, data warehouse, stronger contract; replace only if critical gaps remain",
+    "Ask the vendor"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Shows judgement, cost awareness and control."
+  },
+  {
+   "id": "ivq3",
+   "q": "With a very limited budget, the first IT priority is…",
+   "options": [
+    "New CBS",
+    "AI chatbot",
+    "MFA, access review, exception reports and a DR test",
+    "New laptops for all"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Cheap, high-impact, and expected by NRB."
+  },
+  {
+   "id": "ivq4",
+   "q": "RTO means…",
+   "options": [
+    "Max data loss",
+    "Max downtime allowed",
+    "Return to office",
+    "Risk transfer option"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Recovery Time Objective."
+  },
+  {
+   "id": "ivq5",
+   "q": "During a ransomware attack, your first step is…",
+   "options": [
+    "Pay quickly",
+    "Contain: isolate affected systems",
+    "Post on social media",
+    "Reinstall Windows everywhere"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Contain first, preserve evidence, then eradicate and recover."
+  },
+  {
+   "id": "ivq6",
+   "q": "A good closing question to the panel is…",
+   "options": [
+    "What is the salary?",
+    "How far has the Samaj data integration come?",
+    "Can I work from home?",
+    "None"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Shows you're thinking about the actual work."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ivx1",
+   "prompt": "Tell me about yourself. (Write your 60–90 second answer.)",
+   "modelAnswer": "I completed a BSc (Hons) in Ethical Hacking and Cybersecurity with First Class honours from Softwarica College and Coventry University in 2025, and I've kept building hands-on skills through TCM certifications and labs on Hack The Box and TryHackMe. [Present role and most relevant project.] I applied to Grameen Bikas because microfinance is where technology changes real lives, and the institution is at a turning point: a merger, rising NPL and a chance to digitise. My strength in security, combined with a practical operations mindset, is what this role needs now. I want to help Grameen Bikas become faster, safer and more trusted.",
+   "keyPoints": [
+    {
+     "label": "Degree / security background",
+     "keywords": [
+      "cyber",
+      "ethical hacking",
+      "security"
+     ]
+    },
+    {
+     "label": "Hands-on proof",
+     "keywords": [
+      "hack the box",
+      "tryhackme",
+      "tcm",
+      "lab",
+      "project"
+     ]
+    },
+    {
+     "label": "Why GBLBS",
+     "keywords": [
+      "grameen",
+      "microfinance",
+      "merger",
+      "npl"
+     ]
+    },
+    {
+     "label": "Closing purpose",
+     "keywords": [
+      "faster",
+      "safer",
+      "trusted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ivx2",
+   "prompt": "How will you use IT to reduce NPL at GBLBS?",
+   "modelAnswer": "Act at day 1, not day 90. Capture collections in real time on tablets so arrears are visible the same day; give regional offices weekly PAR 1–30 dashboards; run a CIB check and cash-flow appraisal on every loan; automatically flag top-ups to borrowers in arrears; build an explainable early-warning model using repayment history and attendance codes like B; send Nepali SMS and voice reminders. The model recommends and staff decide, under NRB's draft AI guidelines.",
+   "keyPoints": [
+    {
+     "label": "Real-time capture",
+     "keywords": [
+      "real time",
+      "real-time",
+      "tablet",
+      "same day"
+     ]
+    },
+    {
+     "label": "PAR / dashboards",
+     "keywords": [
+      "par",
+      "dashboard"
+     ]
+    },
+    {
+     "label": "CIB",
+     "keywords": [
+      "cib",
+      "credit information"
+     ]
+    },
+    {
+     "label": "Early-warning model",
+     "keywords": [
+      "early warning",
+      "early-warning",
+      "model",
+      "ai"
+     ]
+    },
+    {
+     "label": "Human decides",
+     "keywords": [
+      "people decide",
+      "staff decide",
+      "human",
+      "explain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ivx3",
+   "prompt": "A branch reports that member money was collected but never posted. What do you do?",
+   "modelAnswer": "Contain and verify: freeze the officer's correction rights, compare the paper sheets, member passbooks and CBS postings, and call affected members. Involve Internal Audit and the branch manager, and preserve evidence. Fix the system cause: maker-checker and a daily exception report on corrections, SMS receipts for every collection so members see what was posted, and tablet capture so there's no gap between collecting and posting. Report as required and follow HR and legal procedure.",
+   "keyPoints": [
+    {
+     "label": "Contain / verify",
+     "keywords": [
+      "freeze",
+      "verify",
+      "compare",
+      "contain"
+     ]
+    },
+    {
+     "label": "Audit / evidence",
+     "keywords": [
+      "audit",
+      "evidence"
+     ]
+    },
+    {
+     "label": "SMS receipts",
+     "keywords": [
+      "sms",
+      "receipt"
+     ]
+    },
+    {
+     "label": "Process fix",
+     "keywords": [
+      "maker",
+      "exception",
+      "tablet"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

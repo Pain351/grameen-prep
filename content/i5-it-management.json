@@ -1,0 +1,415 @@
+{
+ "id": "i5-it-management",
+ "title": "Managing IT in a bank: governance, vendors, DR, projects",
+ "why": "A Senior Manager (IT) is judged less on commands and more on governance: policies, vendors, risk, budgets and projects. This is the management layer panels probe.",
+ "chunks": [
+  {
+   "id": "im1",
+   "title": "IT governance in plain words",
+   "body": "<p><b>IT governance</b> = making sure IT spending and risk serve the institution's goals, with clear decision rights.</p><ul><li><b>Board / Risk Committee:</b> approves IT strategy, IT policy and risk appetite; receives the cyber report.</li><li><b>IT Steering Committee</b> (CEO, Deputy CEO, Operations, Finance, Risk, IT): prioritises projects and approves budgets.</li><li><b>IT department:</b> runs operations, security, projects and vendors.</li><li><b>Internal Audit:</b> independently checks IT controls (IS audit).</li></ul><p>Frameworks to name: <b>COBIT</b> (governance), <b>ITIL</b> (service management: incident, change, problem), <b>ISO 27001</b> (information security management), <b>NIST CSF</b> (Identify · Protect · Detect · Respond · Recover).</p>",
+   "keyPoints": [
+    "Board sets direction, Steering Committee prioritises, IT executes, Audit checks",
+    "COBIT · ITIL · ISO 27001 · NIST CSF"
+   ],
+   "img": "team"
+  },
+  {
+   "id": "im2",
+   "title": "NRB's IT rulebook",
+   "body": "<ul><li><b>NRB Information Technology Guidelines (2012):</b> IT governance, IT policy, information security, IS audit, business continuity, outsourcing, e-banking controls.</li><li><b>Cyber Resilience Guidelines (2023)</b>: governance, identification, protection, detection, response and recovery, plus third-party risk and incident reporting.</li><li><b>Risk Management Guidelines</b> for MFIs: IT and operational risk are part of the enterprise risk framework.</li><li><b>Draft AI guidelines (Dec 2025):</b> AI inventory, risk classification, steering committee, explainability, human oversight, annual reporting.</li></ul><p>Practical meaning: an <b>approved IT policy</b>, an <b>annual IS audit</b>, regular <b>VAPT</b>, a tested <b>BCP/DR</b>, <b>vendor risk management</b>, and <b>timely incident reporting</b> to NRB.</p>",
+   "keyPoints": [
+    "IT Guidelines 2012 · Cyber Resilience 2023 · draft AI Dec 2025",
+    "Policy, IS audit, VAPT, BCP/DR, vendor risk, incident reporting"
+   ],
+   "img": "security"
+  },
+  {
+   "id": "im3",
+   "title": "Generic CBS vs a tailored system",
+   "body": "<p>Uranus serves 30+ MFIs on one shared product. That gives low cost and fast updates, but <b>GBLBS's process must bend to the software</b>: report formats, Samaj-era products, center rules, approval flows.</p><table><tr><th>Option</th><th>Pros</th><th>Cons</th></tr><tr><td>Stay generic</td><td>Cheap, maintained</td><td>Fit gaps, workarounds, Excel side-systems</td></tr><tr><td>Replace the CBS</td><td>Full fit (in theory)</td><td>Costly, 12–24+ months, migration risk (Laxmi Laghubitta's migration took about 18 months)</td></tr><tr><td><b>Tailor around the core</b></td><td>Keep the stable core; own the edges</td><td>Needs an integration skill set and good contracts</td></tr></table><p><b>Tailor around the core</b> = a requirements catalogue (fit–gap), change requests through a change board, an <b>API / integration layer</b>, <b>our own data warehouse</b> for reports and AI, and a contract with SLA, data export, escrow and exit terms.</p>",
+   "keyPoints": [
+    "Shared product = process bends to software",
+    "Don't rip it out: tailor around the core",
+    "Own the data, the integration layer and the contract"
+   ],
+   "img": "puzzle"
+  },
+  {
+   "id": "im4",
+   "title": "Vendor management",
+   "body": "<ul><li><b>SLA:</b> uptime (e.g. 99.5%+), response and resolution times by severity, penalties.</li><li><b>Data:</b> GBLBS owns the data; full export on request; data stays in Nepal per regulation; encryption.</li><li><b>Security:</b> the vendor's VAPT and ISO certifications, right to audit, breach notification within hours.</li><li><b>Change:</b> a change board, UAT before release, release notes, rollback plan.</li><li><b>Exit:</b> escrow of source code or full data, a transition-assistance clause.</li><li><b>Review:</b> a quarterly performance review with a ticket and uptime report.</li></ul>",
+   "keyPoints": [
+    "SLA · data ownership · audit rights · change control · exit plan",
+    "Review the vendor quarterly with data"
+   ]
+  },
+  {
+   "id": "im5",
+   "title": "Business continuity and disaster recovery",
+   "body": "<ul><li><b>BIA (Business Impact Analysis):</b> which processes matter most and how long they can stop.</li><li><b>RPO</b> = maximum data you can lose (e.g. 15 minutes). <b>RTO</b> = maximum downtime (e.g. 4 hours).</li><li><b>DR site:</b> a replica in a different seismic zone. Nepal is earthquake-prone, so Kathmandu and Butwal should not share one fault risk.</li><li><b>Backups: 3-2-1</b>: 3 copies, 2 media, 1 off-site / offline (protects against ransomware).</li><li><b>Test:</b> at least a yearly DR drill: fail over, run a day, fail back, and document it.</li><li><b>Branch level:</b> offline collection on tablets, 4G backup links, a paper fallback SOP, UPS and solar.</li></ul>",
+   "keyPoints": [
+    "RPO = data loss, RTO = downtime",
+    "3-2-1 backups, one offline",
+    "Test DR yearly; branch offline mode"
+   ]
+  },
+  {
+   "id": "im6",
+   "title": "Incident response",
+   "body": "<ol><li><b>Prepare:</b> plan, contacts, logging, playbooks for ransomware, phishing and fraud.</li><li><b>Detect and analyse:</b> alerts, user reports, severity.</li><li><b>Contain:</b> isolate machines, disable accounts, block IPs.</li><li><b>Eradicate:</b> remove the cause, patch, reset credentials.</li><li><b>Recover:</b> restore from clean backups, monitor closely.</li><li><b>Lessons learned:</b> root cause, fix controls, report.</li></ol><p>Report to management at once and to <b>NRB within the required timeframe</b>. Preserve evidence for police / the Cyber Bureau. Tell affected members honestly.</p>",
+   "keyPoints": [
+    "Prepare → detect → contain → eradicate → recover → learn",
+    "Report to NRB; preserve evidence; tell members"
+   ]
+  },
+  {
+   "id": "im7",
+   "title": "Running IT projects",
+   "body": "<ul><li><b>Business case:</b> problem, options, cost, benefit, risk.</li><li><b>Pilot first:</b> one region (e.g. Butwal), measure, then scale.</li><li><b>Change management (ADKAR):</b> Awareness → Desire → Knowledge → Ability → Reinforcement. Field staff and members must want the change.</li><li><b>Training:</b> train-the-trainer in each regional office; Nepali-language guides and short videos.</li><li><b>Measure:</b> KPIs before and after: time per meeting, re-entry errors, PAR, cost per client.</li></ul>",
+   "keyPoints": [
+    "Business case → pilot → measure → scale",
+    "People adopt change, not systems",
+    "KPIs before and after"
+   ],
+   "img": "tablet"
+  },
+  {
+   "id": "im8",
+   "title": "Money: TCO, ROI, NPV, payback",
+   "body": "<ul><li><b>TCO (Total Cost of Ownership):</b> purchase + implementation + training + support + hardware refresh over 3–5 years.</li><li><b>ROI</b> = (benefit − cost) ÷ cost.</li><li><b>Payback</b> = years until cumulative benefit = cost.</li><li><b>NPV</b> = present value of future benefits − cost (discount at the cost of funds).</li></ul><p><b>Illustration:</b> tablets for 1,000 field staff at Rs 25,000 = Rs 2.5 crore. If they save 30 minutes per staff per day of re-entry and reduce errors and fraud, the benefit can pay it back in roughly 2–3 years. <i>Say these are illustrative numbers to be validated in a pilot.</i></p>",
+   "keyPoints": [
+    "TCO is more than the price",
+    "ROI, payback, NPV",
+    "Illustrative numbers → validate in a pilot"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "imf1",
+   "front": "IT governance in one line?",
+   "back": "Decision rights and oversight so IT spend and risk serve the institution's goals"
+  },
+  {
+   "id": "imf2",
+   "front": "Four frameworks?",
+   "back": "COBIT · ITIL · ISO 27001 · NIST CSF"
+  },
+  {
+   "id": "imf3",
+   "front": "NIST CSF functions?",
+   "back": "Identify · Protect · Detect · Respond · Recover (+ Govern in CSF 2.0)"
+  },
+  {
+   "id": "imf4",
+   "front": "NRB IT guideline year?",
+   "back": "<b>2012</b>; Cyber Resilience Guidelines <b>2023</b>"
+  },
+  {
+   "id": "imf5",
+   "front": "RPO vs RTO?",
+   "back": "RPO = max <b>data</b> loss · RTO = max <b>downtime</b>"
+  },
+  {
+   "id": "imf6",
+   "front": "3-2-1 backups?",
+   "back": "3 copies · 2 media · 1 off-site / offline"
+  },
+  {
+   "id": "imf7",
+   "front": "Tailor around the core means…",
+   "back": "Keep the CBS; add a fit–gap catalogue, change board, API layer, own data warehouse, strong contract"
+  },
+  {
+   "id": "imf8",
+   "front": "Key vendor-contract clauses?",
+   "back": "SLA, data ownership and export, audit rights, breach notice, change control, escrow / exit"
+  },
+  {
+   "id": "imf9",
+   "front": "ADKAR?",
+   "back": "Awareness · Desire · Knowledge · Ability · Reinforcement"
+  },
+  {
+   "id": "imf10",
+   "front": "TCO?",
+   "back": "All costs over the life: buy, implement, train, support, refresh"
+  },
+  {
+   "id": "imf11",
+   "front": "ROI formula?",
+   "back": "(Benefit − cost) ÷ cost"
+  },
+  {
+   "id": "imf12",
+   "front": "Incident-response steps?",
+   "back": "Prepare → detect → contain → eradicate → recover → lessons learned"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "imq1",
+   "q": "Who approves the IT strategy and policy?",
+   "options": [
+    "The vendor",
+    "The Board / its committee",
+    "Branch managers",
+    "Field officers"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "The board (often via its Risk Committee) approves; IT executes."
+  },
+  {
+   "id": "imq2",
+   "q": "RPO measures…",
+   "options": [
+    "Max downtime",
+    "Max data loss",
+    "Uptime",
+    "Cost"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Recovery Point Objective."
+  },
+  {
+   "id": "imq3",
+   "q": "The best ransomware defence for backups is…",
+   "options": [
+    "One copy on the same server",
+    "3-2-1 with one offline copy",
+    "No backups",
+    "USB only"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "An offline copy can't be encrypted by the attacker."
+  },
+  {
+   "id": "imq4",
+   "q": "Laxmi Laghubitta's CBS migration took about…",
+   "options": [
+    "1 month",
+    "6 months",
+    "18 months",
+    "5 years"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "About 18 months: replacements are slow and risky."
+  },
+  {
+   "id": "imq5",
+   "q": "“Tailor around the core” includes…",
+   "options": [
+    "Deleting the CBS",
+    "An API layer and our own data warehouse",
+    "Only Excel",
+    "Hiring more cashiers"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Keep the core, own the edges."
+  },
+  {
+   "id": "imq6",
+   "q": "Which framework is for IT service management?",
+   "options": [
+    "COBIT",
+    "ITIL",
+    "NIST",
+    "Basel"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "ITIL: incident, change, problem."
+  },
+  {
+   "id": "imq7",
+   "q": "A DR site should ideally be…",
+   "options": [
+    "In the same building",
+    "In a different seismic zone",
+    "In the branch",
+    "Not needed"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Nepal is earthquake-prone."
+  },
+  {
+   "id": "imq8",
+   "q": "The first step after detecting an attack is…",
+   "options": [
+    "Eradicate",
+    "Contain",
+    "Lessons learned",
+    "Announce publicly"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Contain first to stop the spread."
+  },
+  {
+   "id": "imq9",
+   "q": "Before scaling tablets to all 194 branches, you should…",
+   "options": [
+    "Buy all at once",
+    "Pilot one region and measure",
+    "Skip training",
+    "Wait 5 years"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Pilot → measure → scale."
+  },
+  {
+   "id": "imq10",
+   "q": "ROI of a project that costs 100 and returns 150 is…",
+   "options": [
+    "50%",
+    "150%",
+    "100%",
+    "33%"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "(150 − 100) ÷ 100 = 50%."
+  }
+ ],
+ "explain": [
+  {
+   "id": "imx1",
+   "prompt": "Our CBS is a generic shared product. What would you do about it?",
+   "modelAnswer": "Not replace it first. Uranus is cloud-based, stable and already offers DFA, tablet, mPassbook and SMS modules. I would build a requirements catalogue to see the fit gaps; push the gaps through a change board with the vendor; build our own integration layer and data warehouse so reports, dashboards and AI don't depend on the vendor; and strengthen the contract with SLA, data export, audit rights, DR tests and an exit plan. Only if critical gaps remain after that would I build a business case for replacement, remembering that migrations like Laxmi Laghubitta's took about 18 months.",
+   "keyPoints": [
+    {
+     "label": "Don't replace first",
+     "keywords": [
+      "not replace",
+      "don't replace",
+      "not first"
+     ]
+    },
+    {
+     "label": "Fit-gap",
+     "keywords": [
+      "fit",
+      "gap",
+      "requirement"
+     ]
+    },
+    {
+     "label": "Integration / data warehouse",
+     "keywords": [
+      "api",
+      "integration",
+      "warehouse",
+      "data layer"
+     ]
+    },
+    {
+     "label": "Contract",
+     "keywords": [
+      "sla",
+      "contract",
+      "exit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imx2",
+   "prompt": "How would you set up disaster recovery for GBLBS?",
+   "modelAnswer": "Start with a business impact analysis to set RPO and RTO per system, for example 15 minutes and 4 hours for the CBS. Ensure the vendor runs a DR site in a different seismic zone, with replication, and test failover at least yearly with documentation. Keep 3-2-1 backups including an offline copy of our own data. At branch level: tablets that work offline, 4G backup links, UPS or solar, and a paper fallback SOP. Report results to the Risk Committee.",
+   "keyPoints": [
+    {
+     "label": "BIA / RPO / RTO",
+     "keywords": [
+      "rpo",
+      "rto",
+      "impact"
+     ]
+    },
+    {
+     "label": "DR site + test",
+     "keywords": [
+      "dr site",
+      "failover",
+      "drill",
+      "test"
+     ]
+    },
+    {
+     "label": "Backups",
+     "keywords": [
+      "3-2-1",
+      "backup",
+      "offline"
+     ]
+    },
+    {
+     "label": "Branch continuity",
+     "keywords": [
+      "branch",
+      "4g",
+      "offline",
+      "ups"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

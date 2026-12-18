@@ -1,0 +1,286 @@
+{
+ "gblbs": {
+  "title": "GBLBS in three minutes",
+  "scenes": [
+   {
+    "img": "branch",
+    "kicker": "Who they are",
+    "title": "A national Grameen-model microfinance",
+    "points": [
+     "Class D, licensed by Nepal Rastra Bank",
+     "Head office in Butwal",
+     "Mostly rural women, in groups of five"
+    ],
+    "say": "Grameen Bikas Laghubitta is a Class D microfinance, licensed by Nepal Rastra Bank, with its head office in Butwal. It lends mostly to rural women through the Grameen model. Five women form a group, groups form a center, and the center meets on a fixed cycle. Peer guarantee replaces collateral."
+   },
+   {
+    "img": "team",
+    "kicker": "History",
+    "title": "Five banks became one, then Samaj joined",
+    "points": [
+     "Shrawan 30, 2071: five regional Grameen Bikas Banks merge",
+     "Kartik 2, 2082: one institution with Samaj Laghubitta",
+     "Share swap one to one"
+    ],
+    "say": "In the early nineteen nineties, the state created five regional Grameen Bikas Banks. On Shrawan thirty, twenty seventy one, they merged into one national institution. Then, from Kartik two, twenty eighty two, Samaj Laghubitta of Malangwa joined, with a one to one share swap. Integrating that data and those habits is still an IT priority."
+   },
+   {
+    "img": "network",
+    "kicker": "Scale",
+    "title": "194 branches, 59 districts",
+    "points": [
+     "225,646 active clients",
+     "1,011 staff, about 223 clients each",
+     "Five regional offices supervise the branches"
+    ],
+    "say": "Today the network has one hundred ninety four branches across fifty nine districts, serving about two hundred twenty five thousand clients with just over one thousand staff. Five regional offices, in Biratnagar, Janakpur, Butwal, Nepalgunj and Dhangadhi, supervise the branches."
+   },
+   {
+    "img": "debt",
+    "kicker": "The pressure",
+    "title": "NPL rose to 11.89 percent",
+    "points": [
+     "4.69% → 6.72% → 11.89% (unaudited)",
+     "Q1 profit about 3 crore, down about 75%",
+     "Sector average is about 7.2%"
+    ],
+    "say": "The challenge is asset quality. The non-performing loan ratio rose from four point six nine percent to eleven point eight nine percent in the latest quarter, unaudited. Quarterly profit fell by about three quarters. Always frame this as sector stress, and as the reason early warning and clean data are urgent."
+   },
+   {
+    "img": "cash",
+    "kicker": "Inside a branch",
+    "title": "One collection, handled four times",
+    "points": [
+     "Paper at the center meeting",
+     "Cash carried back, then re-typed",
+     "Branch approves, Day End by hand"
+    ],
+    "say": "Inside a branch, the field officer collects cash and marks attendance on paper, carries the cash back, re-types it into the Uranus core banking system, and the manager approves. One collection is touched four times. That means errors, cash risk and late visibility."
+   },
+   {
+    "img": "officer",
+    "kicker": "Your role",
+    "title": "Senior Manager, IT",
+    "points": [
+     "Days 1 to 30: listen and stabilise",
+     "Days 31 to 60: MFA, exception reports, dashboards",
+     "Days 61 to 90: tablet pilot and IT strategy"
+    ],
+    "say": "Your role is Senior Manager, IT. In the first thirty days, listen and stabilise. In the next thirty, deliver quick wins: multi-factor login, exception reports and an arrears dashboard. By day ninety, plan the big moves: a tablet pilot and an IT strategy for the board."
+   }
+  ]
+ },
+ "mf": {
+  "title": "Microfinance in three minutes",
+  "scenes": [
+   {
+    "img": "meeting",
+    "kicker": "The model",
+    "title": "Lending without collateral",
+    "points": [
+     "Groups of five guarantee each other",
+     "Small, frequent repayments",
+     "Bigger loans for good records"
+    ],
+    "say": "Banks avoid the poor because they have no collateral and no credit history. Microfinance solves this with groups. Members choose trustworthy partners, watch each other, and repay in small, frequent instalments. Repay on time, and the next loan is bigger."
+   },
+   {
+    "img": "debt",
+    "kicker": "The crisis",
+    "title": "Credit quality has broken",
+    "points": [
+     "Sector NPL 2.6% → 7.2%",
+     "18 MFIs above 10% NPL",
+     "Blacklisted borrowers 3,600 → 21,600"
+    ],
+    "say": "Across Nepal, the sector's non-performing loans rose from two point six percent in twenty twenty two to seven point two percent in twenty twenty five. Eighteen institutions are above ten percent, and borrowers blacklisted by the credit bureau rose six times in two years."
+   },
+   {
+    "img": "shop",
+    "kicker": "The root",
+    "title": "One borrower, many lenders",
+    "points": [
+     "Growth targets push more loans",
+     "No lender sees the total debt",
+     "Over-indebtedness, then default"
+    ],
+    "say": "The root problem is over-indebtedness. Many lenders crowd the same areas and lend to the same households. Each lender sees only its own loan, so no one sees the total debt. That cycle ends in default and lost trust."
+   },
+   {
+    "img": "security",
+    "kicker": "The rules",
+    "title": "How NRB responded",
+    "points": [
+     "At most 2 MFIs per borrower",
+     "Group-loan ceiling NPR 7 lakh",
+     "Base rate plus at most 3 points; no dividend above 15% NPL"
+    ],
+    "say": "Nepal Rastra Bank responded. A borrower may owe at most two microfinances. The group loan ceiling is seven lakh rupees. Interest is now base rate plus at most three percentage points, recalculated each quarter. And no dividend is allowed if NPL is above fifteen percent."
+   },
+   {
+    "img": "cash",
+    "kicker": "The numbers",
+    "title": "Why bad loans hit profit twice",
+    "points": [
+     "Interest goes to suspense, not income",
+     "Provisions are charged as expense",
+     "A few bad loans erase many good ones"
+    ],
+    "say": "When a member stops paying, her interest is no longer counted as income, and a provision must be charged as an expense. Lost income plus extra cost means a few bad loans can erase the profit of many good ones."
+   },
+   {
+    "img": "team",
+    "kicker": "The strategy",
+    "title": "Five pillars for GBLBS",
+    "points": [
+     "Asset quality first",
+     "Governance, products, people",
+     "Digital and data"
+    ],
+    "say": "Your strategy has five pillars: asset quality first, then governance and risk, member products, people, and digital and data. In three phases over thirty six months: stabilise, strengthen, scale. Growth with discipline. Service with trust."
+   }
+  ]
+ },
+ "it": {
+  "title": "IT in three minutes",
+  "scenes": [
+   {
+    "img": "network",
+    "kicker": "The core",
+    "title": "One system for every branch",
+    "points": [
+     "Core banking: every account, in real time",
+     "Uranus: cloud-based, 30+ MFIs",
+     "DFA, mPassbook, tablet and SMS modules"
+    ],
+    "say": "A core banking system records every member, account and transaction for all branches in one place. GBLBS uses Uranus, a cloud system shared by more than thirty microfinances, which already offers field-assistant, tablet, mobile passbook and SMS modules."
+   },
+   {
+    "img": "puzzle",
+    "kicker": "Problem one",
+    "title": "A shared system, not our process",
+    "points": [
+     "Generic product, our process bends",
+     "Excel side-systems and vendor dependence",
+     "Tailor around the core, don't rip it out"
+    ],
+    "say": "Because the system is generic, our process bends to the software. Don't replace it first. Tailor around the core: list the fit gaps, build our own integration layer and data warehouse, and strengthen the vendor contract with service levels, data export and an exit plan."
+   },
+   {
+    "img": "tablet",
+    "kicker": "Move one",
+    "title": "Capture once",
+    "points": [
+     "Tablet at the center meeting",
+     "Works offline, syncs later",
+     "Branch approves exceptions only"
+    ],
+    "say": "Capture once. The field officer records the collection on a tablet at the center meeting. It works offline and syncs later. The member gets an SMS receipt in Nepali, and the branch approves only the exceptions. No more re-typing."
+   },
+   {
+    "img": "qr",
+    "kicker": "Move two",
+    "title": "Digital for a basic phone",
+    "points": [
+     "Nepali SMS receipts and reminders",
+     "Voice calls and QR at local shops",
+     "Smartphone apps are a bonus"
+    ],
+    "say": "Design digital for a woman with a basic phone. Women's phone ownership lags men's, and many can't read English text messages. So use Nepali SMS, voice reminders and QR payment at local shops. Smartphone apps come later."
+   },
+   {
+    "img": "officer",
+    "kicker": "Move three",
+    "title": "AI that earns its place",
+    "points": [
+     "Early warning from repayment and attendance",
+     "Fraud anomaly detection",
+     "AI flags, people decide"
+    ],
+    "say": "Use AI only where it earns its place. An early-warning score from repayment history and attendance codes, like B for borrowed to pay, flags risk at day one instead of day ninety. AI flags, people decide, under NRB's draft AI guidelines."
+   },
+   {
+    "img": "security",
+    "kicker": "Move four",
+    "title": "Security first",
+    "points": [
+     "MFA on every login",
+     "Maker-checker on corrections",
+     "Tested backups and disaster recovery"
+    ],
+    "say": "Security first. Multi-factor login on every core banking account, maker-checker and daily exception reports on corrections, quarterly access reviews, and backups with one offline copy. Recovery point objective is data you can lose. Recovery time objective is downtime you can accept. Fewer touches. Earlier warnings. Trusted members."
+   }
+  ]
+ },
+ "econ": {
+  "title": "Economics in three minutes",
+  "scenes": [
+   {
+    "img": "shop",
+    "kicker": "Micro basics",
+    "title": "Scarcity forces choices",
+    "points": [
+     "Opportunity cost: the best alternative given up",
+     "Demand and supply set prices",
+     "Ignore sunk costs"
+    ],
+    "say": "Economics starts with scarcity. Every choice has an opportunity cost, the best alternative given up. Prices come from demand and supply. And when deciding, ignore sunk costs, the money already spent that you cannot recover."
+   },
+   {
+    "img": "meeting",
+    "kicker": "Why microfinance works",
+    "title": "Solving hidden information",
+    "points": [
+     "Adverse selection, before the loan",
+     "Moral hazard, after the loan",
+     "Groups screen, monitor and enforce"
+    ],
+    "say": "Lenders face hidden information. Adverse selection is not knowing who is risky before lending. Moral hazard is risky behaviour after lending. Group lending solves both: members screen, monitor and pressure each other. That is social collateral."
+   },
+   {
+    "img": "cash",
+    "kicker": "Cost",
+    "title": "Why small loans cost more",
+    "points": [
+     "Same paperwork for a small loan",
+     "High cost per rupee lent",
+     "Digital cuts cost per transaction"
+    ],
+    "say": "A fifty thousand rupee loan needs nearly as much paperwork and travel as a fifty lakh loan. So the cost per rupee is much higher. That's why microfinance rates are higher, and why digital is the main way to make it cheaper."
+   },
+   {
+    "img": "network",
+    "kicker": "Monetary policy",
+    "title": "How NRB moves money",
+    "points": [
+     "Policy rate inside the corridor",
+     "CRR, SLR and open market operations",
+     "Bank rates feed MFI cost of funds"
+    ],
+    "say": "Nepal Rastra Bank sets a policy rate inside an interest-rate corridor, and uses the cash reserve ratio, the statutory liquidity ratio and open market operations to manage liquidity. When banks pay more, microfinances pay more, their base rate rises, and members pay more."
+   },
+   {
+    "img": "connect",
+    "kicker": "The external sector",
+    "title": "Remittances matter",
+    "points": [
+     "Roughly a quarter of GDP",
+     "Rupee pegged at 1.6 to the Indian rupee",
+     "A slowdown is a credit risk"
+    ],
+    "say": "Remittances are roughly a quarter of Nepal's GDP. They support household spending and loan repayment, and fill banks with deposits. The Nepali rupee is pegged at one point six to the Indian rupee. A remittance slowdown is a credit risk for microfinance."
+   },
+   {
+    "img": "debt",
+    "kicker": "Over-lending",
+    "title": "A tragedy of the commons",
+    "points": [
+     "Each lender acts rationally",
+     "Together they over-indebt the borrower",
+     "Fix: credit bureau checks and caps"
+    ],
+    "say": "Over-lending is a tragedy of the commons. Each lender acts rationally, but together they overload the same borrower. The fix is a credit bureau check on every loan, NRB's borrowing caps, and moving into under-served districts."
+   }
+  ]
+ }
+}

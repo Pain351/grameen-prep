@@ -1,0 +1,280 @@
+{
+ "id": "m4-numbers",
+ "title": "The numbers: pricing, profit, NPL and ratios",
+ "why": "Senior managers are expected to read a balance sheet and a ratio sheet. This turns the jargon into simple arithmetic you can explain.",
+ "chunks": [
+  {
+   "id": "nu1",
+   "title": "How a microfinance makes money",
+   "body": "<p><b>Net interest income</b> = interest earned on loans − interest paid on savings and borrowings.</p><p><b>Profit</b> = net interest income + fees and fines − operating costs − <b>loan loss provision</b> − tax.</p><p>Microfinance operating costs are high: tiny loans, many meetings, lots of field travel. That is why <b>efficiency</b> (cost per client) decides profitability.</p>",
+   "keyPoints": [
+    "NII = interest earned − interest paid",
+    "Profit = NII + fees − opex − provision − tax",
+    "Opex per client is the lever IT can pull"
+   ],
+   "analogy": "A shopkeeper buys at 9, spends 5 running the shop, loses 2 to bad debts. She must sell above 16 just to break even.",
+   "img": "shop"
+  },
+  {
+   "id": "nu2",
+   "title": "Base-rate pricing, worked out",
+   "body": "<p>Since mid-July 2025, each MFI computes its own <b>base rate</b> from cost of funds + operating cost + other costs, recalculated every <b>quarter</b>. It may charge at most <b>base rate + 3 percentage points</b>.</p><table><tr><th>Illustration</th><th>%</th></tr><tr><td>Cost of funds</td><td>6</td></tr><tr><td>Operating cost</td><td>5</td></tr><tr><td>Other costs</td><td>1</td></tr><tr><td><b>Base rate</b></td><td><b>12</b></td></tr><tr><td>Maximum lending rate (+3)</td><td><b>15</b></td></tr></table><p><b>Insight:</b> cut operating cost by 1 point through digital, and either the price to members falls or the margin rises. Efficiency is pricing power.</p>",
+   "keyPoints": [
+    "Base rate = cost of funds + opex + other costs",
+    "Max rate = base + 3 pp",
+    "Lower opex → lower base rate → cheaper for members"
+   ]
+  },
+  {
+   "id": "nu3",
+   "title": "Why NPL hits profit twice",
+   "body": "<p>Take a loan book of 100 earning 15% interest. If <b>10</b> becomes non-performing:</p><ol><li>Interest on those 10 (≈1.5) is <b>not booked as income</b>. It sits in <b>interest suspense</b>.</li><li>A <b>provision</b> must be charged as an expense. The longer the loan is overdue, the bigger the provision, up to 100%.</li></ol><p>Lost income + extra expense together can erase the profit of many healthy loans. That is exactly what happened to GBLBS's Q1 profit (about −75%).</p>",
+   "keyPoints": [
+    "Interest → suspense (no income)",
+    "Provision → expense",
+    "A few bad loans wipe out many good ones"
+   ]
+  },
+  {
+   "id": "nu4",
+   "title": "Overdue → PAR → NPL → NFRS 9",
+   "body": "<table><tr><th>Days overdue</th><th>What it is called</th></tr><tr><td>0</td><td>Current</td></tr><tr><td>1–30</td><td>Early arrears (PAR 1): <b>cheapest to fix</b></td></tr><tr><td>&gt;30</td><td>PAR 30; NFRS 9 <b>Stage 2</b> (significant increase in credit risk → lifetime expected loss)</td></tr><tr><td>&gt;90</td><td>Typically <b>non-performing</b>; NFRS 9 <b>Stage 3</b> (credit-impaired)</td></tr></table><p>NRB's classification runs Pass → Watch list → Substandard → Doubtful → Loss, with provisions rising toward 100%. The exact day-buckets for Class D are in the NRB Unified Directive. If asked for the exact percentages, say you'd confirm them from the directive.</p><p>The CBS's <b>Overdue Loan List</b> with a “&gt;30 days” filter is a ready early-warning source.</p>",
+   "keyPoints": [
+    "PAR looks earlier than NPL",
+    "NFRS 9: Stage 1 → 2 (>30 DPD) → 3 (>90 DPD)",
+    "Microfinance lives or dies on days 1–30"
+   ]
+  },
+  {
+   "id": "nu5",
+   "title": "The ratios a manager reads",
+   "body": "<table><tr><th>Ratio</th><th>Formula / meaning</th></tr><tr><td>NPL ratio</td><td>Non-performing loans ÷ total loans</td></tr><tr><td>PAR 30</td><td>Balance of loans &gt;30 days overdue ÷ gross portfolio</td></tr><tr><td>CAR</td><td>Capital ÷ risk-weighted assets (must stay above NRB's minimum)</td></tr><tr><td>ROA / ROE</td><td>Net profit ÷ assets / ÷ equity</td></tr><tr><td>Cost-to-income</td><td>Operating expenses ÷ operating income</td></tr><tr><td>OSS</td><td>Operating income ÷ (financial + operating expenses + provisions); &gt;100% = self-sufficient</td></tr><tr><td>Cost per client</td><td>Operating expense ÷ active clients</td></tr><tr><td>Clients per field officer</td><td>Productivity</td></tr><tr><td>Yield on portfolio</td><td>Interest income ÷ average loans</td></tr></table>",
+   "keyPoints": [
+    "NPL and PAR = quality",
+    "CAR = safety",
+    "Cost per client, clients per officer = efficiency (IT's lever)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "nuf1",
+   "front": "Net interest income?",
+   "back": "Interest earned on loans − interest paid on savings and borrowings"
+  },
+  {
+   "id": "nuf2",
+   "front": "Base rate is built from…",
+   "back": "Cost of funds + operating cost + other costs, recalculated quarterly"
+  },
+  {
+   "id": "nuf3",
+   "front": "Maximum lending rate?",
+   "back": "Base rate + <b>3 pp</b>"
+  },
+  {
+   "id": "nuf4",
+   "front": "Two ways NPL hits profit?",
+   "back": "Interest → <b>suspense</b> (no income) and <b>provision</b> expense"
+  },
+  {
+   "id": "nuf5",
+   "front": "PAR 30?",
+   "back": "Balance of loans &gt;30 days overdue ÷ gross portfolio"
+  },
+  {
+   "id": "nuf6",
+   "front": "NFRS 9 Stage 2 trigger?",
+   "back": "Significant increase in credit risk, e.g. &gt;30 days past due"
+  },
+  {
+   "id": "nuf7",
+   "front": "NFRS 9 Stage 3?",
+   "back": "Credit-impaired, e.g. &gt;90 days past due"
+  },
+  {
+   "id": "nuf8",
+   "front": "OSS above 100% means…",
+   "back": "Operationally self-sufficient: income covers all costs and provisions"
+  },
+  {
+   "id": "nuf9",
+   "front": "Cost per client?",
+   "back": "Operating expense ÷ active clients"
+  },
+  {
+   "id": "nuf10",
+   "front": "NRB loan classes?",
+   "back": "Pass → Watch list → Substandard → Doubtful → Loss"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "nuq1",
+   "q": "Cost of funds 6%, opex 5%, other 1%. Base rate?",
+   "options": [
+    "11%",
+    "12%",
+    "15%",
+    "18%"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "6 + 5 + 1 = 12."
+  },
+  {
+   "id": "nuq2",
+   "q": "With a 12% base rate, the maximum lending rate is…",
+   "options": [
+    "12%",
+    "13%",
+    "15%",
+    "18%"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Base + 3 pp."
+  },
+  {
+   "id": "nuq3",
+   "q": "When a loan turns bad, its accrued interest goes to…",
+   "options": [
+    "Income",
+    "Interest suspense",
+    "Savings",
+    "Equity"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Suspense, until cash is received."
+  },
+  {
+   "id": "nuq4",
+   "q": "Which ratio warns earliest?",
+   "options": [
+    "NPL",
+    "PAR 1 / PAR 30",
+    "ROE",
+    "CAR"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "PAR looks at days 1–30, before NPL."
+  },
+  {
+   "id": "nuq5",
+   "q": "Which ratio measures efficiency most directly?",
+   "options": [
+    "CAR",
+    "Cost per client",
+    "NPL",
+    "Yield"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Operating expense ÷ active clients."
+  },
+  {
+   "id": "nuq6",
+   "q": "OSS of 85% means…",
+   "options": [
+    "Very profitable",
+    "Income doesn't cover all costs",
+    "No loans",
+    "CAR is low"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Below 100% = not self-sufficient."
+  },
+  {
+   "id": "nuq7",
+   "q": "Cutting opex through digital lets an MFI…",
+   "options": [
+    "Charge above base + 3",
+    "Lower its base rate or widen its margin",
+    "Avoid provisions",
+    "Skip CIB"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Opex is part of the base rate."
+  }
+ ],
+ "explain": [
+  {
+   "id": "nux1",
+   "prompt": "Explain to a non-finance person why GBLBS's profit fell about 75% when NPL rose.",
+   "modelAnswer": "When a member stops paying, two things happen. First, the interest on her loan is no longer counted as income; it is parked in interest suspense until cash arrives. Second, the institution must set aside a provision, an expense that grows as the loan stays overdue, up to 100% of the balance. Lost income plus extra expense means a small share of bad loans can erase the profit from many good loans. With NPL rising to 11.89%, both effects hit at once.",
+   "keyPoints": [
+    {
+     "label": "Suspense / no income",
+     "keywords": [
+      "suspense",
+      "not counted",
+      "no income",
+      "not booked"
+     ]
+    },
+    {
+     "label": "Provision expense",
+     "keywords": [
+      "provision"
+     ]
+    },
+    {
+     "label": "Small share erases profit",
+     "keywords": [
+      "erase",
+      "wipe",
+      "many good"
+     ]
+    },
+    {
+     "label": "GBLBS link",
+     "keywords": [
+      "11.89",
+      "gblbs",
+      "grameen"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

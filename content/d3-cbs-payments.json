@@ -44,7 +44,7 @@
    "title": "Data centre, DR site, RPO and RTO",
    "body": "<p>Head office hosts the primary <b>Data Centre (DC)</b>: redundant servers (virtualization), UPS + backup generator, precision cooling, fire suppression and physical access control. A second facility in a different seismic/flood zone serves as the <b>Disaster Recovery (DR) site</b>.</p><p>Two numbers every IT Manager must know cold:</p><ul><li><b>RPO (Recovery Point Objective)</b> – maximum acceptable <i>data loss</i> measured in time (e.g. RPO = 15 minutes means replication runs at least every 15 minutes).</li><li><b>RTO (Recovery Time Objective)</b> – maximum acceptable <i>downtime</i> before systems are back online (e.g. RTO = 2 hours).</li></ul><p>Follow the <b>3-2-1 Backup Rule</b>: <b>3</b> copies of data, on <b>2</b> different media, with <b>1</b> offsite / immutable copy safe from ransomware.</p>",
    "analogy": "RPO is how far back your last saved game was before a power cut. RTO is how many minutes it takes to reboot the console and load that save.",
-   "bank": "If Butwal DC floods, a warm/hot DR site in Kathmandu or Pokhara with RPO ≤ 15 min and RTO ≤ 2 hours keeps 80+ branches serving members without losing transactions.",
+   "bank": "If Butwal DC floods, a warm/hot DR site in Kathmandu or Pokhara with RPO ≤ 15 min and RTO ≤ 2 hours keeps 194 branches serving members without losing transactions.",
    "keyPoints": [
     "RPO = max acceptable data loss (time); RTO = max acceptable downtime",
     "Lower RPO/RTO costs more (hot standby vs cold backup)",

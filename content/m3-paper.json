@@ -1,0 +1,212 @@
+{
+ "id": "m3-paper",
+ "title": "Presentation 2: problems, challenges and strategy (10 slides)",
+ "why": "The compulsory paper. This is the slide-by-slide logic of your deck, so you can present it without reading and defend it under questioning.",
+ "chunks": [
+  {
+   "id": "pp1",
+   "title": "The brief and the storyline",
+   "body": "<p><b>Topic:</b> “Major problems and challenges facing the microfinance sector in Nepal” + “Suggest the strategy for institutional development of GBLBS”. <b>Maximum 10 slides.</b> About 10 minutes.</p><p><b>Storyline:</b> credit quality broke → defaults spread → the root is over-indebtedness → it's a cycle → six challenges → GBLBS today → five pillars → roadmap and three numbers → close.</p>",
+   "keyPoints": [
+    "10 slides max, ~10 minutes",
+    "Problem → root → cycle → GBLBS → strategy → roadmap"
+   ],
+   "img": "meeting"
+  },
+  {
+   "id": "pp2",
+   "title": "Slides 1–5: the problem",
+   "body": "<table><tr><th>#</th><th>Slide</th><th>Say this</th></tr><tr><td>1</td><td>Microfinance in Nepal</td><td>Two parts: problems, then a strategy for GBLBS</td></tr><tr><td>2</td><td>Credit quality has broken (~3×)</td><td>Sector NPL 2.6% → 7.2%; 18 MFIs above 10%</td></tr><tr><td>3</td><td>Defaults are spreading (6×)</td><td>CIB blacklisting 3,600 → 5,800 → 21,600</td></tr><tr><td>4</td><td>One borrower. Many lenders.</td><td>Over-indebtedness is the root; NRB's response: 2 MFIs max, 7 lakh ceiling, no dividend above 15% NPL</td></tr><tr><td>5</td><td>A cycle we must break</td><td>Targets → multiple loans → over-debt → defaults → lost trust; break at lending, early warning, trust</td></tr></table>",
+   "keyPoints": [
+    "Slides 2–3: the numbers",
+    "Slide 4: the root",
+    "Slide 5: the cycle"
+   ]
+  },
+  {
+   "id": "pp3",
+   "title": "Slides 6–10: challenges and strategy",
+   "body": "<table><tr><th>#</th><th>Slide</th><th>Say this</th></tr><tr><td>6</td><td>Six challenges</td><td>Over-indebtedness · trust · pricing · funding · governance · technology</td></tr><tr><td>7</td><td>Strong reach. Urgent test.</td><td>194 branches · 225,646 clients · NPL 11.89% (Q1, unaudited) · Samaj merger 1:1</td></tr><tr><td>8</td><td>Five pillars</td><td>Asset quality · governance &amp; risk · member products · people · digital &amp; data</td></tr><tr><td>9</td><td>Three phases, three numbers</td><td>Stabilise 0–6 m · Strengthen 6–18 m · Scale 18–36 m; NPL &lt;5% · 60% digital collections · −20% cost per client (proposed)</td></tr><tr><td>10</td><td>Growth with discipline. Service with trust.</td><td>Lending discipline, member trust, technology. Thank you.</td></tr></table>",
+   "keyPoints": [
+    "Five pillars: asset quality, governance, products, people, digital",
+    "Roadmap 0–6 / 6–18 / 18–36 months",
+    "Targets are proposed: say so"
+   ]
+  },
+  {
+   "id": "pp4",
+   "title": "The five pillars in detail",
+   "body": "<ol><li><b>Asset quality first:</b> NPL task force per regional office; track PAR 1–30 weekly; restructure viable loans, firm recovery from wilful defaulters; CIB check and cash-flow appraisal on every loan.</li><li><b>Governance and risk:</b> risk-based internal audit; maker-checker and daily exception reports; active Risk and Audit committees; NRB compliance calendar.</li><li><b>Member products:</b> graduated enterprise loans; savings-led products (cheaper funds); micro-insurance; grievance handling.</li><li><b>People:</b> reward portfolio quality, not disbursement volume; training; career paths; field-staff safety.</li><li><b>Digital and data:</b> tablet collection, mPassbook, QR repayment, Nepali SMS; dashboards; governed AI early warning.</li></ol>",
+   "keyPoints": [
+    "Each pillar has 3–4 concrete actions",
+    "Digital is where your IT role contributes most"
+   ]
+  },
+  {
+   "id": "pp5",
+   "title": "Questions they may ask about the paper",
+   "body": "<table><tr><th>Question</th><th>Answer</th></tr><tr><td>Why is your NPL target below 5% realistic?</td><td>Over 36 months, with weekly PAR tracking, recovery task forces and better appraisal. It is a proposed target, reviewed quarterly.</td></tr><tr><td>Isn't the problem external (protests, economy)?</td><td>Partly, but lending discipline and early action are within our control, and that's where strategy matters.</td></tr><tr><td>How will you fund the digital pillar?</td><td>Start with modules already licensed (DFA, tablet, mPassbook); phase the rollout; savings from lower cost per client fund the next phase.</td></tr><tr><td>Which pillar comes first?</td><td>Asset quality. Every other pillar supports it.</td></tr></table>",
+   "keyPoints": [
+    "Asset quality first",
+    "Targets are proposed and reviewed",
+    "Use what we already pay for"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ppf1",
+   "front": "Paper slide limit?",
+   "back": "<b>10 slides</b>"
+  },
+  {
+   "id": "ppf2",
+   "front": "The five pillars?",
+   "back": "Asset quality · governance &amp; risk · member products · people · digital &amp; data"
+  },
+  {
+   "id": "ppf3",
+   "front": "Roadmap phases?",
+   "back": "Stabilise 0–6 m · Strengthen 6–18 m · Scale 18–36 m"
+  },
+  {
+   "id": "ppf4",
+   "front": "Three proposed targets?",
+   "back": "NPL &lt;5% · 60% collections digital · −20% cost per client"
+  },
+  {
+   "id": "ppf5",
+   "front": "Closing line?",
+   "back": "“Growth with discipline. Service with trust.”"
+  },
+  {
+   "id": "ppf6",
+   "front": "Which pillar comes first?",
+   "back": "<b>Asset quality</b>"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "ppq1",
+   "q": "Your paper's first pillar is…",
+   "options": [
+    "Digital and data",
+    "Asset quality",
+    "People",
+    "Products"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Asset quality first; the others support it."
+  },
+  {
+   "id": "ppq2",
+   "q": "The roadmap's first phase is called…",
+   "options": [
+    "Scale",
+    "Stabilise",
+    "Strengthen",
+    "Launch"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Stabilise, 0–6 months."
+  },
+  {
+   "id": "ppq3",
+   "q": "Your proposed digital-collection target is…",
+   "options": [
+    "10%",
+    "30%",
+    "60%",
+    "100%"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "60% over 36 months."
+  },
+  {
+   "id": "ppq4",
+   "q": "Slide 4's message is…",
+   "options": [
+    "Interest is too low",
+    "One borrower, many lenders: over-indebtedness",
+    "IT is perfect",
+    "Grow faster"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "The root problem."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ppx1",
+   "prompt": "Present your five-pillar strategy for GBLBS in under two minutes.",
+   "modelAnswer": "Five pillars. One, asset quality first: NPL task forces in each regional office, weekly PAR 1–30 tracking, restructuring for genuine cases and firm recovery, and CIB plus cash-flow appraisal on every loan. Two, governance and risk: risk-based audit, maker-checker with daily exception reports, active Risk and Audit committees. Three, member products: graduated loans, savings-led products, micro-insurance and grievance handling. Four, people: reward quality not volume, train and protect field staff. Five, digital and data: tablet collection, mPassbook, QR, Nepali SMS, dashboards and governed AI early warning. In three phases over 36 months: stabilise, strengthen, scale, with proposed targets of NPL below 5%, 60% digital collections and 20% lower cost per client.",
+   "keyPoints": [
+    {
+     "label": "Asset quality",
+     "keywords": [
+      "asset quality",
+      "npl task",
+      "par"
+     ]
+    },
+    {
+     "label": "Governance",
+     "keywords": [
+      "governance",
+      "audit",
+      "maker"
+     ]
+    },
+    {
+     "label": "Products / people",
+     "keywords": [
+      "product",
+      "people",
+      "staff"
+     ]
+    },
+    {
+     "label": "Digital",
+     "keywords": [
+      "digital",
+      "tablet",
+      "dashboard"
+     ]
+    },
+    {
+     "label": "Phases + targets",
+     "keywords": [
+      "stabilise",
+      "5%",
+      "60%"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

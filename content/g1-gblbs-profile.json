@@ -1,0 +1,416 @@
+{
+ "id": "g1-gblbs-profile",
+ "title": "GBLBS: who they are, in numbers",
+ "why": "The panel will expect you to know their institution better than any other candidate does: where it came from, how big it is, how it is organised, how it is doing, and where IT sits.",
+ "chunks": [
+  {
+   "id": "gp1",
+   "title": "Identity in one breath",
+   "body": "<p><b>Grameen Bikas Laghubitta Bittiya Sanstha Ltd.</b> (ग्रामीण विकास लघुवित्त वित्तीय संस्था लि.) is a <b>Class D</b> microfinance financial institution licensed by <b>Nepal Rastra Bank (NRB)</b>. Its head office is in <b>Butwal, Rupandehi</b>.</p><p>It lends mostly to <b>rural women</b> through the <b>Grameen model</b>: members form groups of five, groups form a center, the center meets on a fixed cycle, and peer guarantee replaces collateral. It also collects compulsory and voluntary <b>savings</b>.</p><p><b>One-line pitch to remember:</b> <i>“A national, Grameen-model microfinance born from five regional rural development banks, now 194 branches strong, and in the middle of a post-merger, high-NPL turnaround.”</i></p>",
+   "keyPoints": [
+    "Class D microfinance, licensed by NRB",
+    "Head office: Butwal, Rupandehi",
+    "Grameen model: groups of 5 → centers, mostly rural women"
+   ],
+   "img": "meeting"
+  },
+  {
+   "id": "gp2",
+   "title": "History: five banks become one, then Samaj joins",
+   "body": "<table><tr><th>When</th><th>What happened</th></tr><tr><td>Early 1990s</td><td>The state set up <b>five regional Grameen Bikas Banks</b>, one per old development region, to copy Bangladesh's Grameen model in Nepal.</td></tr><tr><td>Shrawan 14, 2071</td><td>Registered as a public company.</td></tr><tr><td><b>Shrawan 30, 2071</b> (15 Aug 2014)</td><td>The five regional banks <b>merged</b> into <i>Nepal Grameen Bikas Bank Ltd.</i>, later renamed <b>Grameen Bikas Laghubitta</b>.</td></tr><tr><td>Ashwin 23, 2082</td><td>NRB gave final approval to merge with <b>Samaj Laghubitta</b> (HQ Malangwa, Sarlahi; 5 branches in 3 districts).</td></tr><tr><td>Kartik 1, 2082</td><td>Both closed for a day for <b>data migration and system integration</b>.</td></tr><tr><td><b>Kartik 2, 2082</b> (19 Oct 2025)</td><td>Integrated operations began. Share <b>swap ratio 1:1</b>.</td></tr></table><p>The five regional roots still show today in the five operation and supervision offices: <b>Biratnagar, Janakpur, Butwal, Nepalgunj, Dhangadhi</b>.</p>",
+   "keyPoints": [
+    "Merger of 5 regional Grameen Bikas Banks: Shrawan 30, 2071",
+    "Samaj Laghubitta merger live from Kartik 2, 2082, swap 1:1",
+    "Samaj integration (codes, data, habits) is still an IT priority"
+   ],
+   "bank": "A merger joins balance sheets in a day, but processes, data and habits take months. That is where a Senior Manager (IT) earns their salary."
+  },
+  {
+   "id": "gp3",
+   "title": "Scale: the numbers to quote",
+   "body": "<table><tr><th>Measure</th><th>Figure</th></tr><tr><td>Branches</td><td><b>194</b></td></tr><tr><td>Districts</td><td><b>59</b></td></tr><tr><td>Active clients</td><td><b>225,646</b></td></tr><tr><td>Staff</td><td><b>1,011</b></td></tr><tr><td>Clients per staff</td><td>about <b>223</b></td></tr></table><p>These are from the company website. A third-party profile shows 56 districts and 265,758 clients. If asked, say <i>“as per our website”</i>.</p>",
+   "keyPoints": [
+    "194 branches · 59 districts · 225,646 clients · 1,011 staff",
+    "≈223 clients per staff member",
+    "Quote the website figures"
+   ],
+   "img": "branch"
+  },
+  {
+   "id": "gp4",
+   "title": "How it is organised, and where IT sits",
+   "body": "<ul><li><b>General Meeting → Board of Directors.</b></li><li><b>Board committees:</b> Audit · Risk Management · AML/CFT · Employee Service Benefits.</li><li><b>CEO</b> → <b>Deputy CEO</b>; a <b>Company Secretary</b> supports the board.</li><li><b>Head-office units:</b> HR Management &amp; Training · Monitoring &amp; Risk Management · Planning &amp; Finance · General Services · <b>Operations &amp; Information Technology Division</b> · Loan Investment &amp; Recovery · Internal Audit (reports to the Audit Committee).</li><li><b>Five operation and supervision offices</b> (Biratnagar, Janakpur, Butwal, Nepalgunj, Dhangadhi) supervise the <b>branches</b>.</li></ul><p>The job advert places the post under the Information Technology branch. Either way, <b>IT serves operations</b>, and IT must work closely with Loan &amp; Recovery (early warning), Risk (exception reports), Internal Audit (audit trails) and the regional offices (dashboards).</p>",
+   "keyPoints": [
+    "4 board committees: Audit, Risk, AML/CFT, Employee Service Benefits",
+    "IT sits with Operations at head office",
+    "5 regional offices supervise the branches"
+   ]
+  },
+  {
+   "id": "gp5",
+   "title": "How it is doing: the NPL squeeze",
+   "body": "<table><tr><th>Period</th><th>NPL ratio</th></tr><tr><td>Q1 FY 2082/83</td><td>4.69%</td></tr><tr><td>FY 2082/83 year-end</td><td>6.72%</td></tr><tr><td><b>Q1 FY 2083/84</b></td><td><b>11.89%</b></td></tr></table><p><b>Q1 FY 2083/84 net profit:</b> about <b>NPR 3.06 crore</b> (Rs 30.57 million), roughly <b>75% lower</b> than a year earlier. These are <b>unaudited quarterly figures, as reported</b>. Always say that.</p><p>The sector NPL was 7.2% in April 2025, so GBLBS is <b>above the sector average</b>. NRB blocks dividends when NPL is above <b>15%</b>.</p><p>Earlier research also put the loan book at about NPR 14.97 billion, CAR about 11.22%, base rate about 12.42% and cost of funds about 5.15%. Re-check these before quoting them.</p><p><b>How to talk about it:</b> never criticise management. Say: <i>“The whole sector is under stress; we are larger and more rural, so we are hit harder, and that is exactly why early warning and clean data are urgent.”</i></p>",
+   "keyPoints": [
+    "NPL 4.69% → 6.72% → 11.89% (unaudited, as reported)",
+    "Q1 profit ≈ NPR 3.06 crore, about −75%",
+    "Frame it as a sector problem, and as the reason IT matters"
+   ],
+   "img": "debt"
+  },
+  {
+   "id": "gp6",
+   "title": "SWOT in one screen",
+   "body": "<table><tr><th>Strengths</th><th>Weaknesses</th></tr><tr><td>194 branches, 59 districts, 225,646 clients · Grameen heritage · 5 regional offices · cloud CBS with DFA, mPassbook, tablet and SMS modules</td><td>NPL 11.89% · Q1 profit −75% · Samaj integration under way · cash-heavy, paper processes</td></tr><tr><th>Opportunities</th><th>Threats</th></tr><tr><td>Base-rate pricing allows risk-based pricing · QR / connectIPS / wallet rails · data and AI for early warning · insurance and remittance partnerships</td><td>Sector credit stress and borrower movements · competition from banks and fintech · fraud and cyber attacks · tighter NRB rules</td></tr></table>",
+   "keyPoints": [
+    "Strength = reach; weakness = asset quality",
+    "Opportunity = digital rails and data",
+    "Threat = sector stress and cyber"
+   ]
+  },
+  {
+   "id": "gp7",
+   "title": "The role you're applying for",
+   "body": "<p><b>Senior Manager (IT)</b>, Officer Level 9, technical. Advertisement 02/2083/084. Your roll number is <b>306</b>.</p><p><b>What the role is really for:</b> keep the core banking system and network running; keep data safe; deliver digital projects; manage vendors (Uranus, ISPs); meet NRB IT and cyber rules; lead the IT team; and support operations and recovery with data.</p><table><tr><th>Days</th><th>Plan</th></tr><tr><td>1–30 Listen &amp; stabilise</td><td>Meet every department and 2–3 branches · asset and access inventory · review the Uranus SLA and backups · check Samaj code mapping and reconciliation · DR test</td></tr><tr><td>31–60 Quick wins</td><td>MFA and access review · daily exception report on corrections · Nepali SMS alerts · PAR 1–30 dashboard for regional offices</td></tr><tr><td>61–90 Plan big moves</td><td>Tablet pilot in the Butwal region · IT strategy and budget for the board · incident-response plan · AI governance draft</td></tr></table>",
+   "keyPoints": [
+    "Level 9 Senior Manager (IT), roll 306",
+    "First 90 days: listen → quick wins → plan",
+    "IT supports operations, recovery and compliance"
+   ],
+   "img": "officer"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "gpf1",
+   "front": "Where is the GBLBS head office?",
+   "back": "<b>Butwal, Rupandehi</b>"
+  },
+  {
+   "id": "gpf2",
+   "front": "What licence class is GBLBS?",
+   "back": "<b>Class D</b> microfinance, licensed by NRB"
+  },
+  {
+   "id": "gpf3",
+   "front": "When did the five regional Grameen Bikas Banks merge?",
+   "back": "<b>Shrawan 30, 2071</b> (15 Aug 2014)"
+  },
+  {
+   "id": "gpf4",
+   "front": "Which institution merged into GBLBS in 2082?",
+   "back": "<b>Samaj Laghubitta</b> (Malangwa, Sarlahi). Integrated from <b>Kartik 2, 2082</b>, swap 1:1"
+  },
+  {
+   "id": "gpf5",
+   "front": "How many branches and districts?",
+   "back": "<b>194</b> branches in <b>59</b> districts"
+  },
+  {
+   "id": "gpf6",
+   "front": "Active clients and staff?",
+   "back": "<b>225,646</b> clients · <b>1,011</b> staff"
+  },
+  {
+   "id": "gpf7",
+   "front": "Name the five regional offices",
+   "back": "Biratnagar · Janakpur · Butwal · Nepalgunj · Dhangadhi"
+  },
+  {
+   "id": "gpf8",
+   "front": "Name the four board committees",
+   "back": "Audit · Risk Management · AML/CFT · Employee Service Benefits"
+  },
+  {
+   "id": "gpf9",
+   "front": "NPL trend?",
+   "back": "4.69% → 6.72% → <b>11.89%</b> (Q1 FY 83/84, unaudited)"
+  },
+  {
+   "id": "gpf10",
+   "front": "Q1 FY 83/84 net profit?",
+   "back": "≈ <b>NPR 3.06 crore</b>, about −75% year on year"
+  },
+  {
+   "id": "gpf11",
+   "front": "NPL above which level blocks dividends?",
+   "back": "<b>15%</b> (NRB, Aug 2025)"
+  },
+  {
+   "id": "gpf12",
+   "front": "Sector NPL in April 2025?",
+   "back": "<b>7.2%</b>, so GBLBS is above the sector"
+  },
+  {
+   "id": "gpf13",
+   "front": "Your roll number and interview time?",
+   "back": "Roll <b>306</b> · Sat 2083/09/04, <b>1:15 PM</b>, Butwal head office"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "gpq1",
+   "q": "Where is GBLBS's head office?",
+   "options": [
+    "Kathmandu",
+    "Butwal",
+    "Biratnagar",
+    "Pokhara"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Butwal, Rupandehi. Butwal is also one of the five regional offices."
+  },
+  {
+   "id": "gpq2",
+   "q": "GBLBS was formed by merging…",
+   "options": [
+    "Two commercial banks",
+    "Five regional Grameen Bikas Banks",
+    "Ten cooperatives",
+    "Samaj and Nirdhan"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Five regional Grameen Bikas Banks merged on Shrawan 30, 2071."
+  },
+  {
+   "id": "gpq3",
+   "q": "From which date did GBLBS and Samaj Laghubitta operate as one?",
+   "options": [
+    "Shrawan 30, 2071",
+    "Baishakh 1, 2082",
+    "Kartik 2, 2082",
+    "Poush 1, 2083"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Integrated operations began on Kartik 2, 2082 (19 Oct 2025)."
+  },
+  {
+   "id": "gpq4",
+   "q": "How many branches does GBLBS report on its website?",
+   "options": [
+    "80",
+    "126",
+    "194",
+    "265"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "194 branches in 59 districts."
+  },
+  {
+   "id": "gpq5",
+   "q": "Which is NOT one of the five regional offices?",
+   "options": [
+    "Janakpur",
+    "Nepalgunj",
+    "Pokhara",
+    "Dhangadhi"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "They are Biratnagar, Janakpur, Butwal, Nepalgunj and Dhangadhi."
+  },
+  {
+   "id": "gpq6",
+   "q": "GBLBS's NPL in Q1 FY 2083/84 was reported as…",
+   "options": [
+    "2.6%",
+    "4.69%",
+    "11.89%",
+    "20%"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "11.89%, unaudited, as reported."
+  },
+  {
+   "id": "gpq7",
+   "q": "Why does profit fall sharply when NPL rises?",
+   "options": [
+    "Tax goes up",
+    "Interest goes to suspense and provisions rise",
+    "Staff salaries rise",
+    "Deposits fall"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Interest on bad loans isn't booked as income, and provisions are charged as an expense. It hits twice."
+  },
+  {
+   "id": "gpq8",
+   "q": "Which committee does Internal Audit report to functionally?",
+   "options": [
+    "Risk Management",
+    "Audit Committee",
+    "AML/CFT",
+    "CEO only"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Internal Audit reports functionally to the board's Audit Committee."
+  },
+  {
+   "id": "gpq9",
+   "q": "The best way to talk about GBLBS's high NPL in the interview is…",
+   "options": [
+    "Blame management",
+    "Ignore it",
+    "Frame it as sector stress and the reason early warning and data are urgent",
+    "Say the numbers are wrong"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Be respectful and constructive, and link it to what you would fix."
+  },
+  {
+   "id": "gpq10",
+   "q": "Samaj Laghubitta was headquartered in…",
+   "options": [
+    "Malangwa, Sarlahi",
+    "Dhangadhi",
+    "Butwal",
+    "Itahari"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Malangwa, Sarlahi: 5 branches in 3 districts."
+  }
+ ],
+ "explain": [
+  {
+   "id": "gpx1",
+   "prompt": "Introduce Grameen Bikas Laghubitta in 60 seconds, as if the panel asked “What do you know about us?”",
+   "modelAnswer": "Grameen Bikas Laghubitta is a Class D microfinance headquartered in Butwal. It was formed on Shrawan 30, 2071 by merging the five regional Grameen Bikas Banks, and it merged with Samaj Laghubitta, operating as one from Kartik 2, 2082. It serves about 225,646 mostly rural women through 194 branches in 59 districts, with 1,011 staff and five regional supervision offices, using the Grameen center-and-group model on the Uranus cloud core banking system. Like the whole sector, it is under asset-quality pressure: the NPL reached 11.89% in the first quarter, unaudited. That is why I believe clean data, early warning and efficient field operations are now the priority.",
+   "keyPoints": [
+    {
+     "label": "Butwal HQ / Class D",
+     "keywords": [
+      "butwal",
+      "class d",
+      "d class"
+     ]
+    },
+    {
+     "label": "2071 merger of five regional banks",
+     "keywords": [
+      "2071",
+      "five regional",
+      "5 regional"
+     ]
+    },
+    {
+     "label": "Samaj merger 2082",
+     "keywords": [
+      "samaj"
+     ]
+    },
+    {
+     "label": "Scale numbers",
+     "keywords": [
+      "194",
+      "225",
+      "59 district"
+     ]
+    },
+    {
+     "label": "NPL challenge",
+     "keywords": [
+      "npl",
+      "11.89"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gpx2",
+   "prompt": "How would you describe GBLBS's current financial situation without sounding negative?",
+   "modelAnswer": "The sector is under stress: sector NPL rose from 2.6% to 7.2% in under three years. GBLBS, being large and rural, is affected more: its NPL rose to 11.89% in Q1, unaudited, and quarterly profit fell to about 3 crore. But it has real strengths: national reach, a loyal member base, the Grameen discipline and a cloud CBS with digital modules already available. The task now is to act at day 1 of arrears instead of day 90, which is where IT, data and process can help directly.",
+   "keyPoints": [
+    {
+     "label": "Sector context",
+     "keywords": [
+      "sector",
+      "7.2"
+     ]
+    },
+    {
+     "label": "GBLBS numbers",
+     "keywords": [
+      "11.89",
+      "3.06",
+      "crore"
+     ]
+    },
+    {
+     "label": "Strengths",
+     "keywords": [
+      "reach",
+      "strength",
+      "member"
+     ]
+    },
+    {
+     "label": "Action / early warning",
+     "keywords": [
+      "early",
+      "day 1",
+      "data"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

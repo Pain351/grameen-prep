@@ -1,0 +1,375 @@
+{
+ "id": "e3-econ-mf",
+ "title": "The economics behind microfinance",
+ "why": "Why does microfinance work at all, why is it expensive, and why does over-lending happen? These ideas let you answer “why” questions with real economic reasoning.",
+ "chunks": [
+  {
+   "id": "ec1",
+   "title": "Information asymmetry: why banks avoid the poor",
+   "body": "<ul><li><b>Adverse selection</b> (before the loan): the lender can't tell safe from risky borrowers, so it raises the price, which drives safe borrowers away.</li><li><b>Moral hazard</b> (after the loan): the borrower may take more risk or not try hard to repay.</li><li>The poor have <b>no collateral</b> and <b>no credit history</b>, so banks ration credit or refuse.</li></ul><p><b>How microfinance solves it:</b> group members know each other (screening), watch each other (monitoring) and pressure each other (enforcement). <b>Social collateral</b> replaces physical collateral. The <b>CIB</b> now adds a credit history.</p>",
+   "keyPoints": [
+    "Adverse selection = before; moral hazard = after",
+    "Joint liability = peer screening, monitoring and enforcement",
+    "CIB builds credit history"
+   ],
+   "img": "meeting"
+  },
+  {
+   "id": "ec2",
+   "title": "Joint liability and dynamic incentives",
+   "body": "<ul><li><b>Joint liability:</b> if one member defaults, the group is responsible. Members self-select trustworthy partners.</li><li><b>Dynamic incentives:</b> repay on time → a bigger next loan (graduation). Default → no future access.</li><li><b>Frequent, small repayments</b> (every 14 or 28 days) match household cash flows and build discipline.</li><li><b>Public meetings</b> make repayment visible: a social commitment.</li></ul><p><b>When it breaks:</b> when members can borrow from many MFIs, the threat of losing access weakens, and over-indebtedness follows. That's why NRB capped borrowing at 2 MFIs.</p>",
+   "keyPoints": [
+    "Joint liability · dynamic incentives · frequent repayment · public meetings",
+    "Multiple lenders break dynamic incentives"
+   ]
+  },
+  {
+   "id": "ec3",
+   "title": "Why small loans cost more per rupee",
+   "body": "<p>A Rs 50,000 loan and a Rs 50 lakh loan need about the same paperwork, visits and monitoring. Spread over a small amount, the <b>cost per rupee</b> is far higher.</p><table><tr><th>Loan</th><th>Cost to serve</th><th>Cost as % of loan</th></tr><tr><td>Rs 50,000</td><td>Rs 3,000</td><td><b>6%</b></td></tr><tr><td>Rs 50,00,000</td><td>Rs 10,000</td><td>0.2%</td></tr></table><p>(Illustrative.) That's why microfinance rates are higher than bank rates, and why <b>digital, which cuts the cost per transaction, is the main way to make microfinance cheaper for members</b>.</p>",
+   "keyPoints": [
+    "Fixed cost per loan → high cost per rupee",
+    "Higher rates reflect cost, not just profit",
+    "Digital lowers cost per transaction"
+   ],
+   "img": "cash"
+  },
+  {
+   "id": "ec4",
+   "title": "Economies of scale, scope and network effects",
+   "body": "<ul><li><b>Economies of scale:</b> average cost falls as volume grows. One CBS, one data warehouse, one security team serve 194 branches. That's a key benefit of the mergers.</li><li><b>Economies of scope:</b> selling several products (savings, loans, insurance, remittance) through the same center meeting.</li><li><b>Network effects:</b> QR payment becomes more useful as more shops accept it; a center network makes agents viable.</li><li><b>Diseconomies:</b> a merger that isn't integrated (different codes, habits, systems) can raise costs instead.</li></ul>",
+   "keyPoints": [
+    "Scale: one system for 194 branches",
+    "Scope: many products per meeting",
+    "Unintegrated mergers create diseconomies"
+   ]
+  },
+  {
+   "id": "ec5",
+   "title": "Incentives and behavioural economics",
+   "body": "<ul><li><b>Principal–agent problem:</b> management (principal) wants a healthy portfolio; a field officer (agent) paid on disbursement volume will push loans. <b>Reward portfolio quality</b>, not just volume.</li><li><b>Present bias:</b> people overvalue today. Compulsory savings, small frequent instalments and SMS reminders help.</li><li><b>Mental accounting:</b> labelled savings (child, festival, Lakhapati) are kept more faithfully.</li><li><b>Nudges:</b> a reminder SMS the day before the meeting, in Nepali, measurably improves on-time repayment.</li></ul>",
+   "keyPoints": [
+    "Pay staff for quality, not volume",
+    "Present bias → reminders + commitment savings",
+    "Nudges are cheap and work"
+   ]
+  },
+  {
+   "id": "ec6",
+   "title": "Competition and over-lending",
+   "body": "<p>Many MFIs crowding into the same accessible areas (Terai highways, peri-urban areas) compete by <b>lending more, faster</b>. Each lender assumes the borrower can repay <b>its</b> loan, but no one sees the total debt. This is a <b>tragedy of the commons</b>: each lender's choice is rational, but together they overload the borrower.</p><p><b>Fixes:</b> CIB checks on every loan, borrowing caps (2 MFIs, 7 lakh), sharing data, and moving into <b>under-served hill districts</b> instead of saturated ones.</p>",
+   "keyPoints": [
+    "Crowding + growth targets → over-lending",
+    "Tragedy of the commons: no lender sees the total debt",
+    "CIB + caps + under-served areas"
+   ]
+  },
+  {
+   "id": "ec7",
+   "title": "Evaluating an investment: NPV and payback",
+   "body": "<p><b>Time value of money:</b> a rupee today is worth more than a rupee next year. Discount future benefits at the <b>cost of funds</b>.</p><p><b>NPV</b> = Σ benefitₜ ÷ (1 + r)ᵗ − initial cost. If NPV &gt; 0, the project creates value.</p><p><b>Example:</b> spend Rs 100 now; benefit Rs 45 a year for 3 years; r = 10%. PV ≈ 40.9 + 37.2 + 33.8 = <b>111.9</b> → NPV ≈ <b>+11.9</b>. Simple payback ≈ 2.2 years.</p><p>Also: <b>opportunity cost</b> (the best alternative given up) and <b>sunk cost</b> (already spent, so ignore it in the decision).</p>",
+   "keyPoints": [
+    "NPV > 0 = create value",
+    "Discount at the cost of funds",
+    "Ignore sunk costs; count opportunity costs"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ecf1",
+   "front": "Adverse selection vs moral hazard?",
+   "back": "Adverse selection = hidden risk <b>before</b> the loan · moral hazard = risky behaviour <b>after</b>"
+  },
+  {
+   "id": "ecf2",
+   "front": "What is social collateral?",
+   "back": "Peer pressure and group reputation instead of physical assets"
+  },
+  {
+   "id": "ecf3",
+   "front": "Dynamic incentives?",
+   "back": "Repay on time → bigger next loan; default → lose access"
+  },
+  {
+   "id": "ecf4",
+   "front": "Why are microloans pricier per rupee?",
+   "back": "Fixed cost per loan spread over a small amount"
+  },
+  {
+   "id": "ecf5",
+   "front": "Economies of scale?",
+   "back": "Average cost falls as volume rises"
+  },
+  {
+   "id": "ecf6",
+   "front": "Economies of scope?",
+   "back": "Several products through one channel (the center meeting)"
+  },
+  {
+   "id": "ecf7",
+   "front": "Principal–agent problem in MFIs?",
+   "back": "Officers paid on volume push loans; management wants quality"
+  },
+  {
+   "id": "ecf8",
+   "front": "Present bias?",
+   "back": "Overvaluing today; fixed by commitment savings and reminders"
+  },
+  {
+   "id": "ecf9",
+   "front": "Tragedy of the commons in microfinance?",
+   "back": "Each lender lends rationally; together they over-indebt the borrower"
+  },
+  {
+   "id": "ecf10",
+   "front": "NPV rule?",
+   "back": "Accept if NPV &gt; 0"
+  },
+  {
+   "id": "ecf11",
+   "front": "Sunk cost?",
+   "back": "Already spent, unrecoverable: ignore it in decisions"
+  },
+  {
+   "id": "ecf12",
+   "front": "Opportunity cost?",
+   "back": "Value of the best alternative given up"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "ecq1",
+   "q": "A lender can't tell safe from risky borrowers before lending. This is…",
+   "options": [
+    "Moral hazard",
+    "Adverse selection",
+    "Inflation",
+    "Scope"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Hidden information before the contract."
+  },
+  {
+   "id": "ecq2",
+   "q": "Joint liability mainly works by…",
+   "options": [
+    "Collateral",
+    "Peer screening, monitoring and pressure",
+    "Government guarantee",
+    "High interest"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Social collateral."
+  },
+  {
+   "id": "ecq3",
+   "q": "What weakens dynamic incentives most?",
+   "options": [
+    "Smaller loans",
+    "Easy borrowing from many MFIs",
+    "Weekly meetings",
+    "Savings"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Losing one lender doesn't matter if others lend."
+  },
+  {
+   "id": "ecq4",
+   "q": "Microfinance rates are high mainly because…",
+   "options": [
+    "Greed only",
+    "High fixed cost per small loan",
+    "No regulation",
+    "Low risk"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Cost per rupee is high."
+  },
+  {
+   "id": "ecq5",
+   "q": "Paying field officers only on disbursement volume creates…",
+   "options": [
+    "Better quality",
+    "A principal–agent problem",
+    "Lower NPL",
+    "Economies of scope"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Incentive misalignment."
+  },
+  {
+   "id": "ecq6",
+   "q": "Spend 100; benefits 45 a year for 3 years at 10%. NPV is about…",
+   "options": [
+    "−11.9",
+    "+11.9",
+    "+35",
+    "0"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "PV ≈ 111.9 − 100."
+  },
+  {
+   "id": "ecq7",
+   "q": "A day-before Nepali SMS reminder is an example of…",
+   "options": [
+    "Moral hazard",
+    "A nudge",
+    "Sunk cost",
+    "CRR"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Behavioural economics."
+  },
+  {
+   "id": "ecq8",
+   "q": "Selling insurance at the center meeting uses…",
+   "options": [
+    "Economies of scope",
+    "Adverse selection",
+    "Diseconomies",
+    "Inflation"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct.",
+    "",
+    "",
+    ""
+   ],
+   "explain": "Many products, one channel."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ecx1",
+   "prompt": "Why does group lending work without collateral, and why is it failing now in Nepal?",
+   "modelAnswer": "Group lending solves information asymmetry. Members know each other, so they screen out risky partners, watch each other and pressure each other to repay: social collateral replaces physical collateral. Dynamic incentives add to it: repay and get a bigger next loan, default and lose access. It is failing now because many MFIs crowd the same areas and a household can borrow from several lenders, so losing one lender no longer matters and no lender sees the total debt: a tragedy of the commons. The fix is CIB checks, NRB's caps of 2 MFIs and NPR 7 lakh, cash-flow-based appraisal, and moving into under-served areas.",
+   "keyPoints": [
+    {
+     "label": "Information asymmetry",
+     "keywords": [
+      "asymmetr",
+      "adverse",
+      "moral hazard",
+      "screen"
+     ]
+    },
+    {
+     "label": "Social collateral / peer",
+     "keywords": [
+      "social collateral",
+      "peer",
+      "pressure"
+     ]
+    },
+    {
+     "label": "Dynamic incentives",
+     "keywords": [
+      "dynamic",
+      "bigger next",
+      "graduat"
+     ]
+    },
+    {
+     "label": "Multiple lenders",
+     "keywords": [
+      "multiple",
+      "several lender",
+      "many mfi",
+      "commons"
+     ]
+    },
+    {
+     "label": "Fix",
+     "keywords": [
+      "cib",
+      "cap",
+      "2 mfi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecx2",
+   "prompt": "Justify a tablet investment for field staff in economic terms.",
+   "modelAnswer": "Microfinance is expensive because each small loan carries a fixed cost; re-entry, carrying cash and manual Day End multiply that cost. Tablets cut the cost per transaction, reduce errors and fraud, and let arrears be seen the same day, which lowers provisions. I'd estimate the TCO over 3–5 years, discount the benefits at our cost of funds to get the NPV, and check payback, then validate it with a pilot in one region before scaling, since NPV assumptions must be proven.",
+   "keyPoints": [
+    {
+     "label": "Cost per transaction",
+     "keywords": [
+      "cost per",
+      "fixed cost"
+     ]
+    },
+    {
+     "label": "Benefits",
+     "keywords": [
+      "error",
+      "fraud",
+      "arrear",
+      "provision"
+     ]
+    },
+    {
+     "label": "NPV / TCO / payback",
+     "keywords": [
+      "npv",
+      "tco",
+      "payback"
+     ]
+    },
+    {
+     "label": "Pilot",
+     "keywords": [
+      "pilot"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

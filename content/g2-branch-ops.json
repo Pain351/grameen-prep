@@ -1,0 +1,419 @@
+{
+ "id": "g2-branch-ops",
+ "title": "Inside a branch: the Grameen model and the Uranus CBS",
+ "why": "This is what you learned from the Uranus branch manual: how a GBLBS branch actually works day to day. Panels love candidates who understand operations, not just IT.",
+ "chunks": [
+  {
+   "id": "bo1",
+   "title": "Branch → center → group → member",
+   "body": "<p>Every member number encodes where she belongs:</p><table><tr><th>Level</th><th>Digits</th><th>Set by</th></tr><tr><td>Branch</td><td>3</td><td>Head office</td></tr><tr><td>Center</td><td>3</td><td>Branch</td></tr><tr><td>Group</td><td>2</td><td>Branch</td></tr><tr><td>Member</td><td>2</td><td>Branch</td></tr></table><p><b>Example:</b> member no. <code>0030100301</code> = branch <b>003</b> · center <b>010</b> · group <b>03</b> · member <b>01</b>.</p><p>After the Samaj merger, Samaj's branches and members had to be mapped onto this same code structure. That is a data-quality job.</p>",
+   "keyPoints": [
+    "10-digit member no. = branch(3) center(3) group(2) member(2)",
+    "0030100301 → branch 003, center 010, group 03, member 01"
+   ],
+   "img": "meeting"
+  },
+  {
+   "id": "bo2",
+   "title": "Centers: four modules and the meeting cycle",
+   "body": "<ol><li><b>Grameen module</b>: groups of <b>5</b>, normally up to <b>6 groups</b> per center.</li><li><b>Joint Liability Group (JLG)</b>: no fixed groups inside the center.</li><li><b>Self Help Group (SHG)</b>.</li><li><b>High Hill Group</b>: business loans, no groups.</li></ol><ul><li>Center type: <b>General</b> (mostly farmers) or <b>Business</b>.</li><li>Meeting cycle: <b>14-day, 28-day or monthly (30-day)</b>. The time, place and day are set in Center Meeting Setup.</li><li>A <b>center chief</b> and <b>deputy chief</b> are chosen. A <b>GRT (Group Recognition Test)</b> date is recorded before the center starts.</li><li>A small fixed <b>welfare / center fund</b> amount (e.g. Rs 5) per member per meeting.</li></ul>",
+   "keyPoints": [
+    "Grameen module: 5 per group, up to 6 groups",
+    "Cycles: 14 / 28 / 30 days",
+    "Center chief + deputy; GRT before start"
+   ]
+  },
+  {
+   "id": "bo3",
+   "title": "Attendance codes: the hidden early-warning data",
+   "body": "<table><tr><th>Code</th><th>Meaning</th><th>Signal</th></tr><tr><td><b>P</b></td><td>Present</td><td>Normal</td></tr><tr><td><b>A</b></td><td>Absent</td><td>Warning if repeated</td></tr><tr><td><b>B</b></td><td><b>Borrowed to pay</b> her instalment</td><td><b>Strong stress signal</b></td></tr><tr><td><b>L</b></td><td>Leave</td><td>Usually fine</td></tr><tr><td><b>S</b></td><td>Sick</td><td>Watch</td></tr><tr><td><b>D</b></td><td>Delayed (fined)</td><td>Warning if repeated</td></tr></table><p>“B” and repeated “A” or “D” show up <b>before</b> a loan goes overdue. They are perfect inputs for an <b>AI early-warning model</b>, and they are already captured, just on paper first.</p>",
+   "keyPoints": [
+    "B = borrowed to pay instalment → strongest stress signal",
+    "Repeated A or D → early warning",
+    "Codes are ready-made features for an AI early-warning model"
+   ]
+  },
+  {
+   "id": "bo4",
+   "title": "Products: savings and loans",
+   "body": "<p><b>Savings</b> (a liability for GBLBS): Personal · Group · Child · Special · Sajilo · Lakhapati · Double saving · Center fund / welfare saving.</p><p><b>Nominee account:</b> a collection first lands here, then on the meeting date it is split into savings, loan principal, interest and fines.</p><p><b>Loans</b> (an asset for GBLBS): General · Seasonal · Social · Micro-enterprise · Home · Collateral · Foreign Employment · Sanitary · Bio-gas. Repayment every 14 days, 28 days, monthly or quarterly. The schedule is printed in Nepali for the member.</p><p><b>Mid-term loan</b> = a top-up on an existing loan. Watch it: a top-up used to repay arrears is <b>evergreening</b>, and it hides stress.</p>",
+   "keyPoints": [
+    "Savings = liabilities; loans = assets",
+    "Nominee account splits each collection on the meeting date",
+    "Top-ups to borrowers in arrears = evergreening risk"
+   ],
+   "img": "shop"
+  },
+  {
+   "id": "bo5",
+   "title": "A day in the branch, step by step",
+   "body": "<ol><li><b>Print the collection sheet</b> (principal, interest, minimum savings due).</li><li><b>Center meeting</b>: the field officer collects cash and marks attendance codes <b>on paper</b>.</li><li><b>Carry the cash</b> back to the branch.</li><li><b>Collection Sheet Entry</b>: <b>re-type</b> the amounts into the CBS.</li><li><b>Branch manager approves and posts</b> (collected vs projected).</li><li>Other work: loan request → approval → disbursement → schedule; vouchers; internal borrowing from head office.</li><li><b>Day End</b>, run by hand: Run ×5, Save Interest, Submit at month or quarter end.</li><li>Reports: Daybook, Cash In/Out, Overdue Loan List (&gt;30 days).</li></ol><p><b>The problem in one line:</b> one collection is handled <b>four times</b> (write → carry → re-key → approve). That means double entry, cash risk, late visibility and weak controls.</p>",
+   "keyPoints": [
+    "Paper first, CBS later = double entry",
+    "Cash carried across villages",
+    "Manual Day End in every branch"
+   ],
+   "img": "cash"
+  },
+  {
+   "id": "bo6",
+   "title": "What the CBS posts at Day End",
+   "body": "<table><tr><th>Event</th><th>Debit</th><th>Credit</th></tr><tr><td>Savings interest accrual</td><td>Interest Expense on Saving</td><td>Interest Payable on Saving</td></tr><tr><td>Loan interest accrual</td><td>Interest Receivable on Loan</td><td><b>Interest Suspense</b> on Loan</td></tr><tr><td>Loan loss provision</td><td>General LLP Expense</td><td>General LLP Fund</td></tr><tr><td>Provision reversed on repayment</td><td>General LLP Fund</td><td>Good LLP Reversal (income)</td></tr><tr><td>Cash collected</td><td>Cash</td><td>Nominee Account</td></tr><tr><td>Meeting-date split</td><td>Nominee Account</td><td>Savings · Loan principal · Interest income · Fine income</td></tr></table><p>Loan interest goes to <b>suspense</b>, not income, until cash arrives. That's conservative, and it's why profit drops when members stop paying.</p>",
+   "keyPoints": [
+    "Loan interest → suspense until received",
+    "Provision: Dr LLP expense, Cr LLP fund",
+    "Collections: Dr Cash, Cr Nominee → split on meeting date"
+   ]
+  },
+  {
+   "id": "bo7",
+   "title": "The Uranus core banking system",
+   "body": "<ul><li><b>Vendor:</b> Uranus Tech Nepal, Kathmandu, working since <b>2013</b>. It provides a <b>cloud-based</b> CBS to <b>30+ microfinances</b> and cooperatives.</li><li><b>Modules:</b> Member · Loan · Saving · Accounting · Reporting (incl. <b>NRB reports 2.2, 9.5, 9.2</b>).</li><li><b>Digital modules already offered:</b> <b>Digital Field Assistant (DFA)</b> · <b>mPassbook</b> · <b>Tablet Banking</b> · <b>SMS</b> alerts.</li><li><b>Access:</b> browser login with a strong password. <b>No MFA</b> is mentioned in the manual.</li></ul><p><b>Your stance:</b> <i>“We don't need a new system first. We need to deepen adoption of the modules we already pay for, build our own integration and data layer around the core, and govern the vendor well.”</i></p>",
+   "keyPoints": [
+    "Cloud CBS, 30+ MFIs, since 2013",
+    "DFA, mPassbook, Tablet Banking, SMS already available",
+    "Shared product → fit gaps → own the integration and data layer"
+   ],
+   "img": "network"
+  },
+  {
+   "id": "bo8",
+   "title": "Control risks you spotted, and the fixes",
+   "body": "<table><tr><th>Risk</th><th>Fix</th></tr><tr><td>Same-day <b>Correction</b> menus can delete postings</td><td>Maker-checker on every correction, reason code, daily exception report to region and Internal Audit</td></tr><tr><td>Password-only login to a cloud CBS</td><td><b>MFA</b>, IP allow-listing, session timeout</td></tr><tr><td>Shared logins in small branches</td><td>Named accounts, quarterly access review, least privilege</td></tr><tr><td>Manual Day End per branch</td><td>Scheduled, centrally monitored Day End with alerts</td></tr><tr><td>Top-up loans to borrowers in arrears</td><td>Flag automatically (evergreening)</td></tr><tr><td>Paper collection → re-key</td><td>Capture once on tablet / DFA</td></tr><tr><td>Vendor-hosted data</td><td>SLA, DR test, audit rights, data export, exit plan</td></tr></table><p>Fraud patterns to watch: ghost members (duplicate citizenship or photo), split disbursements, after-hours postings, cash collected but not posted.</p>",
+   "keyPoints": [
+    "Corrections need maker-checker + exception report",
+    "MFA on every CBS login",
+    "Watch ghost members, after-hours postings, unposted cash"
+   ],
+   "img": "security"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "bof1",
+   "front": "Decode member no. 0030100301",
+   "back": "Branch <b>003</b> · Center <b>010</b> · Group <b>03</b> · Member <b>01</b>"
+  },
+  {
+   "id": "bof2",
+   "front": "Grameen module group size and center size?",
+   "back": "Groups of <b>5</b>, up to <b>6 groups</b> per center"
+  },
+  {
+   "id": "bof3",
+   "front": "Four center modules?",
+   "back": "Grameen · JLG · SHG · High Hill"
+  },
+  {
+   "id": "bof4",
+   "front": "Meeting cycles?",
+   "back": "<b>14-day, 28-day, monthly</b>"
+  },
+  {
+   "id": "bof5",
+   "front": "Attendance code B means…",
+   "back": "<b>Borrowed to pay</b> her instalment: the strongest stress signal"
+  },
+  {
+   "id": "bof6",
+   "front": "What is GRT?",
+   "back": "<b>Group Recognition Test</b>, done before a center starts"
+  },
+  {
+   "id": "bof7",
+   "front": "What is the nominee account?",
+   "back": "Where a collection lands first; on the meeting date it is split into savings, principal, interest and fines"
+  },
+  {
+   "id": "bof8",
+   "front": "What is evergreening?",
+   "back": "Giving a top-up loan that is used to repay arrears, which hides stress"
+  },
+  {
+   "id": "bof9",
+   "front": "Loan interest accrual entry?",
+   "back": "Dr Interest Receivable · Cr <b>Interest Suspense</b>"
+  },
+  {
+   "id": "bof10",
+   "front": "Provision entry?",
+   "back": "Dr General LLP Expense · Cr General LLP Fund"
+  },
+  {
+   "id": "bof11",
+   "front": "Uranus digital modules?",
+   "back": "DFA · mPassbook · Tablet Banking · SMS"
+  },
+  {
+   "id": "bof12",
+   "front": "NRB reports produced by the CBS?",
+   "back": "2.2, 9.5 and 9.2"
+  },
+  {
+   "id": "bof13",
+   "front": "Biggest control gap in the manual?",
+   "back": "Same-day <b>Correction</b> menus can delete postings, and login is <b>password only</b>"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "boq1",
+   "q": "In member no. 0030100301, which part is the center?",
+   "options": [
+    "003",
+    "010",
+    "03",
+    "01"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Branch 003 · center 010 · group 03 · member 01."
+  },
+  {
+   "id": "boq2",
+   "q": "Which attendance code is the strongest early-warning signal?",
+   "options": [
+    "P",
+    "L",
+    "B",
+    "S"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "B = borrowed to pay her instalment."
+  },
+  {
+   "id": "boq3",
+   "q": "In the Grameen module, a group has…",
+   "options": [
+    "3 members",
+    "5 members",
+    "10 members",
+    "No fixed size"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "5 members, up to 6 groups per center."
+  },
+  {
+   "id": "boq4",
+   "q": "Where does a collection land first in the CBS?",
+   "options": [
+    "Interest income",
+    "Nominee account",
+    "Loan principal",
+    "Suspense"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Dr Cash, Cr Nominee; it's split on the meeting date."
+  },
+  {
+   "id": "boq5",
+   "q": "Loan interest accrued at Day End is credited to…",
+   "options": [
+    "Interest income",
+    "Interest suspense",
+    "Savings",
+    "Cash"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Interest suspense, until cash is received."
+  },
+  {
+   "id": "boq6",
+   "q": "Which Uranus module lets field staff run center meetings digitally?",
+   "options": [
+    "mPassbook",
+    "Digital Field Assistant (DFA)",
+    "SMS",
+    "Daybook"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "The DFA (with Tablet Banking for transactions)."
+  },
+  {
+   "id": "boq7",
+   "q": "What is the main weakness of today's collection process?",
+   "options": [
+    "Too many centers",
+    "The same data is entered twice, and cash is carried",
+    "Members save too much",
+    "Interest is too low"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Paper first, re-keyed later: double entry, cash risk, late visibility."
+  },
+  {
+   "id": "boq8",
+   "q": "The best control for the Correction menus is…",
+   "options": [
+    "Remove the CBS",
+    "Maker-checker plus a daily exception report",
+    "Allow only one branch",
+    "Turn off Day End"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "A second person approves, and every correction is reported daily."
+  },
+  {
+   "id": "boq9",
+   "q": "A top-up loan given to a borrower in arrears so she can repay is…",
+   "options": [
+    "Restructuring",
+    "Evergreening",
+    "Graduation",
+    "Write-off"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Evergreening hides real stress."
+  },
+  {
+   "id": "boq10",
+   "q": "Uranus serves about how many MFIs?",
+   "options": [
+    "1",
+    "5",
+    "30+",
+    "500"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "30+ microfinances and cooperatives."
+  }
+ ],
+ "explain": [
+  {
+   "id": "box1",
+   "prompt": "Walk the panel through how a collection flows today at a GBLBS branch, and what is wrong with it.",
+   "modelAnswer": "The branch prints the collection sheet; the field officer runs the center meeting, collects cash and marks attendance on paper; the cash is carried back; the amounts are re-typed into Collection Sheet Entry; the branch manager compares collected vs projected and posts; Day End is run by hand. One collection is handled four times, which means double entry and errors, cash-in-transit risk, late visibility of arrears for head office, and weak controls such as same-day corrections. The fix is to capture it once on a tablet at the center, sync it automatically, approve only exceptions, send an SMS receipt and schedule the Day End.",
+   "keyPoints": [
+    {
+     "label": "Paper → re-key",
+     "keywords": [
+      "paper",
+      "re-typ",
+      "re-key",
+      "twice"
+     ]
+    },
+    {
+     "label": "Cash risk",
+     "keywords": [
+      "cash"
+     ]
+    },
+    {
+     "label": "Late visibility",
+     "keywords": [
+      "late",
+      "visib"
+     ]
+    },
+    {
+     "label": "Tablet / capture once fix",
+     "keywords": [
+      "tablet",
+      "capture once",
+      "dfa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "box2",
+   "prompt": "Which control weaknesses in the CBS would you fix first, and how?",
+   "modelAnswer": "First, MFA on every CBS login, because it's a cloud system with password-only access. Second, maker-checker and a daily exception report on the same-day Correction menus, sent to the regional office and Internal Audit. Third, named accounts and a quarterly user-access review. Then a scheduled, monitored Day End, and in the vendor contract, data export, DR testing and audit rights.",
+   "keyPoints": [
+    {
+     "label": "MFA",
+     "keywords": [
+      "mfa",
+      "multi-factor",
+      "two-factor"
+     ]
+    },
+    {
+     "label": "Corrections + maker-checker",
+     "keywords": [
+      "correction",
+      "maker"
+     ]
+    },
+    {
+     "label": "Access review",
+     "keywords": [
+      "access review",
+      "named account",
+      "least privilege"
+     ]
+    },
+    {
+     "label": "Vendor / DR",
+     "keywords": [
+      "vendor",
+      "dr ",
+      "backup",
+      "sla"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

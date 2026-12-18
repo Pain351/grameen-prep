@@ -1,0 +1,320 @@
+{
+ "id": "e2-macro",
+ "title": "Macroeconomics and monetary policy for a microfinance manager",
+ "why": "The panel may test general economics: inflation, interest rates, NRB tools, remittances. Each concept here is tied back to what it means for GBLBS.",
+ "chunks": [
+  {
+   "id": "ma1",
+   "title": "GDP, growth and inflation",
+   "body": "<ul><li><b>GDP</b> = the value of all final goods and services produced in a year. <b>Nominal</b> GDP is at current prices; <b>real</b> GDP removes inflation.</li><li><b>Inflation</b> = a general rise in prices, measured by the <b>CPI</b> (consumer price index). Nepal's CPI is published by NRB; it moves closely with India's because of the open border and the peg.</li><li><b>Why it matters to GBLBS:</b> high inflation squeezes poor households' repayment capacity and raises staff costs; it also pushes NRB to tighten rates, raising the cost of funds.</li></ul>",
+   "keyPoints": [
+    "Real GDP strips out inflation",
+    "CPI measures inflation; Nepal tracks India",
+    "Inflation squeezes borrowers and raises cost of funds"
+   ],
+   "analogy": "Nominal GDP is your salary; real GDP is what your salary can actually buy."
+  },
+  {
+   "id": "ma2",
+   "title": "Money, banks and credit",
+   "body": "<ul><li><b>Functions of money:</b> medium of exchange, unit of account, store of value.</li><li><b>Money supply:</b> M1 (currency + demand deposits) and M2 (M1 + time/savings deposits).</li><li><b>Credit creation:</b> banks lend part of each deposit, which becomes a new deposit elsewhere. The reserve requirement limits how far this multiplies.</li><li><b>Liquidity</b> = how easily banks have cash to lend. Tight liquidity → higher interbank rates → banks charge MFIs more → <b>GBLBS's cost of funds rises</b>.</li></ul>",
+   "keyPoints": [
+    "M1 vs M2",
+    "Banks create credit; reserves limit it",
+    "Bank liquidity drives MFI cost of funds"
+   ]
+  },
+  {
+   "id": "ma3",
+   "title": "NRB's monetary-policy tools",
+   "body": "<table><tr><th>Tool</th><th>What it does</th></tr><tr><td><b>Policy rate</b></td><td>NRB's signal rate; it sits inside the <b>interest-rate corridor</b> (standing deposit facility rate = floor, standing liquidity facility rate = ceiling)</td></tr><tr><td><b>CRR</b> (Cash Reserve Ratio)</td><td>Share of deposits banks must keep with NRB. Higher CRR → less to lend</td></tr><tr><td><b>SLR</b> (Statutory Liquidity Ratio)</td><td>Share of deposits held in liquid assets (cash, government securities)</td></tr><tr><td><b>OMO</b> (Open Market Operations)</td><td>NRB buys or sells securities / repo / reverse repo to add or absorb liquidity</td></tr><tr><td>Directed lending</td><td><b>Deprived-sector lending</b> requirement for banks: one of MFIs' main funding sources</td></tr></table><p>NRB announces the <b>Monetary Policy</b> each year (around Shrawan) with a mid-term review. Read the latest one before an interview at any BFI. If asked for today's exact rates, say you'd check the current monetary policy rather than guess.</p>",
+   "keyPoints": [
+    "Policy rate inside the corridor (SDF floor, SLF ceiling)",
+    "CRR, SLR, OMO",
+    "Deprived-sector lending funds MFIs"
+   ],
+   "img": "network"
+  },
+  {
+   "id": "ma4",
+   "title": "Interest rates and how they reach GBLBS",
+   "body": "<p><b>Transmission:</b> NRB policy rate → interbank rate → bank deposit and lending rates → banks' rate on loans to MFIs → <b>GBLBS's cost of funds</b> → GBLBS's <b>base rate</b> → member lending rate (≤ base + 3 pp).</p><p>When rates fall, GBLBS's cost of funds falls and its base rate falls with a quarter's lag, so members pay less. When rates rise, the reverse. <b>Asset-liability management</b> watches the gap between how fast loan and funding rates reprice.</p>",
+   "keyPoints": [
+    "Policy rate → bank rates → MFI cost of funds → base rate → member rate",
+    "ALM manages repricing gaps"
+   ]
+  },
+  {
+   "id": "ma5",
+   "title": "Fiscal policy, remittances and the external sector",
+   "body": "<ul><li><b>Fiscal policy</b> = government spending and taxes (the annual budget, presented on Jestha 15). It complements NRB's monetary policy.</li><li><b>Remittances</b> are very large for Nepal, roughly <b>a quarter of GDP</b> in recent years. They support household consumption and repayment, and fill banks with deposits (liquidity).</li><li><b>Balance of payments:</b> a large trade deficit, financed largely by remittances.</li><li><b>Exchange rate:</b> the NPR is <b>pegged to the Indian rupee</b> (1 INR = 1.6 NPR).</li></ul><p><b>For GBLBS:</b> many members' husbands or sons work abroad, so the Foreign Employment loan exists, and remittance inflows affect repayment. A remittance slowdown is a credit risk.</p>",
+   "keyPoints": [
+    "Remittances ≈ a quarter of GDP",
+    "NPR pegged: 1 INR = 1.6 NPR",
+    "Remittance slowdown = repayment risk for MFIs"
+   ],
+   "img": "connect"
+  },
+  {
+   "id": "ma6",
+   "title": "Shocks that hit microfinance borrowers",
+   "body": "<ul><li><b>Covariate shocks</b> hit everyone at once: floods, drought, earthquakes, a pandemic, price spikes. Group guarantees fail when the whole village is hit.</li><li><b>Idiosyncratic shocks</b> hit one household: illness, death, a failed business. Group guarantees and insurance help.</li></ul><p><b>Responses:</b> micro-insurance (life, livestock, crop), emergency loans, geographic diversification across 59 districts, disaster-triggered restructuring, and early warning by district.</p>",
+   "keyPoints": [
+    "Covariate vs idiosyncratic shocks",
+    "Group guarantees fail under covariate shocks",
+    "Insurance + diversification + early warning"
+   ],
+   "img": "debt"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "maf1",
+   "front": "Real vs nominal GDP?",
+   "back": "Real removes inflation; nominal is at current prices"
+  },
+  {
+   "id": "maf2",
+   "front": "What measures inflation?",
+   "back": "<b>CPI</b>, the consumer price index"
+  },
+  {
+   "id": "maf3",
+   "front": "M1 vs M2?",
+   "back": "M1 = currency + demand deposits · M2 = M1 + time/savings deposits"
+  },
+  {
+   "id": "maf4",
+   "front": "CRR?",
+   "back": "Cash Reserve Ratio: share of deposits banks keep with NRB"
+  },
+  {
+   "id": "maf5",
+   "front": "SLR?",
+   "back": "Statutory Liquidity Ratio: share held in liquid assets"
+  },
+  {
+   "id": "maf6",
+   "front": "OMO?",
+   "back": "Open Market Operations: NRB buys/sells securities, repo/reverse repo"
+  },
+  {
+   "id": "maf7",
+   "front": "Interest-rate corridor?",
+   "back": "SDF rate (floor) · policy rate · SLF rate (ceiling)"
+  },
+  {
+   "id": "maf8",
+   "front": "NPR–INR peg?",
+   "back": "<b>1 INR = 1.6 NPR</b>"
+  },
+  {
+   "id": "maf9",
+   "front": "Remittances as a share of GDP?",
+   "back": "Roughly <b>a quarter</b>"
+  },
+  {
+   "id": "maf10",
+   "front": "Covariate shock?",
+   "back": "Hits everyone at once (flood, drought), so group guarantees fail"
+  },
+  {
+   "id": "maf11",
+   "front": "When is the budget presented?",
+   "back": "<b>Jestha 15</b>"
+  },
+  {
+   "id": "maf12",
+   "front": "How does a policy-rate cut reach members?",
+   "back": "Lower bank rates → lower MFI cost of funds → lower base rate → lower member rate"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "maq1",
+   "q": "Raising the CRR will…",
+   "options": [
+    "Increase bank lending",
+    "Reduce bank lending",
+    "Have no effect",
+    "Raise remittances"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "More reserves locked → less to lend."
+  },
+  {
+   "id": "maq2",
+   "q": "The NPR is pegged to…",
+   "options": [
+    "USD",
+    "INR",
+    "CNY",
+    "Gold"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "1 INR = 1.6 NPR."
+  },
+  {
+   "id": "maq3",
+   "q": "Tight bank liquidity usually makes GBLBS's cost of funds…",
+   "options": [
+    "Fall",
+    "Rise",
+    "Zero",
+    "Unchanged forever"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Banks charge MFIs more."
+  },
+  {
+   "id": "maq4",
+   "q": "A flood that hits a whole district is a…",
+   "options": [
+    "Idiosyncratic shock",
+    "Covariate shock",
+    "Supply curve",
+    "Fiscal tool"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Everyone is hit together."
+  },
+  {
+   "id": "maq5",
+   "q": "Which is a monetary-policy tool?",
+   "options": [
+    "Income tax rate",
+    "Open Market Operations",
+    "The budget",
+    "Import tariff"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "OMO is NRB's; the others are fiscal."
+  },
+  {
+   "id": "maq6",
+   "q": "Real GDP differs from nominal GDP because it…",
+   "options": [
+    "Includes remittances",
+    "Removes inflation",
+    "Excludes agriculture",
+    "Is in USD"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Real = at constant prices."
+  },
+  {
+   "id": "maq7",
+   "q": "Nepal's remittances are roughly what share of GDP?",
+   "options": [
+    "2%",
+    "10%",
+    "About a quarter",
+    "75%"
+   ],
+   "answer": 2,
+   "why": [
+    "",
+    "",
+    "Correct.",
+    ""
+   ],
+   "explain": "Roughly a quarter in recent years."
+  },
+  {
+   "id": "maq8",
+   "q": "The upper bound of NRB's interest-rate corridor is the…",
+   "options": [
+    "SDF rate",
+    "SLF rate",
+    "CRR",
+    "Bank rate of MFIs"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Standing Liquidity Facility = ceiling."
+  }
+ ],
+ "explain": [
+  {
+   "id": "max1",
+   "prompt": "How does NRB's monetary policy affect a microfinance like GBLBS?",
+   "modelAnswer": "NRB sets the policy rate inside its interest-rate corridor and uses CRR, SLR and open market operations to manage liquidity. When it tightens, interbank and bank lending rates rise; banks charge MFIs more, so GBLBS's cost of funds rises, its base rate rises the next quarter, and members pay more within the base plus 3 points rule. When it eases, the reverse. Directed deprived-sector lending also matters, because banks fund MFIs through it. So GBLBS must manage assets and liabilities carefully and grow cheaper member savings.",
+   "keyPoints": [
+    {
+     "label": "Tools",
+     "keywords": [
+      "policy rate",
+      "crr",
+      "slr",
+      "omo",
+      "open market"
+     ]
+    },
+    {
+     "label": "Transmission to cost of funds",
+     "keywords": [
+      "cost of funds",
+      "bank"
+     ]
+    },
+    {
+     "label": "Base rate effect",
+     "keywords": [
+      "base rate"
+     ]
+    },
+    {
+     "label": "Deprived sector / ALM",
+     "keywords": [
+      "deprived",
+      "alm",
+      "asset-liability",
+      "savings"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}

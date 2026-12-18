@@ -1,67 +1,148 @@
 {
- "updated": "2026-12-17",
- "goal": "Get interview-ready for Senior Manager (IT) at Grameen Bikas Laghubitta: IT foundations, microeconomics & microfinance operations, CBS/payments, cybersecurity & AI, Nepal MFI strategy (10-slide compulsory deck) and IT/AI presentation.",
+ "updated": "2026-12-18",
+ "goal": "Ace the Senior Manager (IT) interview at Grameen Bikas Laghubitta: four tracks — GBLBS, Microfinance, IT, Economics.",
  "interview": {
   "dateISO": "2026-12-19T13:15:00+05:45",
   "label": "Sat 2083/09/04, 1:15 PM, Butwal · Roll 306"
  },
  "modules": [
   {
-   "id": "d1-computers",
-   "day": 1,
-   "title": "How computers work",
-   "file": "d1-computers.json",
-   "summary": "Binary, CPU, memory vs storage, operating systems, databases, clients and servers."
+   "id": "g1-gblbs-profile",
+   "track": "gblbs",
+   "title": "GBLBS: who they are, in numbers",
+   "file": "g1-gblbs-profile.json",
+   "summary": "Identity in one breath · History: five banks become one, then Samaj joins · Scale: the numbers to quote · How it is organised, and where IT sits · How it is doing: the NPL squeeze"
   },
   {
-   "id": "d1-networking",
-   "day": 1,
-   "title": "Networking basics",
-   "file": "d1-networking.json",
-   "summary": "LAN/WAN, switches and routers, IP addresses, DNS, ports, TCP/UDP, OSI model, HTTPS, branch networks."
+   "id": "g2-branch-ops",
+   "track": "gblbs",
+   "title": "Inside a branch: the Grameen model and the Uranus CBS",
+   "file": "g2-branch-ops.json",
+   "summary": "Branch → center → group → member · Centers: four modules and the meeting cycle · Attendance codes: the hidden early-warning data · Products: savings and loans · A day in the branch, step by step"
   },
   {
-   "id": "d2-microeconomics",
-   "day": 2,
-   "title": "Microeconomics basics",
-   "file": "d2-microeconomics.json",
-   "summary": "Circular flow, scarcity & opportunity cost, supply & demand, elasticity, economies of scale, adverse selection & moral hazard."
+   "id": "g4-interview",
+   "track": "gblbs",
+   "title": "Interview drill: what they'll ask and how to answer",
+   "file": "g4-interview.json",
+   "summary": "How the day runs · Your story: tell me about yourself (60–90 seconds) · The hard questions, answered · Technical rapid-fire: one-line answers · Questions to ask the panel at the end"
   },
   {
    "id": "d2-microfinance",
-   "day": 2,
    "title": "Microfinance: how it functions & operates",
    "file": "d2-microfinance.json",
-   "summary": "Funding & spread, debit/credit, flat vs reducing loans, PAR & NPL provisions, group/centre model, KYC/CIB, daily EOD operations."
+   "summary": "Funding & spread, debit/credit, flat vs reducing loans, PAR & NPL provisions, group/centre model, KYC/CIB, daily EOD operations.",
+   "track": "mf"
+  },
+  {
+   "id": "m2-sector-nrb",
+   "track": "mf",
+   "title": "Nepal's microfinance sector, the crisis and NRB rules",
+   "file": "m2-sector-nrb.json",
+   "summary": "How the sector is built · The crisis in numbers · The six problems · The vicious cycle, and where to break it · NRB's rules you must know"
+  },
+  {
+   "id": "m4-numbers",
+   "track": "mf",
+   "title": "The numbers: pricing, profit, NPL and ratios",
+   "file": "m4-numbers.json",
+   "summary": "How a microfinance makes money · Base-rate pricing, worked out · Why NPL hits profit twice · Overdue → PAR → NPL → NFRS 9 · The ratios a manager reads"
+  },
+  {
+   "id": "m3-paper",
+   "track": "mf",
+   "title": "Presentation 2: problems, challenges and strategy (10 slides)",
+   "file": "m3-paper.json",
+   "summary": "The brief and the storyline · Slides 1–5: the problem · Slides 6–10: challenges and strategy · The five pillars in detail · Questions they may ask about the paper"
+  },
+  {
+   "id": "d1-computers",
+   "title": "How computers work",
+   "file": "d1-computers.json",
+   "summary": "Binary, CPU, memory vs storage, operating systems, databases, clients and servers.",
+   "track": "it"
+  },
+  {
+   "id": "d1-networking",
+   "title": "Networking basics",
+   "file": "d1-networking.json",
+   "summary": "LAN/WAN, switches and routers, IP addresses, DNS, ports, TCP/UDP, OSI model, HTTPS, branch networks.",
+   "track": "it"
   },
   {
    "id": "d3-cbs-payments",
-   "day": 3,
    "title": "Core banking, mobile & digital payments",
    "file": "d3-cbs-payments.json",
-   "summary": "CBS & Maker–Checker, mobile API gateways, QR/ConnectIPS 3-way reconciliation, DR (RPO/RTO), SDLC/UAT, vendor SLAs, offline tablets."
+   "summary": "CBS & Maker–Checker, mobile API gateways, QR/ConnectIPS 3-way reconciliation, DR (RPO/RTO), SDLC/UAT, vendor SLAs, offline tablets.",
+   "track": "it"
   },
   {
    "id": "d4-security-ai",
-   "day": 4,
    "title": "Cybersecurity & AI in finance",
    "file": "d4-security-ai.json",
-   "summary": "Phishing/ransomware/insider risk, Defense-in-Depth, NRB VAPT & governance, AI early-warning NPL scoring, audit anomaly & data privacy."
+   "summary": "Phishing/ransomware/insider risk, Defense-in-Depth, NRB VAPT & governance, AI early-warning NPL scoring, audit anomaly & data privacy.",
+   "track": "it"
   },
   {
-   "id": "d5-mfi-strategy",
-   "day": 5,
-   "title": "Nepal MFI challenges & GBLBSL strategy",
-   "file": "d5-mfi-strategy.json",
-   "summary": "Compulsory 10-slide presentation: Nepal MFI sector problems & solutions + 4-pillar institutional development strategy for GBLBSL."
+   "id": "i5-it-management",
+   "track": "it",
+   "title": "Managing IT in a bank: governance, vendors, DR, projects",
+   "file": "i5-it-management.json",
+   "summary": "IT governance in plain words · NRB's IT rulebook · Generic CBS vs a tailored system · Vendor management · Business continuity and disaster recovery"
   },
   {
-   "id": "d5-interview-pitch",
-   "day": 5,
-   "title": "IT/AI presentation & mock interview",
-   "file": "d5-interview-pitch.json",
-   "summary": "Operational Efficiency, Digitalization, IT/AI 3-horizon roadmap, Board KPI framing, experience bridge & Roll 306 panel Q&A."
+   "id": "i6-it-presentation",
+   "track": "it",
+   "title": "Presentation 1: Efficiency, digitalization and AI (19 slides)",
+   "file": "i6-it-presentation.json",
+   "summary": "The storyline in one breath · The seven problems (slides 3–10) · Why it costs (slide 11) · The plan: four moves on one foundation (slides 12–17) · The 24-month roadmap (slide 18)"
+  },
+  {
+   "id": "d2-microeconomics",
+   "title": "Microeconomics basics",
+   "file": "d2-microeconomics.json",
+   "summary": "Circular flow, scarcity & opportunity cost, supply & demand, elasticity, economies of scale, adverse selection & moral hazard.",
+   "track": "econ"
+  },
+  {
+   "id": "e2-macro",
+   "track": "econ",
+   "title": "Macroeconomics and monetary policy for a microfinance manager",
+   "file": "e2-macro.json",
+   "summary": "GDP, growth and inflation · Money, banks and credit · NRB's monetary-policy tools · Interest rates and how they reach GBLBS · Fiscal policy, remittances and the external sector"
+  },
+  {
+   "id": "e3-econ-mf",
+   "track": "econ",
+   "title": "The economics behind microfinance",
+   "file": "e3-econ-mf.json",
+   "summary": "Information asymmetry: why banks avoid the poor · Joint liability and dynamic incentives · Why small loans cost more per rupee · Economies of scale, scope and network effects · Incentives and behavioural economics"
   }
  ],
- "planned": []
+ "tracks": [
+  {
+   "id": "gblbs",
+   "title": "GBLBS",
+   "summary": "The institution: history, scale, structure, numbers, branch operations and the interview itself.",
+   "img": "branch"
+  },
+  {
+   "id": "mf",
+   "title": "Microfinance",
+   "summary": "How microfinance works, Nepal's crisis, NRB rules, the numbers, and your 10-slide paper.",
+   "img": "meeting"
+  },
+  {
+   "id": "it",
+   "title": "IT",
+   "summary": "Computers, networks, core banking, security and AI, IT management, and your 19-slide IT deck.",
+   "img": "tablet"
+  },
+  {
+   "id": "econ",
+   "title": "Economics",
+   "summary": "Micro and macro foundations, NRB monetary policy, and the economics behind microfinance.",
+   "img": "debt"
+  }
+ ]
 }

@@ -11,6 +11,7 @@ const ICON = {
   sound: `<svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>`,
   mute: `<svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" stroke-width="1.3"/></svg>`,
   arrow: `<svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`,
+  play: `<svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>`,
 };
 
 const $app = document.getElementById("app");
@@ -109,11 +110,14 @@ function hud() {
 let saveTimer = null;
 const setSave = t => (document.getElementById("save").textContent = t);
 const PREVIEW = new URLSearchParams(location.search).has("vt"); // screenshot mode: never writes progress
+// progress.json + /api/* exist only when running locally via server.py; a hosted copy keeps progress in this browser only
+const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
 function save() {
   if (PREVIEW) return;
   progress.updated = now();
   localStorage.setItem(LS_KEY, JSON.stringify(progress));
   clearTimeout(saveTimer);
+  if (!LOCAL) { setSave("Saved in this browser"); return; }
   saveTimer = setTimeout(async () => {
     try {
       const r = await fetch("/api/progress", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(progress) });
@@ -131,8 +135,8 @@ async function boot() {
   if (new URLSearchParams(location.search).has("vt")) document.body.classList.add("static");
   manifest = await getJSON("content/manifest.json", null);
   if (!manifest) { $app.innerHTML = `<div class="card">Couldn't load the content. Start the app by double-clicking <code>start.bat</code>, then open <b>http://127.0.0.1:8765</b>.</div>`; return; }
-  const [apiProg, fb] = await Promise.all([getJSON("/api/progress", null), getJSON("/api/feedback", {})]);
-  const server = apiProg ?? await getJSON("progress.json", {});
+  const [apiProg, fb] = LOCAL ? await Promise.all([getJSON("/api/progress", null), getJSON("/api/feedback", {})]) : [null, {}];
+  const server = apiProg ?? {};
   feedback = fb || {};
   const local = JSON.parse(localStorage.getItem(LS_KEY) || "null");
   progress = (local && (!server.updated || local.updated > server.updated)) ? local : server;
@@ -152,9 +156,12 @@ function countdown() {
 }
 
 /* ---------- unlocking & stats ---------- */
-function unlocked(idx) {
-  if (idx === 0) return true;
-  return mp(manifest.modules[idx - 1].id).quiz.best >= PASS * 100 || mp(manifest.modules[idx].id).override;
+function unlocked() { return true; } // the night before: every module open
+const trackOf = id => manifest.tracks.find(t => t.id === manifest.modules.find(m => m.id === id)?.track) || manifest.tracks[0];
+const trackMods = tid => manifest.modules.filter(m => m.track === tid);
+function trackPct(tid) {
+  const ms = trackMods(tid); if (!ms.length) return 0;
+  return Math.round(ms.reduce((a, m) => { const s = moduleStats(m.id); return a + (s.read + s.cards + s.quiz + s.explain) / 4; }, 0) / ms.length);
 }
 function moduleStats(id) {
   const m = modules[id], p = mp(id);
@@ -176,6 +183,8 @@ function route() {
   window.scrollTo(0, 0);
   if (parts[0] === "m" && modules[parts[1]]) return viewModule(parts[1], parts[2] || "learn", parts[3]);
   if (parts[0] === "ask") return viewAsk();
+  if (parts[0] === "t" && manifest.tracks.some(t => t.id === parts[1])) return viewTrack(parts[1]);
+  if (parts[0] === "x" && manifest.tracks.some(t => t.id === parts[1])) return window.Explainer ? (cleanupViz = Explainer.mount($app, parts[1], manifest)) : viewTrack(parts[1]);
   return viewHome();
 }
 
@@ -188,21 +197,13 @@ function viewHome() {
       <div class="muted small">${ceil ? `${ceil - g.xp} XP to ${esc(LEVELS[i + 1][1])}` : "Top level reached"}</div></div>
       <div class="kpis"><div class="kpi"><b>${g.xp}</b><span>XP</span></div><div class="kpi"><b>${streak()}</b><span>Day streak</span></div>
       <div class="kpi"><b>${stars}</b><span>Stars</span></div></div></section>
-    <div class="track">`;
-  manifest.modules.forEach((m, idx) => {
-    const open = unlocked(idx), s = moduleStats(m.id);
-    const parts = [["Read", s.read], ["Missions", s.missions], ["Cards", s.cards], ["Quiz", s.quiz], ["Explain", s.explain]];
-    const inner = `<div class="num">${pad(idx + 1)}</div><div><div class="label">Day ${m.day}</div><h3>${esc(m.title)}</h3><div class="sub">${esc(m.summary)}</div>
-      <div class="meter">${parts.map(([, v]) => `<span><i style="width:${v}%"></i></span>`).join("")}</div>
-      <div class="meter-labels">${parts.map(([l, v]) => `<span>${l} ${v}%</span>`).join("")}</div></div>
-      <div class="go">${open ? `${parts.some(([, v]) => v) ? "CONTINUE" : "START"} ${ICON.arrow}` : `LOCKED`}</div>`;
-    h += open ? `<a class="mod" href="#/m/${m.id}/learn" style="animation-delay:${idx * 60}ms">${inner}</a>`
-      : `<div class="mod locked">${inner}</div><div class="small muted" style="padding:8px 4px 0 96px">Score ${PASS * 100}% on the previous quiz to unlock —
-         <a href="#" data-unlock="${m.id}">or unlock now</a></div>`;
-  });
-  (manifest.planned || []).forEach((p, k) => {
-    h += `<div class="mod planned"><div class="num">${pad(manifest.modules.length + k + 1)}</div><div><div class="label">Day ${p.day}</div>
-      <h3>${esc(p.title)}</h3><div class="sub">${esc(p.topics.join(" · "))}</div></div><div class="go">SOON</div></div>`;
+    <div class="tracks">`;
+  manifest.tracks.forEach((t, k) => {
+    const ms = trackMods(t.id), v = trackPct(t.id);
+    h += `<a class="trackcard" href="#/t/${t.id}" style="animation-delay:${k * 70}ms">
+      <img src="img/${t.img}.webp" alt="">
+      <div class="label">Track ${pad(k + 1)} · ${ms.length} modules</div><h3>${esc(t.title)}</h3><div class="sub">${esc(t.summary)}</div>
+      <div class="tbar"><i style="width:${v}%"></i></div><div class="meter-labels"><span>${v}% done</span><span>OPEN ${ICON.arrow}</span></div></a>`;
   });
   h += `</div><hr class="rule">
     <div class="aside"><div class="label">Questions</div><div>Stuck on something? Save it — Claude answers when you say <i>"answer my questions"</i>.
@@ -215,12 +216,31 @@ function viewHome() {
   $app.querySelectorAll("[data-unlock]").forEach(b => b.onclick = e => { e.preventDefault(); mp(b.dataset.unlock).override = true; save(); viewHome(); });
 }
 
+/* ---------- track ---------- */
+function viewTrack(tid) {
+  const t = manifest.tracks.find(x => x.id === tid), ms = trackMods(tid);
+  let h = `<a href="#/" class="back">← ALL TRACKS</a>
+    <section class="trackhead"><div><div class="label">Track · ${ms.length} modules</div><h1>${esc(t.title)}</h1><p class="lede">${esc(t.summary)}</p>
+      <div class="row"><a class="btn" href="#/x/${tid}">${ICON.play} Watch the explainer</a>
+      <a class="btn ghost" href="#/m/${ms[0].id}/learn">Start module 01</a></div></div>
+      <img src="img/${t.img}.webp" alt=""></section><div class="track">`;
+  ms.forEach((m, idx) => {
+    const s = moduleStats(m.id);
+    const parts = [["Read", s.read], ["Missions", s.missions], ["Cards", s.cards], ["Quiz", s.quiz], ["Explain", s.explain]].filter(([l]) => l !== "Missions" || (modules[m.id]?.missions || []).length);
+    h += `<a class="mod" href="#/m/${m.id}/learn" style="animation-delay:${idx * 60}ms"><div class="num">${pad(idx + 1)}</div><div><h3>${esc(m.title)}</h3><div class="sub">${esc(m.summary)}</div>
+      <div class="meter">${parts.map(([, v]) => `<span><i style="width:${v}%"></i></span>`).join("")}</div>
+      <div class="meter-labels">${parts.map(([l, v]) => `<span>${l} ${v}%</span>`).join("")}</div></div>
+      <div class="go">${parts.some(([, v]) => v) ? "CONTINUE" : "START"} ${ICON.arrow}</div></a>`;
+  });
+  $app.innerHTML = h + `</div>`;
+}
+
 /* ---------- module shell ---------- */
 const TABS = [["learn", "Learn"], ["missions", "Missions"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["explain", "Explain it"], ["feedback", "Feedback"]];
 function shell(id, tab, inner) {
-  const m = modules[id], idx = manifest.modules.findIndex(x => x.id === id);
+  const m = modules[id], t = trackOf(id), tm = trackMods(t.id), idx = tm.findIndex(x => x.id === id);
   const tabs = TABS.filter(([k]) => k !== "missions" || (m.missions || []).length);
-  return `<a href="#/" class="back">← ALL MODULES</a><div class="label" style="margin-top:28px">Module ${pad(idx + 1)} · Day ${manifest.modules[idx].day}</div>
+  return `<a href="#/t/${t.id}" class="back">← ${esc(t.title.toUpperCase())}</a><div class="label" style="margin-top:28px">${esc(t.title)} · Module ${pad(idx + 1)} of ${pad(tm.length)}</div>
     <h1>${esc(m.title)}</h1><p class="lede">${esc(m.why || "")}</p>
     <nav class="tabs">${tabs.map(([k, l]) => `<a href="#/m/${id}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("")}</nav>${inner}`;
 }
@@ -241,7 +261,7 @@ function viewLearn(id, arg) {
     <div class="steps">${steps}</div>
     <h2>${esc(c.title)}</h2>
     ${window.Visuals?.has(key) ? `<figure class="viz" id="viz"></figure>` : ""}
-    <div class="lesson">${c.body}</div>
+    <div class="lesson">${c.img ? `<img class="illo" src="img/${c.img}.webp" alt="">` : ""}${c.body}</div>
     ${c.analogy ? `<div class="aside"><div class="label">Analogy</div><div>${c.analogy}</div></div>` : ""}
     ${c.bank ? `<div class="aside acc"><div class="label">At a microfinance</div><div>${c.bank}</div></div>` : ""}
     ${c.keyPoints?.length ? `<div class="keys"><div class="label">Remember</div><ul>${c.keyPoints.map(k => `<li>${k}</li>`).join("")}</ul></div>` : ""}

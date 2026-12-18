@@ -1,0 +1,250 @@
+{
+ "id": "i6-it-presentation",
+ "title": "Presentation 1: Efficiency, digitalization and AI (19 slides)",
+ "why": "Your IT presentation, slide by slide: the logic, the numbers and the lines to say, so you can deliver it without reading and defend every claim.",
+ "chunks": [
+  {
+   "id": "ip1",
+   "title": "The storyline in one breath",
+   "body": "<p><b>Network → seven problems → deep dives → why it costs → one plan → four moves on one foundation → roadmap → close.</b></p><p>About 15 minutes. Thesis: <i>“Fewer touches. Earlier warnings. Trusted members.”</i></p>",
+   "keyPoints": [
+    "19 slides, ~15 min",
+    "Close: Fewer touches. Earlier warnings. Trusted members."
+   ],
+   "img": "network"
+  },
+  {
+   "id": "ip2",
+   "title": "The seven problems (slides 3–10)",
+   "body": "<ol><li><b>A shared system, not our process</b>: generic CBS for 30+ MFIs; fit gaps, Excel side-systems, vendor dependence; CBS can't sync easily with CIB (UNESCAP).</li><li><b>One collection, handled four times</b>: write → carry → re-key → approve.</li><li><b>Cash in the field</b>: robbery risk (a Suryodaya collector robbed of Rs 1.5 lakh in Sarlahi), misappropriation cases in the sector.</li><li><b>We see trouble after it happens</b>: head office sees arrears late; no PAR 1–30 view; hidden debt elsewhere.</li><li><b>Weak controls meet rising cyber threats</b>: same-day corrections, password-only login; 18,900+ cybercrime cases in FY 2081/82; F1Soft hacked of about Rs 3.4 crore (2024).</li><li><b>The digital gap</b>: women's phone ownership 65% vs men's 81%; about 40% of women with phones can't read Latin-script SMS; only about 3% have used a phone to reach a bank account.</li><li><b>Fragile at the edges</b>: power, connectivity, earthquakes, single points of failure.</li></ol>",
+   "keyPoints": [
+    "Generic CBS · four touches · cash · late visibility · controls/cyber · digital gap · fragile edges",
+    "Each problem has a real Nepali example"
+   ]
+  },
+  {
+   "id": "ip3",
+   "title": "Why it costs (slide 11)",
+   "body": "<p><b>Every late rupee costs twice:</b> lost interest income (to suspense) plus provision expense. GBLBS NPL rose to 11.89% and Q1 profit fell about 75%.</p><p>Efficiency is not a luxury: every hour of re-entry and every day of late visibility shows up in NPL and cost per client.</p>",
+   "keyPoints": [
+    "Late rupee = lost interest + provision",
+    "Link IT to NPL and profit"
+   ],
+   "img": "debt"
+  },
+  {
+   "id": "ip4",
+   "title": "The plan: four moves on one foundation (slides 12–17)",
+   "body": "<table><tr><th>Move</th><th>What it is</th></tr><tr><td>Foundation</td><td><b>Tailor around the core</b>: keep Uranus; add an integration / API layer, our own data warehouse, and vendor governance</td></tr><tr><td>1 · Capture once</td><td>Tablet / DFA at the center meeting; offline sync; branch approves exceptions only; automatic Day End</td></tr><tr><td>2 · Digital for a woman with a basic phone</td><td>Nepali SMS receipts and reminders, voice/IVR, QR payment at agents and shops, mPassbook for smartphone users</td></tr><tr><td>3 · AI that earns its place</td><td>Early-warning scores from repayment and attendance codes, fraud anomaly detection, a Nepali chatbot for staff SOPs. Explainable; humans decide</td></tr><tr><td>4 · Security first</td><td>MFA, maker-checker on corrections, access reviews, SIEM/logging, VAPT, staff phishing training, DR drills</td></tr></table>",
+   "keyPoints": [
+    "Foundation: tailor around the core",
+    "Capture once · basic-phone digital · AI · security",
+    "AI recommends; staff decide"
+   ],
+   "img": "tablet"
+  },
+  {
+   "id": "ip5",
+   "title": "The 24-month roadmap (slide 18)",
+   "body": "<table><tr><th>Phase</th><th>Months</th><th>Deliver</th></tr><tr><td>Secure &amp; see</td><td>0–6</td><td>MFA, access review, exception reports, DR test, PAR 1–30 dashboard, Nepali SMS</td></tr><tr><td>Pilot &amp; integrate</td><td>6–12</td><td>Tablet pilot in one region, APIs, data warehouse, QR repayment</td></tr><tr><td>Scale &amp; predict</td><td>12–24</td><td>All branches on tablets, mPassbook, early-warning model live, fraud analytics</td></tr></table><p>Measures: fewer touches per collection, days to see arrears, PAR 1–30, cost per client, % digital receipts, incidents.</p>",
+   "keyPoints": [
+    "0–6 secure & see · 6–12 pilot & integrate · 12–24 scale & predict",
+    "Measure: touches, days-to-see, PAR, cost per client"
+   ]
+  },
+  {
+   "id": "ip6",
+   "title": "Questions on the IT presentation",
+   "body": "<table><tr><th>Question</th><th>Answer</th></tr><tr><td>Members can't use smartphones. Why digital?</td><td>Our design starts with the basic phone: Nepali SMS, voice and QR at agents. Smartphones are a bonus, not a requirement.</td></tr><tr><td>Is AI safe for loan decisions?</td><td>AI only flags risk early; officers decide. It must be explainable, tested for bias, and governed per NRB's draft AI guidelines.</td></tr><tr><td>What will it cost?</td><td>Phase 1 is mostly policy and configuration, so it's cheap. Tablets come after a pilot proves the payback; we use modules we already license.</td></tr><tr><td>Will staff resist?</td><td>Yes, unless they see their own work get easier. Train-the-trainer, Nepali guides, pilot champions, and recognise early adopters.</td></tr><tr><td>What if the network is down?</td><td>Tablets work offline and sync later; 4G backup; a paper fallback SOP.</td></tr></table>",
+   "keyPoints": [
+    "Basic phone first",
+    "AI flags, humans decide",
+    "Cheap first phase; pilot before spend"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ipf1",
+   "front": "IT deck closing line?",
+   "back": "“Fewer touches. Earlier warnings. Trusted members.”"
+  },
+  {
+   "id": "ipf2",
+   "front": "The seven problems?",
+   "back": "Generic CBS · four touches · field cash · late visibility · controls &amp; cyber · digital gap · fragile edges"
+  },
+  {
+   "id": "ipf3",
+   "front": "The four moves?",
+   "back": "Capture once · digital for a basic phone · AI that earns its place · security first. Foundation: tailor around the core"
+  },
+  {
+   "id": "ipf4",
+   "front": "Roadmap phases?",
+   "back": "0–6 secure &amp; see · 6–12 pilot &amp; integrate · 12–24 scale &amp; predict"
+  },
+  {
+   "id": "ipf5",
+   "front": "Cybercrime cases FY 2081/82?",
+   "back": "<b>18,900+</b>"
+  },
+  {
+   "id": "ipf6",
+   "front": "Women vs men phone ownership?",
+   "back": "About <b>65% vs 81%</b>"
+  },
+  {
+   "id": "ipf7",
+   "front": "Women who used a phone to reach a bank account?",
+   "back": "About <b>3%</b>"
+  },
+  {
+   "id": "ipf8",
+   "front": "F1Soft hack loss?",
+   "back": "About <b>Rs 3.4 crore</b> (2024)"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "ipq1",
+   "q": "The foundation of the IT plan is…",
+   "options": [
+    "Replace the CBS",
+    "Tailor around the core",
+    "Buy AI",
+    "Close branches"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Keep the core and own the integration, data and contract."
+  },
+  {
+   "id": "ipq2",
+   "q": "“Capture once” means…",
+   "options": [
+    "Collect once a year",
+    "Record at the center meeting on a tablet, no re-entry",
+    "One branch only",
+    "Cash only"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "No paper → re-key."
+  },
+  {
+   "id": "ipq3",
+   "q": "Digital channels should be designed first for…",
+   "options": [
+    "Smartphone apps",
+    "A woman with a basic phone",
+    "Head-office staff",
+    "Foreign investors"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "SMS, voice and QR at agents."
+  },
+  {
+   "id": "ipq4",
+   "q": "In the AI move, who makes the loan decision?",
+   "options": [
+    "The model",
+    "The staff member",
+    "The vendor",
+    "The member's group"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "AI recommends; staff decide."
+  },
+  {
+   "id": "ipq5",
+   "q": "Months 0–6 of the roadmap focus on…",
+   "options": [
+    "Scale & predict",
+    "Secure & see",
+    "Pilot & integrate",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": [
+    "",
+    "Correct.",
+    "",
+    ""
+   ],
+   "explain": "Security basics and visibility first."
+  }
+ ],
+ "explain": [
+  {
+   "id": "ipx1",
+   "prompt": "Deliver the 60-second version of your IT presentation.",
+   "modelAnswer": "GBLBS serves 225,646 members through 194 branches, but its systems and processes create seven problems: a generic shared CBS that doesn't fit our process, one collection handled four times, cash carried through villages, arrears seen too late, weak controls as cyber threats rise, a digital gap among women members, and fragile infrastructure at the edges. Every late rupee costs twice, through lost interest and provisions. My plan keeps the core but tailors around it, then makes four moves: capture once on tablets, digital that works on a basic phone, AI that flags risk early while staff decide, and security first. Over 24 months: secure and see, pilot and integrate, scale and predict. Fewer touches. Earlier warnings. Trusted members.",
+   "keyPoints": [
+    {
+     "label": "Problems",
+     "keywords": [
+      "generic",
+      "four times",
+      "cash",
+      "cyber"
+     ]
+    },
+    {
+     "label": "Costs twice",
+     "keywords": [
+      "twice",
+      "provision"
+     ]
+    },
+    {
+     "label": "Foundation",
+     "keywords": [
+      "tailor",
+      "core"
+     ]
+    },
+    {
+     "label": "Four moves",
+     "keywords": [
+      "capture once",
+      "basic phone",
+      "ai",
+      "security"
+     ]
+    },
+    {
+     "label": "Roadmap / close",
+     "keywords": [
+      "24",
+      "fewer touches",
+      "earlier warning"
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": []
+}
