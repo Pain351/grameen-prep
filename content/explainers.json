@@ -1,286 +1,3018 @@
 {
- "gblbs": {
-  "title": "GBLBS in three minutes",
-  "scenes": [
-   {
-    "img": "branch",
-    "kicker": "Who they are",
-    "title": "A national Grameen-model microfinance",
-    "points": [
-     "Class D, licensed by Nepal Rastra Bank",
-     "Head office in Butwal",
-     "Mostly rural women, in groups of five"
-    ],
-    "say": "Grameen Bikas Laghubitta is a Class D microfinance, licensed by Nepal Rastra Bank, with its head office in Butwal. It lends mostly to rural women through the Grameen model. Five women form a group, groups form a center, and the center meets on a fixed cycle. Peer guarantee replaces collateral."
-   },
-   {
-    "img": "team",
-    "kicker": "History",
-    "title": "Five banks became one, then Samaj joined",
-    "points": [
-     "Shrawan 30, 2071: five regional Grameen Bikas Banks merge",
-     "Kartik 2, 2082: one institution with Samaj Laghubitta",
-     "Share swap one to one"
-    ],
-    "say": "In the early nineteen nineties, the state created five regional Grameen Bikas Banks. On Shrawan thirty, twenty seventy one, they merged into one national institution. Then, from Kartik two, twenty eighty two, Samaj Laghubitta of Malangwa joined, with a one to one share swap. Integrating that data and those habits is still an IT priority."
-   },
-   {
-    "img": "network",
-    "kicker": "Scale",
-    "title": "194 branches, 59 districts",
-    "points": [
-     "225,646 active clients",
-     "1,011 staff, about 223 clients each",
-     "Five regional offices supervise the branches"
-    ],
-    "say": "Today the network has one hundred ninety four branches across fifty nine districts, serving about two hundred twenty five thousand clients with just over one thousand staff. Five regional offices, in Biratnagar, Janakpur, Butwal, Nepalgunj and Dhangadhi, supervise the branches."
-   },
-   {
-    "img": "debt",
-    "kicker": "The pressure",
-    "title": "NPL rose to 11.89 percent",
-    "points": [
-     "4.69% → 6.72% → 11.89% (unaudited)",
-     "Q1 profit about 3 crore, down about 75%",
-     "Sector average is about 7.2%"
-    ],
-    "say": "The challenge is asset quality. The non-performing loan ratio rose from four point six nine percent to eleven point eight nine percent in the latest quarter, unaudited. Quarterly profit fell by about three quarters. Always frame this as sector stress, and as the reason early warning and clean data are urgent."
-   },
-   {
-    "img": "cash",
-    "kicker": "Inside a branch",
-    "title": "One collection, handled four times",
-    "points": [
-     "Paper at the center meeting",
-     "Cash carried back, then re-typed",
-     "Branch approves, Day End by hand"
-    ],
-    "say": "Inside a branch, the field officer collects cash and marks attendance on paper, carries the cash back, re-types it into the Uranus core banking system, and the manager approves. One collection is touched four times. That means errors, cash risk and late visibility."
-   },
-   {
-    "img": "officer",
-    "kicker": "Your role",
-    "title": "Senior Manager, IT",
-    "points": [
-     "Days 1 to 30: listen and stabilise",
-     "Days 31 to 60: MFA, exception reports, dashboards",
-     "Days 61 to 90: tablet pilot and IT strategy"
-    ],
-    "say": "Your role is Senior Manager, IT. In the first thirty days, listen and stabilise. In the next thirty, deliver quick wins: multi-factor login, exception reports and an arrears dashboard. By day ninety, plan the big moves: a tablet pilot and an IT strategy for the board."
-   }
-  ]
- },
- "mf": {
-  "title": "Microfinance in three minutes",
-  "scenes": [
-   {
-    "img": "meeting",
-    "kicker": "The model",
-    "title": "Lending without collateral",
-    "points": [
-     "Groups of five guarantee each other",
-     "Small, frequent repayments",
-     "Bigger loans for good records"
-    ],
-    "say": "Banks avoid the poor because they have no collateral and no credit history. Microfinance solves this with groups. Members choose trustworthy partners, watch each other, and repay in small, frequent instalments. Repay on time, and the next loan is bigger."
-   },
-   {
-    "img": "debt",
-    "kicker": "The crisis",
-    "title": "Credit quality has broken",
-    "points": [
-     "Sector NPL 2.6% → 7.2%",
-     "18 MFIs above 10% NPL",
-     "Blacklisted borrowers 3,600 → 21,600"
-    ],
-    "say": "Across Nepal, the sector's non-performing loans rose from two point six percent in twenty twenty two to seven point two percent in twenty twenty five. Eighteen institutions are above ten percent, and borrowers blacklisted by the credit bureau rose six times in two years."
-   },
-   {
-    "img": "shop",
-    "kicker": "The root",
-    "title": "One borrower, many lenders",
-    "points": [
-     "Growth targets push more loans",
-     "No lender sees the total debt",
-     "Over-indebtedness, then default"
-    ],
-    "say": "The root problem is over-indebtedness. Many lenders crowd the same areas and lend to the same households. Each lender sees only its own loan, so no one sees the total debt. That cycle ends in default and lost trust."
-   },
-   {
-    "img": "security",
-    "kicker": "The rules",
-    "title": "How NRB responded",
-    "points": [
-     "At most 2 MFIs per borrower",
-     "Group-loan ceiling NPR 7 lakh",
-     "Base rate plus at most 3 points; no dividend above 15% NPL"
-    ],
-    "say": "Nepal Rastra Bank responded. A borrower may owe at most two microfinances. The group loan ceiling is seven lakh rupees. Interest is now base rate plus at most three percentage points, recalculated each quarter. And no dividend is allowed if NPL is above fifteen percent."
-   },
-   {
-    "img": "cash",
-    "kicker": "The numbers",
-    "title": "Why bad loans hit profit twice",
-    "points": [
-     "Interest goes to suspense, not income",
-     "Provisions are charged as expense",
-     "A few bad loans erase many good ones"
-    ],
-    "say": "When a member stops paying, her interest is no longer counted as income, and a provision must be charged as an expense. Lost income plus extra cost means a few bad loans can erase the profit of many good ones."
-   },
-   {
-    "img": "team",
-    "kicker": "The strategy",
-    "title": "Five pillars for GBLBS",
-    "points": [
-     "Asset quality first",
-     "Governance, products, people",
-     "Digital and data"
-    ],
-    "say": "Your strategy has five pillars: asset quality first, then governance and risk, member products, people, and digital and data. In three phases over thirty six months: stabilise, strengthen, scale. Growth with discipline. Service with trust."
-   }
-  ]
- },
- "it": {
-  "title": "IT in three minutes",
-  "scenes": [
-   {
-    "img": "network",
-    "kicker": "The core",
-    "title": "One system for every branch",
-    "points": [
-     "Core banking: every account, in real time",
-     "Uranus: cloud-based, 30+ MFIs",
-     "DFA, mPassbook, tablet and SMS modules"
-    ],
-    "say": "A core banking system records every member, account and transaction for all branches in one place. GBLBS uses Uranus, a cloud system shared by more than thirty microfinances, which already offers field-assistant, tablet, mobile passbook and SMS modules."
-   },
-   {
-    "img": "puzzle",
-    "kicker": "Problem one",
-    "title": "A shared system, not our process",
-    "points": [
-     "Generic product, our process bends",
-     "Excel side-systems and vendor dependence",
-     "Tailor around the core, don't rip it out"
-    ],
-    "say": "Because the system is generic, our process bends to the software. Don't replace it first. Tailor around the core: list the fit gaps, build our own integration layer and data warehouse, and strengthen the vendor contract with service levels, data export and an exit plan."
-   },
-   {
-    "img": "tablet",
-    "kicker": "Move one",
-    "title": "Capture once",
-    "points": [
-     "Tablet at the center meeting",
-     "Works offline, syncs later",
-     "Branch approves exceptions only"
-    ],
-    "say": "Capture once. The field officer records the collection on a tablet at the center meeting. It works offline and syncs later. The member gets an SMS receipt in Nepali, and the branch approves only the exceptions. No more re-typing."
-   },
-   {
-    "img": "qr",
-    "kicker": "Move two",
-    "title": "Digital for a basic phone",
-    "points": [
-     "Nepali SMS receipts and reminders",
-     "Voice calls and QR at local shops",
-     "Smartphone apps are a bonus"
-    ],
-    "say": "Design digital for a woman with a basic phone. Women's phone ownership lags men's, and many can't read English text messages. So use Nepali SMS, voice reminders and QR payment at local shops. Smartphone apps come later."
-   },
-   {
-    "img": "officer",
-    "kicker": "Move three",
-    "title": "AI that earns its place",
-    "points": [
-     "Early warning from repayment and attendance",
-     "Fraud anomaly detection",
-     "AI flags, people decide"
-    ],
-    "say": "Use AI only where it earns its place. An early-warning score from repayment history and attendance codes, like B for borrowed to pay, flags risk at day one instead of day ninety. AI flags, people decide, under NRB's draft AI guidelines."
-   },
-   {
-    "img": "security",
-    "kicker": "Move four",
-    "title": "Security first",
-    "points": [
-     "MFA on every login",
-     "Maker-checker on corrections",
-     "Tested backups and disaster recovery"
-    ],
-    "say": "Security first. Multi-factor login on every core banking account, maker-checker and daily exception reports on corrections, quarterly access reviews, and backups with one offline copy. Recovery point objective is data you can lose. Recovery time objective is downtime you can accept. Fewer touches. Earlier warnings. Trusted members."
-   }
-  ]
- },
- "econ": {
-  "title": "Economics in three minutes",
-  "scenes": [
-   {
-    "img": "shop",
-    "kicker": "Micro basics",
-    "title": "Scarcity forces choices",
-    "points": [
-     "Opportunity cost: the best alternative given up",
-     "Demand and supply set prices",
-     "Ignore sunk costs"
-    ],
-    "say": "Economics starts with scarcity. Every choice has an opportunity cost, the best alternative given up. Prices come from demand and supply. And when deciding, ignore sunk costs, the money already spent that you cannot recover."
-   },
-   {
-    "img": "meeting",
-    "kicker": "Why microfinance works",
-    "title": "Solving hidden information",
-    "points": [
-     "Adverse selection, before the loan",
-     "Moral hazard, after the loan",
-     "Groups screen, monitor and enforce"
-    ],
-    "say": "Lenders face hidden information. Adverse selection is not knowing who is risky before lending. Moral hazard is risky behaviour after lending. Group lending solves both: members screen, monitor and pressure each other. That is social collateral."
-   },
-   {
-    "img": "cash",
-    "kicker": "Cost",
-    "title": "Why small loans cost more",
-    "points": [
-     "Same paperwork for a small loan",
-     "High cost per rupee lent",
-     "Digital cuts cost per transaction"
-    ],
-    "say": "A fifty thousand rupee loan needs nearly as much paperwork and travel as a fifty lakh loan. So the cost per rupee is much higher. That's why microfinance rates are higher, and why digital is the main way to make it cheaper."
-   },
-   {
-    "img": "network",
-    "kicker": "Monetary policy",
-    "title": "How NRB moves money",
-    "points": [
-     "Policy rate inside the corridor",
-     "CRR, SLR and open market operations",
-     "Bank rates feed MFI cost of funds"
-    ],
-    "say": "Nepal Rastra Bank sets a policy rate inside an interest-rate corridor, and uses the cash reserve ratio, the statutory liquidity ratio and open market operations to manage liquidity. When banks pay more, microfinances pay more, their base rate rises, and members pay more."
-   },
-   {
-    "img": "connect",
-    "kicker": "The external sector",
-    "title": "Remittances matter",
-    "points": [
-     "Roughly a quarter of GDP",
-     "Rupee pegged at 1.6 to the Indian rupee",
-     "A slowdown is a credit risk"
-    ],
-    "say": "Remittances are roughly a quarter of Nepal's GDP. They support household spending and loan repayment, and fill banks with deposits. The Nepali rupee is pegged at one point six to the Indian rupee. A remittance slowdown is a credit risk for microfinance."
-   },
-   {
-    "img": "debt",
-    "kicker": "Over-lending",
-    "title": "A tragedy of the commons",
-    "points": [
-     "Each lender acts rationally",
-     "Together they over-indebt the borrower",
-     "Fix: credit bureau checks and caps"
-    ],
-    "say": "Over-lending is a tragedy of the commons. Each lender acts rationally, but together they overload the same borrower. The fix is a credit bureau check on every loan, NRB's borrowing caps, and moving into under-served districts."
-   }
-  ]
- }
+"gblbs": {
+"title": "GBLBS in three minutes",
+"scenes": [
+{
+"img": "branch",
+"kicker": "Who they are",
+"title": "A national Grameen-model microfinance",
+"points": [
+"Class D, licensed by Nepal Rastra Bank",
+"Head office in Butwal",
+"Mostly rural women, in groups of five"
+],
+"say": "Grameen Bikas Laghubitta is a Class D microfinance, licensed by Nepal Rastra Bank, with its head office in Butwal. It lends mostly to rural women through the Grameen model. Five women form a group, groups form a center, and the center meets on a fixed cycle. Peer guarantee replaces collateral.",
+"t": "points"
+},
+{
+"img": "team",
+"kicker": "History",
+"title": "Five banks became one, then Samaj joined",
+"points": [
+"Shrawan 30, 2071: five regional Grameen Bikas Banks merge",
+"Kartik 2, 2082: one institution with Samaj Laghubitta",
+"Share swap one to one"
+],
+"say": "In the early nineteen nineties, the state created five regional Grameen Bikas Banks. On Shrawan thirty, twenty seventy one, they merged into one national institution. Then, from Kartik two, twenty eighty two, Samaj Laghubitta of Malangwa joined, with a one to one share swap. Integrating that data and those habits is still an IT priority.",
+"t": "points"
+},
+{
+"img": "network",
+"kicker": "Scale",
+"title": "194 branches, 59 districts",
+"points": [
+"225,646 active clients",
+"1,011 staff, about 223 clients each",
+"Five regional offices supervise the branches"
+],
+"say": "Today the network has one hundred ninety four branches across fifty nine districts, serving about two hundred twenty five thousand clients with just over one thousand staff. Five regional offices, in Biratnagar, Janakpur, Butwal, Nepalgunj and Dhangadhi, supervise the branches.",
+"t": "points"
+},
+{
+"img": "debt",
+"kicker": "The pressure",
+"title": "NPL rose to 11.89 percent",
+"points": [
+"4.69% → 6.72% → 11.89% (unaudited)",
+"Q1 profit about 3 crore, down about 75%",
+"Sector average is about 7.2%"
+],
+"say": "The challenge is asset quality. The non-performing loan ratio rose from four point six nine percent to eleven point eight nine percent in the latest quarter, unaudited. Quarterly profit fell by about three quarters. Always frame this as sector stress, and as the reason early warning and clean data are urgent.",
+"t": "points"
+},
+{
+"img": "cash",
+"kicker": "Inside a branch",
+"title": "One collection, handled four times",
+"points": [
+"Paper at the center meeting",
+"Cash carried back, then re-typed",
+"Branch approves, Day End by hand"
+],
+"say": "Inside a branch, the field officer collects cash and marks attendance on paper, carries the cash back, re-types it into the Uranus core banking system, and the manager approves. One collection is touched four times. That means errors, cash risk and late visibility.",
+"t": "points"
+},
+{
+"img": "officer",
+"kicker": "Your role",
+"title": "Senior Manager, IT",
+"points": [
+"Days 1 to 30: listen and stabilise",
+"Days 31 to 60: MFA, exception reports, dashboards",
+"Days 61 to 90: tablet pilot and IT strategy"
+],
+"say": "Your role is Senior Manager, IT. In the first thirty days, listen and stabilise. In the next thirty, deliver quick wins: multi-factor login, exception reports and an arrears dashboard. By day ninety, plan the big moves: a tablet pilot and an IT strategy for the board.",
+"t": "points"
+}
+]
+},
+"mf": {
+"title": "Microfinance in three minutes",
+"scenes": [
+{
+"img": "meeting",
+"kicker": "The model",
+"title": "Lending without collateral",
+"points": [
+"Groups of five guarantee each other",
+"Small, frequent repayments",
+"Bigger loans for good records"
+],
+"say": "Banks avoid the poor because they have no collateral and no credit history. Microfinance solves this with groups. Members choose trustworthy partners, watch each other, and repay in small, frequent instalments. Repay on time, and the next loan is bigger.",
+"t": "points"
+},
+{
+"img": "debt",
+"kicker": "The crisis",
+"title": "Credit quality has broken",
+"points": [
+"Sector NPL 2.6% → 7.2%",
+"18 MFIs above 10% NPL",
+"Blacklisted borrowers 3,600 → 21,600"
+],
+"say": "Across Nepal, the sector's non-performing loans rose from two point six percent in twenty twenty two to seven point two percent in twenty twenty five. Eighteen institutions are above ten percent, and borrowers blacklisted by the credit bureau rose six times in two years.",
+"t": "points"
+},
+{
+"img": "shop",
+"kicker": "The root",
+"title": "One borrower, many lenders",
+"points": [
+"Growth targets push more loans",
+"No lender sees the total debt",
+"Over-indebtedness, then default"
+],
+"say": "The root problem is over-indebtedness. Many lenders crowd the same areas and lend to the same households. Each lender sees only its own loan, so no one sees the total debt. That cycle ends in default and lost trust.",
+"t": "points"
+},
+{
+"img": "security",
+"kicker": "The rules",
+"title": "How NRB responded",
+"points": [
+"At most 2 MFIs per borrower",
+"Group-loan ceiling NPR 7 lakh",
+"Base rate plus at most 3 points; no dividend above 15% NPL"
+],
+"say": "Nepal Rastra Bank responded. A borrower may owe at most two microfinances. The group loan ceiling is seven lakh rupees. Interest is now base rate plus at most three percentage points, recalculated each quarter. And no dividend is allowed if NPL is above fifteen percent.",
+"t": "points"
+},
+{
+"img": "cash",
+"kicker": "The numbers",
+"title": "Why bad loans hit profit twice",
+"points": [
+"Interest goes to suspense, not income",
+"Provisions are charged as expense",
+"A few bad loans erase many good ones"
+],
+"say": "When a member stops paying, her interest is no longer counted as income, and a provision must be charged as an expense. Lost income plus extra cost means a few bad loans can erase the profit of many good ones.",
+"t": "points"
+},
+{
+"img": "team",
+"kicker": "The strategy",
+"title": "Five pillars for GBLBS",
+"points": [
+"Asset quality first",
+"Governance, products, people",
+"Digital and data"
+],
+"say": "Your strategy has five pillars: asset quality first, then governance and risk, member products, people, and digital and data. In three phases over thirty six months: stabilise, strengthen, scale. Growth with discipline. Service with trust.",
+"t": "points"
+}
+]
+},
+"it": {
+"title": "IT in three minutes",
+"scenes": [
+{
+"img": "network",
+"kicker": "The core",
+"title": "One system for every branch",
+"points": [
+"Core banking: every account, in real time",
+"Uranus: cloud-based, 30+ MFIs",
+"DFA, mPassbook, tablet and SMS modules"
+],
+"say": "A core banking system records every member, account and transaction for all branches in one place. GBLBS uses Uranus, a cloud system shared by more than thirty microfinances, which already offers field-assistant, tablet, mobile passbook and SMS modules.",
+"t": "points"
+},
+{
+"img": "puzzle",
+"kicker": "Problem one",
+"title": "A shared system, not our process",
+"points": [
+"Generic product, our process bends",
+"Excel side-systems and vendor dependence",
+"Tailor around the core, don't rip it out"
+],
+"say": "Because the system is generic, our process bends to the software. Don't replace it first. Tailor around the core: list the fit gaps, build our own integration layer and data warehouse, and strengthen the vendor contract with service levels, data export and an exit plan.",
+"t": "points"
+},
+{
+"img": "tablet",
+"kicker": "Move one",
+"title": "Capture once",
+"points": [
+"Tablet at the center meeting",
+"Works offline, syncs later",
+"Branch approves exceptions only"
+],
+"say": "Capture once. The field officer records the collection on a tablet at the center meeting. It works offline and syncs later. The member gets an SMS receipt in Nepali, and the branch approves only the exceptions. No more re-typing.",
+"t": "points"
+},
+{
+"img": "qr",
+"kicker": "Move two",
+"title": "Digital for a basic phone",
+"points": [
+"Nepali SMS receipts and reminders",
+"Voice calls and QR at local shops",
+"Smartphone apps are a bonus"
+],
+"say": "Design digital for a woman with a basic phone. Women's phone ownership lags men's, and many can't read English text messages. So use Nepali SMS, voice reminders and QR payment at local shops. Smartphone apps come later.",
+"t": "points"
+},
+{
+"img": "officer",
+"kicker": "Move three",
+"title": "AI that earns its place",
+"points": [
+"Early warning from repayment and attendance",
+"Fraud anomaly detection",
+"AI flags, people decide"
+],
+"say": "Use AI only where it earns its place. An early-warning score from repayment history and attendance codes, like B for borrowed to pay, flags risk at day one instead of day ninety. AI flags, people decide, under NRB's draft AI guidelines.",
+"t": "points"
+},
+{
+"img": "security",
+"kicker": "Move four",
+"title": "Security first",
+"points": [
+"MFA on every login",
+"Maker-checker on corrections",
+"Tested backups and disaster recovery"
+],
+"say": "Security first. Multi-factor login on every core banking account, maker-checker and daily exception reports on corrections, quarterly access reviews, and backups with one offline copy. Recovery point objective is data you can lose. Recovery time objective is downtime you can accept. Fewer touches. Earlier warnings. Trusted members.",
+"t": "points"
+}
+]
+},
+"econ": {
+"title": "Economics in three minutes",
+"scenes": [
+{
+"img": "shop",
+"kicker": "Micro basics",
+"title": "Scarcity forces choices",
+"points": [
+"Opportunity cost: the best alternative given up",
+"Demand and supply set prices",
+"Ignore sunk costs"
+],
+"say": "Economics starts with scarcity. Every choice has an opportunity cost, the best alternative given up. Prices come from demand and supply. And when deciding, ignore sunk costs, the money already spent that you cannot recover.",
+"t": "points"
+},
+{
+"img": "meeting",
+"kicker": "Why microfinance works",
+"title": "Solving hidden information",
+"points": [
+"Adverse selection, before the loan",
+"Moral hazard, after the loan",
+"Groups screen, monitor and enforce"
+],
+"say": "Lenders face hidden information. Adverse selection is not knowing who is risky before lending. Moral hazard is risky behaviour after lending. Group lending solves both: members screen, monitor and pressure each other. That is social collateral.",
+"t": "points"
+},
+{
+"img": "cash",
+"kicker": "Cost",
+"title": "Why small loans cost more",
+"points": [
+"Same paperwork for a small loan",
+"High cost per rupee lent",
+"Digital cuts cost per transaction"
+],
+"say": "A fifty thousand rupee loan needs nearly as much paperwork and travel as a fifty lakh loan. So the cost per rupee is much higher. That's why microfinance rates are higher, and why digital is the main way to make it cheaper.",
+"t": "points"
+},
+{
+"img": "network",
+"kicker": "Monetary policy",
+"title": "How NRB moves money",
+"points": [
+"Policy rate inside the corridor",
+"CRR, SLR and open market operations",
+"Bank rates feed MFI cost of funds"
+],
+"say": "Nepal Rastra Bank sets a policy rate inside an interest-rate corridor, and uses the cash reserve ratio, the statutory liquidity ratio and open market operations to manage liquidity. When banks pay more, microfinances pay more, their base rate rises, and members pay more.",
+"t": "points"
+},
+{
+"img": "connect",
+"kicker": "The external sector",
+"title": "Remittances matter",
+"points": [
+"Roughly a quarter of GDP",
+"Rupee pegged at 1.6 to the Indian rupee",
+"A slowdown is a credit risk"
+],
+"say": "Remittances are roughly a quarter of Nepal's GDP. They support household spending and loan repayment, and fill banks with deposits. The Nepali rupee is pegged at one point six to the Indian rupee. A remittance slowdown is a credit risk for microfinance.",
+"t": "points"
+},
+{
+"img": "debt",
+"kicker": "Over-lending",
+"title": "A tragedy of the commons",
+"points": [
+"Each lender acts rationally",
+"Together they over-indebt the borrower",
+"Fix: credit bureau checks and caps"
+],
+"say": "Over-lending is a tragedy of the commons. Each lender acts rationally, but together they overload the same borrower. The fix is a credit bureau check on every loan, NRB's borrowing caps, and moving into under-served districts.",
+"t": "points"
+}
+]
+},
+"g1-gblbs-profile": {
+"title": "GBLBS: who they are, in numbers",
+"scenes": [
+{
+"t": "points",
+"kicker": "Why this matters",
+"title": "Know them better than any other candidate",
+"points": [
+"Where it came from",
+"How big it is and how it is organised",
+"How it is doing, and where IT fits"
+],
+"say": "Tomorrow the panel will test one thing before anything technical: do you actually know this institution? In this video we go through where Grameen Bikas Laghubitta came from, how big it is, how it is organised, how it is performing right now, and exactly where the IT department fits. If you can say all of this calmly, you have already beaten most candidates.",
+"img": "branch"
+},
+{
+"t": "points",
+"kicker": "Identity",
+"title": "A Class D microfinance, head office in Butwal",
+"points": [
+"Licensed by Nepal Rastra Bank as a Class D institution",
+"Lends mostly to rural women, without collateral",
+"Grameen model: groups of five, centers, fixed meetings"
+],
+"say": "Start with the identity. Grameen Bikas Laghubitta Bittiya Sanstha is a Class D microfinance financial institution, licensed and supervised by Nepal Rastra Bank. Its head office is in Butwal, Rupandehi. It lends mostly to rural women who have no land to pledge. Instead of collateral it uses the Grameen model: five women form a group, several groups form a center, the center meets on a fixed day, and the group guarantee replaces collateral. It also collects compulsory and voluntary savings.",
+"img": "meeting"
+},
+{
+"t": "timeline",
+"kicker": "History",
+"title": "Five banks became one, then Samaj joined",
+"items": [
+[
+"Early 1990s",
+"Five regional Grameen Bikas Banks"
+],
+[
+"Shrawan 30, 2071",
+"Merged into one national bank"
+],
+[
+"Ashwin 23, 2082",
+"NRB approves Samaj merger"
+],
+[
+"Kartik 1, 2082",
+"One-day closure for data migration"
+],
+[
+"Kartik 2, 2082",
+"Integrated operations, swap 1 to 1"
+]
+],
+"say": "Now the history, because panels love dates. In the early nineteen nineties the government created five regional Grameen Bikas Banks, one for each old development region, copying Bangladesh's Grameen Bank. On Shrawan thirty, two thousand seventy one, those five merged into one national institution, later renamed Grameen Bikas Laghubitta. Then a second merger: Nepal Rastra Bank approved the merger with Samaj Laghubitta of Malangwa on Ashwin twenty three, two thousand eighty two. Both closed on Kartik one for data migration, and from Kartik two they operated as one, with a one to one share swap."
+},
+{
+"t": "quote",
+"kicker": "IT angle",
+"title": "A merger joins balance sheets in a day. Processes, data and habits take months.",
+"sub": "Use this when the Samaj merger comes up",
+"say": "Here is the line to use when the merger comes up. A merger joins balance sheets in a day, but processes, data and habits take months. Samaj's branches and members had to be mapped onto Grameen's member codes, its products onto Grameen's products, its staff onto Grameen's way of working. Checking that mapping, reconciling balances, and cleaning duplicate members is exactly the kind of work a Senior Manager IT owns after a merger."
+},
+{
+"t": "stats",
+"kicker": "Scale",
+"title": "The numbers to quote",
+"stats": [
+[
+"194",
+"branches"
+],
+[
+"59",
+"districts"
+],
+[
+"225,646",
+"active clients"
+],
+[
+"1,011",
+"staff"
+]
+],
+"say": "Next, scale. According to the company website, the network has one hundred ninety four branches in fifty nine districts, serving two hundred twenty five thousand six hundred forty six active clients, with one thousand and eleven staff. That is roughly two hundred twenty three clients for every staff member. A third-party profile shows slightly different numbers, so if you are asked, simply say: as per our website."
+},
+{
+"t": "grid",
+"kicker": "Structure",
+"title": "How the institution is organised",
+"cells": [
+[
+"Board",
+"Audit · Risk Management · AML/CFT · Employee Service Benefits committees"
+],
+[
+"Management",
+"CEO, Deputy CEO, Company Secretary"
+],
+[
+"Head office",
+"Operations & IT · Loan & Recovery · Finance · HR · Risk · Internal Audit"
+],
+[
+"Regions",
+"Biratnagar · Janakpur · Butwal · Nepalgunj · Dhangadhi"
+],
+[
+"Branches",
+"194 branches run the centers in the field"
+]
+],
+"say": "How is it organised? At the top, the general meeting and the Board of Directors, supported by four board committees: Audit, Risk Management, Anti-Money Laundering, and Employee Service Benefits. Below the board are the CEO, a Deputy CEO and a Company Secretary. Head office has units for human resources, monitoring and risk, planning and finance, general services, loan and recovery, internal audit, and the Operations and Information Technology division. Five regional offices, in Biratnagar, Janakpur, Butwal, Nepalgunj and Dhangadhi, supervise the branches. Notice that IT sits with operations. IT exists to serve operations."
+},
+{
+"t": "bars",
+"kicker": "Performance",
+"title": "The NPL squeeze",
+"bars": [
+[
+"Q1 FY 82/83",
+4.69,
+"4.69%"
+],
+[
+"FY 82/83 end",
+6.72,
+"6.72%"
+],
+[
+"Q1 FY 83/84",
+11.89,
+"11.89%"
+],
+[
+"Sector, Apr 2025",
+7.2,
+"7.2%"
+]
+],
+"say": "Now performance, which is the sensitive part. The non-performing loan ratio was four point six nine percent in the first quarter of last year, six point seven two percent at year end, and eleven point eight nine percent in the first quarter of this year. These are unaudited quarterly figures, so always say: as reported. The sector average was about seven point two percent, so Grameen Bikas is above the sector. Quarterly net profit fell to about three crore rupees, roughly seventy five percent lower than a year earlier."
+},
+{
+"t": "quote",
+"kicker": "How to say it",
+"title": "The whole sector is under stress. We are larger and more rural, so we are hit harder, and that is why early warning and clean data are urgent.",
+"sub": "Respectful, factual, and pointing to your role",
+"say": "How should you talk about those numbers? Never criticise management in front of the panel. Frame it like this: the whole sector is under stress; we are larger and more rural, so we are hit harder; and that is exactly why early warning and clean data are urgent. This turns a weakness into the reason your role matters."
+},
+{
+"t": "compare",
+"kicker": "SWOT",
+"title": "Strengths and weaknesses, opportunities and threats",
+"cols": [
+{
+"h": "Strengths and opportunities",
+"items": [
+"National reach: 194 branches, 59 districts",
+"Grameen discipline and loyal members",
+"Cloud CBS with digital modules already available",
+"QR, connectIPS and wallets for repayment"
+]
+},
+{
+"h": "Weaknesses and threats",
+"items": [
+"NPL 11.89%, profit down about 75%",
+"Samaj integration still under way",
+"Cash-heavy, paper-first processes",
+"Sector stress, fraud and cyber attacks"
+]
+}
+],
+"say": "Put it together as a SWOT. Strengths: national reach, the Grameen discipline, loyal members, and a cloud core banking system that already offers digital modules. Opportunities: base-rate pricing that allows risk-based pricing, digital payment rails like QR and connectIPS, and data for early warning. Weaknesses: high NPL, falling profit, an unfinished merger integration, and cash-heavy paper processes. Threats: sector-wide credit stress, borrower movements, competition, fraud and cyber attacks."
+},
+{
+"t": "timeline",
+"kicker": "Your first 90 days",
+"title": "Listen, win quickly, then plan",
+"items": [
+[
+"Days 1 to 30",
+"Meet every department, visit branches, inventory, DR test"
+],
+[
+"Days 31 to 60",
+"MFA, access review, exception reports, PAR dashboard"
+],
+[
+"Days 61 to 90",
+"Tablet pilot plan, IT strategy and budget for the board"
+]
+],
+"say": "Finally, the role. If they ask what you would do in your first ninety days, answer in three steps. Days one to thirty: listen and stabilise. Meet every department, visit two or three branches, build an asset and access inventory, review the vendor contract and backups, check the Samaj data mapping, and run a disaster recovery test. Days thirty one to sixty: quick wins, such as multi-factor login, an access review, daily exception reports, and an arrears dashboard. Days sixty one to ninety: plan the big moves, a tablet pilot and an IT strategy and budget for the board."
+}
+]
+},
+"g2-branch-ops": {
+"title": "Inside a branch: the Grameen model and the Uranus CBS",
+"scenes": [
+{
+"t": "points",
+"kicker": "Why this matters",
+"title": "Understand operations, not just IT",
+"points": [
+"How members are numbered and grouped",
+"What happens at a center meeting",
+"What the CBS does at Day End, and where the risks are"
+],
+"say": "Panels are impressed by an IT candidate who understands operations. This video walks through how a Grameen Bikas branch actually works, based on the Uranus branch manual: how members are numbered and grouped, what happens at a center meeting, what the products are, what the core banking system posts at Day End, and where the control weaknesses are.",
+"img": "officer"
+},
+{
+"t": "flow",
+"kicker": "The hierarchy",
+"title": "Branch, center, group, member",
+"steps": [
+"Branch 003",
+"Center 010",
+"Group 03",
+"Member 01"
+],
+"say": "Every member number tells you where she belongs. It has ten digits: three for the branch, set by head office, then three for the center, two for the group and two for the member, all set by the branch. So member number zero zero three, zero one zero, zero three, zero one means branch three, center ten, group three, member one. After the Samaj merger, every Samaj member had to be re-coded into this structure, which is why data mapping mattered so much."
+},
+{
+"t": "grid",
+"kicker": "Centers",
+"title": "Four center modules",
+"cells": [
+[
+"Grameen",
+"Groups of 5, up to 6 groups per center"
+],
+[
+"JLG",
+"Joint liability group, no fixed groups"
+],
+[
+"SHG",
+"Self-help group"
+],
+[
+"High Hill",
+"Business loans, no groups"
+]
+],
+"say": "Centers come in four modules. The Grameen module uses groups of five, normally up to six groups per center. The joint liability group module has no fixed groups inside the center. There is a self-help group module, and a High Hill module for business loans without groups. Each center chooses a meeting cycle of fourteen days, twenty eight days, or monthly, with a fixed day, time and place. It elects a center chief and deputy chief, and a group recognition test is done before the center starts."
+},
+{
+"t": "grid",
+"kicker": "Attendance codes",
+"title": "The hidden early-warning data",
+"cells": [
+[
+"P",
+"Present: normal"
+],
+[
+"A",
+"Absent: warning if repeated"
+],
+[
+"B",
+"Borrowed to pay: strongest stress signal"
+],
+[
+"L",
+"Leave: usually fine"
+],
+[
+"S",
+"Sick: watch"
+],
+[
+"D",
+"Delayed and fined: warning if repeated"
+]
+],
+"say": "Here is something most candidates will never mention: attendance codes. At every meeting a member is marked P for present, A for absent, L for leave, S for sick, D for delayed, and B, which means she borrowed money to pay her instalment. B is the strongest stress signal there is. A member who borrows to repay is already in trouble, even though her loan is not overdue yet. Repeated A or D are warnings too. These codes are perfect inputs for an early-warning model, and we already capture them."
+},
+{
+"t": "compare",
+"kicker": "Products",
+"title": "Savings are liabilities, loans are assets",
+"cols": [
+{
+"h": "Savings (we owe the member)",
+"items": [
+"Personal, group, child, special",
+"Sajilo, Lakhapati, double saving",
+"Center fund and welfare saving"
+]
+},
+{
+"h": "Loans (the member owes us)",
+"items": [
+"General, seasonal, social",
+"Micro-enterprise, home, collateral",
+"Foreign employment, sanitary, biogas"
+]
+}
+],
+"say": "Next, products. Savings are liabilities for the institution, because we owe that money to the member: personal, group, child, special, Sajilo, Lakhapati, double saving and the center welfare fund. Loans are assets, because the member owes us: general, seasonal, social, micro-enterprise, home, collateral, foreign employment, sanitary and biogas loans, repaid every fourteen days, twenty eight days, monthly or quarterly. One warning sign: a top-up loan given to a member who is already in arrears, so she can repay. That is called evergreening, and it hides real stress."
+},
+{
+"t": "flow",
+"kicker": "A day in the branch",
+"title": "One collection, handled four times",
+"steps": [
+"Print collection sheet",
+"Collect cash on paper",
+"Carry cash back",
+"Re-type into CBS",
+"Manager approves",
+"Manual Day End"
+],
+"say": "Now follow one day. The branch prints the collection sheet. The field officer goes to the center meeting, collects cash, and marks amounts and attendance on paper. She carries the cash back to the branch, sometimes through remote villages. Someone re-types everything into the Collection Sheet Entry screen. The branch manager compares collected against projected and posts it. Finally Day End is run by hand. One collection is handled four times. That means double entry and typing errors, cash-in-transit risk, and head office seeing arrears a day or more late."
+},
+{
+"t": "flow",
+"kicker": "Day End accounting",
+"title": "What the CBS posts",
+"steps": [
+"Dr Cash, Cr Nominee",
+"Split on meeting date",
+"Loan interest to suspense",
+"Provision: Dr expense, Cr fund"
+],
+"say": "What does the core banking system post? When cash is collected, it debits cash and credits a nominee account. On the meeting date, the nominee account is split into savings, loan principal, interest income and fines. At Day End, savings interest is accrued as an expense, and loan interest is accrued, but credited to interest suspense, not income, until cash actually arrives. Loan loss provisions are debited to an expense and credited to a provision fund. That suspense treatment is why profit falls so fast when members stop paying."
+},
+{
+"t": "points",
+"kicker": "The Uranus CBS",
+"title": "A shared cloud system with digital modules",
+"points": [
+"Uranus Tech Nepal, since 2013, 30+ MFIs",
+"Member, loan, saving, accounting, NRB reports",
+"DFA, mPassbook, Tablet Banking, SMS already offered"
+],
+"say": "The system itself is Uranus, from Uranus Tech Nepal in Kathmandu, working since twenty thirteen and serving more than thirty microfinances and cooperatives on a cloud platform. It has member, loan, saving, accounting and reporting modules, including Nepal Rastra Bank reports. Importantly, it already offers a Digital Field Assistant, a mobile passbook, tablet banking and SMS alerts. So your message is: we don't need a new system first; we need to use what we already pay for, and build our own data layer around it.",
+"img": "network"
+},
+{
+"t": "grid",
+"kicker": "Control risks",
+"title": "What you spotted, and how to fix it",
+"cells": [
+[
+"Same-day corrections",
+"Maker-checker + daily exception report"
+],
+[
+"Password-only login",
+"MFA, IP allow-list, session timeout"
+],
+[
+"Shared logins",
+"Named accounts, quarterly access review"
+],
+[
+"Manual Day End",
+"Scheduled and monitored centrally"
+],
+[
+"Top-ups in arrears",
+"Automatic evergreening flag"
+],
+[
+"Vendor-hosted data",
+"SLA, DR test, audit rights, exit plan"
+]
+],
+"say": "Finally, the risks you can raise. The correction menus can reverse same-day postings, so add maker-checker and a daily exception report to the regional office and Internal Audit. Login is password only on a cloud system, so add multi-factor authentication. Small branches may share logins, so use named accounts and quarterly access reviews. Day End is manual, so schedule and monitor it centrally. Flag top-ups to members in arrears. And because the vendor hosts our data, insist on service levels, disaster recovery tests, audit rights and an exit plan. Also watch for fraud patterns: ghost members, split disbursements, after-hours postings, and cash collected but never posted."
+}
+]
+},
+"g4-interview": {
+"title": "Interview drill: what they'll ask and how to answer",
+"scenes": [
+{
+"t": "points",
+"kicker": "The day",
+"title": "Saturday, 1:15 PM, Butwal head office",
+"points": [
+"Roll number 306, arrive 45 minutes early",
+"Presentations first, then panel questions",
+"USB, PDF and printed copies of both decks"
+],
+"say": "Let's prepare for the day itself. The interview is on Saturday, Poush four, two thousand eighty three, from one fifteen in the afternoon, at the head office in Butwal. Your roll number is three zero six. Arrive forty five minutes early. Expect the presentations first, then panel questions. Carry your admit card, citizenship and certificates, both decks on a USB stick and as PDFs, and a printed copy. Dress formally, greet the panel, sit when invited, and speak slowly. It's completely fine to say: let me think for a second.",
+"img": "team"
+},
+{
+"t": "flow",
+"kicker": "Tell me about yourself",
+"title": "Past, present, why this role",
+"steps": [
+"Past: BSc Ethical Hacking and Cybersecurity, First Class",
+"Present: hands-on security work and projects",
+"Why this role: technology that changes real lives"
+],
+"say": "The first question is almost always: tell me about yourself. Use three parts. Past: a BSc Honours in Ethical Hacking and Cybersecurity, First Class, from Softwarica College and Coventry University, plus hands-on practice through certifications and labs. Present: what you do now and your most relevant project. Why this role: microfinance is where technology changes real lives, and Grameen Bikas is at a turning point with a merger, rising NPL and a real chance to digitise. End with one line: I want to help Grameen Bikas become faster, safer and more trusted. Keep it to ninety seconds."
+},
+{
+"t": "quote",
+"kicker": "Hard question one",
+"title": "“You have little banking experience.”",
+"sub": "Agree · show what you did about it · bridge to your strengths",
+"say": "The panel may say you have little banking experience. Don't argue. Agree, then show evidence. Say something like: that's true, so I studied our operations in depth, the branch manual, the collection workflow, the Day End entries and our NPL position. Security and systems thinking transfer directly to banking, I learn fast, and I will lean on my operations colleagues. Honest, then evidence, then a bridge."
+},
+{
+"t": "quote",
+"kicker": "Hard question two",
+"title": "“Should we replace our core banking system?”",
+"sub": "Not first: fit-gap, integration layer, own data, stronger contract",
+"say": "Second: should we replace our core banking system? The strong answer is: not first. A replacement costs a lot and takes a long time; Laxmi Laghubitta's migration took around eighteen months. First, build a requirements catalogue to find the real fit gaps, push them through a change board, build our own integration layer and data warehouse, and strengthen the contract with service levels, data export, audit rights and an exit plan. Replace only if critical gaps remain after that."
+},
+{
+"t": "flow",
+"kicker": "Hard question three",
+"title": "How can IT reduce NPL?",
+"steps": [
+"Real-time collection data",
+"Weekly PAR 1 to 30 dashboards",
+"CIB check on every loan",
+"Flag top-ups in arrears",
+"Explainable early-warning score",
+"Nepali SMS reminders"
+],
+"say": "Third: how can IT reduce NPL? Answer with steps. Capture collections in real time on tablets, so arrears are visible the same day. Give regional offices weekly dashboards of loans one to thirty days late, because that's when they are cheapest to fix. Run a credit bureau check on every loan. Automatically flag top-ups to borrowers in arrears. Build an explainable early-warning score using repayment history and attendance codes like B. And send Nepali SMS reminders the day before the meeting. The model recommends; staff decide."
+},
+{
+"t": "grid",
+"kicker": "More hard questions",
+"title": "Short, structured answers",
+"cells": [
+[
+"Limited budget?",
+"MFA, access review, exception reports, DR test; then modules we already pay for"
+],
+[
+"Cyber incident?",
+"Contain, preserve evidence, inform management and NRB, restore clean, tell members, learn"
+],
+[
+"Leading a team?",
+"Clear priorities, written SOPs, check-ins, training, credit the team"
+],
+[
+"Staff resist change?",
+"Pilot champions, Nepali training, show their work gets easier"
+]
+],
+"say": "A few more. With a limited budget, what first? Security and data basics, which are cheap and high impact: multi-factor login, access review, exception reports and a disaster recovery test, then the digital modules we already license. A cyber incident happens? Contain it, preserve evidence, inform management and Nepal Rastra Bank as required, restore from clean backups, communicate honestly with members, then review lessons learned. How do you lead a team? Clear priorities, written procedures, regular check-ins, training, and giving the team the credit."
+},
+{
+"t": "grid",
+"kicker": "Rapid fire",
+"title": "Definitions in one line",
+"cells": [
+[
+"CBS",
+"One central system for every account and branch, in real time"
+],
+[
+"Maker-checker",
+"One enters, another approves"
+],
+[
+"RPO / RTO",
+"Max data loss / max downtime"
+],
+[
+"MFA",
+"Something you know plus something you have"
+],
+[
+"PAR 30",
+"Loans more than 30 days late, over the portfolio"
+],
+[
+"Base rate",
+"Lending rate at most base plus 3 points"
+]
+],
+"say": "Expect rapid-fire definitions. A core banking system is one central system that records every account and transaction for all branches in real time. Maker-checker means one person enters and another approves. RPO is the maximum data you can afford to lose; RTO is the maximum downtime you can accept. Multi-factor authentication needs something you know plus something you have. PAR thirty is the balance of loans more than thirty days late, divided by the portfolio. And microfinance lending rates are now at most the base rate plus three percentage points."
+},
+{
+"t": "points",
+"kicker": "Closing",
+"title": "Questions to ask the panel",
+"points": [
+"What does success look like after the first year?",
+"How far has the Samaj data integration come?",
+"Which Uranus digital modules are live today?"
+],
+"say": "At the end, they'll ask if you have questions. Ask one or two, never zero. Good ones: What would success in this role look like after the first year? How far has the Samaj data and code integration come? Which of the Uranus digital modules are already live in the branches? These show you are already thinking like the person in the job. Then thank them, and leave calmly. You've prepared properly. Trust it.",
+"img": "officer"
+}
+]
+},
+"d2-microfinance": {
+"title": "Microfinance: how it functions and operates",
+"scenes": [
+{
+"t": "points",
+"kicker": "The idea",
+"title": "Lending to people banks won't serve",
+"points": [
+"Small loans, savings and micro-insurance",
+"No land collateral, so social collateral",
+"Doorstep service at village centers"
+],
+"say": "Microfinance exists because commercial banks won't lend thirty thousand rupees to a rural woman with no land title. A microfinance institution, a Laghubitta, provides small loans, savings and micro-insurance to low-income households. It replaces land collateral with social collateral: neighbours in a small group vouch for each other. And it delivers at the doorstep: field officers go to village centers, so members don't lose a day's wages travelling to town. In Nepal these are Class D institutions regulated by Nepal Rastra Bank.",
+"img": "meeting"
+},
+{
+"t": "grid",
+"kicker": "Funding",
+"title": "Where the money comes from",
+"cells": [
+[
+"Wholesale borrowing",
+"Loans from commercial banks (deprived-sector rule) and apex lenders"
+],
+[
+"Member savings",
+"Compulsory group savings plus voluntary savings"
+],
+[
+"Equity",
+"Shareholder capital and retained profit"
+]
+],
+"say": "Where does the money come from? Unlike a commercial bank with huge public deposits, a microfinance funds its loans from three sources. First, wholesale borrowing from commercial banks, which must lend a share of their portfolio to the deprived sector, and from apex lenders. Second, member savings, both compulsory and voluntary. Third, equity: shareholder capital and retained profits. It earns mainly from the spread: interest earned on loans minus the cost of funds."
+},
+{
+"t": "stats",
+"kicker": "Sustainability",
+"title": "Can it pay its own way?",
+"stats": [
+[
+"Spread",
+"interest earned minus cost of funds"
+],
+[
+"OSS > 100%",
+"income covers all costs"
+],
+[
+"Cost per client",
+"the efficiency lever"
+]
+],
+"say": "Two ideas tell you whether a microfinance is healthy. The spread is interest earned minus the cost of funds; operating costs and loan losses have to come out of it. Operational self-sufficiency, OSS, compares operating income with financial costs, operating costs and provisions. Above one hundred percent, the institution pays its own way. Because microfinance has many tiny transactions, cost per client is the lever that decides profitability, and it's the lever IT can pull."
+},
+{
+"t": "compare",
+"kicker": "Double entry",
+"title": "Everything from the bank's point of view",
+"cols": [
+{
+"h": "Assets (debit when they rise)",
+"items": [
+"Cash in the vault",
+"Loans members owe us",
+"Interest receivable"
+]
+},
+{
+"h": "Liabilities and equity (credit when they rise)",
+"items": [
+"Member savings we owe back",
+"Borrowings from banks",
+"Share capital and profit"
+]
+}
+],
+"say": "Every transaction in a core banking system follows double entry: an equal debit and credit, so assets always equal liabilities plus equity. Banking terms feel backwards until you remember: everything is from the bank's point of view. Cash and loans are assets; when they rise, you debit them. A member's savings is money the bank owes her, so it's a liability; when it rises, you credit it. So when a member deposits, the bank debits cash and credits her savings account."
+},
+{
+"t": "flow",
+"kicker": "Loan lifecycle",
+"title": "From application to closure",
+"steps": [
+"Application",
+"KYC and CIB check",
+"Appraisal",
+"Approval",
+"Disbursement",
+"Collection",
+"Closure"
+],
+"say": "A loan follows a strict lifecycle: application, then KYC and a credit bureau check, appraisal of her business and cash flow, approval, disbursement, instalment collection, and finally closure. Every step leaves a record in the core banking system, and every step is a place where a control can fail or a fraud can start."
+},
+{
+"t": "compare",
+"kicker": "Interest",
+"title": "Flat rate versus reducing balance",
+"cols": [
+{
+"h": "Flat rate",
+"items": [
+"Interest on the full original amount",
+"Even after half is repaid",
+"Effective cost nearly double"
+]
+},
+{
+"h": "Reducing balance",
+"items": [
+"Interest only on what is still owed",
+"Falls as she repays",
+"Fair and transparent"
+]
+}
+],
+"say": "How interest is calculated matters. A flat rate charges interest on the entire original principal every period, even after half the loan is repaid, so the effective cost is nearly double the stated rate. A reducing balance charges interest only on the amount still owed, so the interest falls as she repays. Reducing balance is fairer and is what transparent pricing requires."
+},
+{
+"t": "flow",
+"kicker": "Portfolio quality",
+"title": "From late to loss",
+"steps": [
+"1 to 30 days: early arrears",
+"Over 30: PAR 30",
+"Over 90: non-performing",
+"Provision up to 100%"
+],
+"say": "Portfolio quality is the lifeblood. PAR, portfolio at risk, is the whole remaining balance of every loan with an overdue instalment, divided by the gross portfolio. Notice it counts the entire loan, not just the missed instalment. NPL, non-performing loans, are loans overdue beyond the regulatory threshold, typically ninety days. Non-performing loans require provisions, up to one hundred percent. The lesson: catch a loan at seven to thirty days late, and you save the profit before it becomes a loss."
+},
+{
+"t": "flow",
+"kicker": "The field pyramid",
+"title": "Member to branch",
+"steps": [
+"5 members = group",
+"Groups = center",
+"Field officer: several centers a day",
+"Branch"
+],
+"say": "The field operation is a pyramid. Five members make a group, or samuha. Several groups make a center, or kendra, which meets on a fixed day in a village house or community hall. A field officer handles several centers a day, collecting savings and instalments and screening new loan requests. Inside a meeting: roll call, passbook check, collection, discussion of new loans, and a short lesson. Offline tablet apps can remove the paper re-entry and the fraud that comes with it."
+},
+{
+"t": "grid",
+"kicker": "Three gates",
+"title": "Before a single rupee goes out",
+"cells": [
+[
+"KYC",
+"Verify identity, photo, address, nominee, income: stops ghost loans"
+],
+[
+"AML / CFT",
+"Screen watchlists, report threshold and suspicious cash to FIU-Nepal"
+],
+[
+"CIB",
+"Credit bureau check: catches hidden borrowing at other MFIs"
+]
+],
+"say": "Before any disbursement, three gates must pass. KYC, know your customer: verify her citizenship, photo, signature, address, nominee and source of income, which prevents ghost loans. AML and CFT: screen against watchlists and report threshold and suspicious cash transactions to the Financial Intelligence Unit. And the CIB, the Credit Information Bureau check, which catches borrowing from other microfinances before you add another loan on top."
+},
+{
+"t": "flow",
+"kicker": "The daily rhythm",
+"title": "From village to boardroom",
+"steps": [
+"Board and CEO",
+"Head office departments",
+"Regional offices",
+"Branches",
+"Centers",
+"End of Day: reconcile, accrue, back up"
+],
+"say": "Finally, how it all runs. The board and CEO set strategy and risk appetite. Head office departments, including IT, credit, finance, risk and audit, support regional offices, which supervise branches, which serve the centers. Every day ends with End of Day: physical cash must reconcile with the system, interest is calculated, overdue ageing is updated, the general ledger is balanced, and data is backed up to the disaster recovery site."
+}
+]
+},
+"m2-sector-nrb": {
+"title": "Nepal's microfinance sector, the crisis and NRB rules",
+"scenes": [
+{
+"t": "points",
+"kicker": "Why this matters",
+"title": "This is your compulsory paper",
+"points": [
+"How the sector is built",
+"The crisis in numbers, and its root",
+"What Nepal Rastra Bank changed"
+],
+"say": "Your compulsory presentation is about exactly this topic, so this video matters. We'll cover how Nepal's microfinance sector is built, the crisis in numbers, the six problems and the cycle that links them, the rules Nepal Rastra Bank introduced, client protection, and the solutions.",
+"img": "meeting"
+},
+{
+"t": "grid",
+"kicker": "The structure",
+"title": "How the sector is built",
+"cells": [
+[
+"Licence",
+"Class D under BAFIA 2073, NRB Unified Directive"
+],
+[
+"Funding",
+"Member savings plus bank borrowing under deprived-sector lending"
+],
+[
+"Consolidation",
+"From 91 MFIs in Dec 2019 to about 52 after mergers"
+]
+],
+"say": "Microfinances are Class D institutions licensed under the Bank and Financial Institutions Act, twenty seventy three, and governed by Nepal Rastra Bank's unified directive for microfinance. They are funded by member savings and by borrowing from commercial banks, which must lend to the deprived sector. Nepal Rastra Bank pushed consolidation: from ninety one microfinances in December twenty nineteen to about fifty two today."
+},
+{
+"t": "bars",
+"kicker": "The crisis",
+"title": "Sector NPL nearly tripled",
+"bars": [
+[
+"Mid-Jul 2022",
+2.6,
+"2.6%"
+],
+[
+"Mid-Apr 2025",
+7.2,
+"7.2%"
+],
+[
+"GBLBS, Q1 83/84",
+11.89,
+"11.89%"
+]
+],
+"say": "Now the crisis. The sector's non-performing loan ratio was two point six percent in mid-July twenty twenty two. By mid-April twenty twenty five it was seven point two percent: nearly three times higher. By May twenty twenty six, eighteen microfinances had NPL above ten percent. Grameen Bikas reported eleven point eight nine percent in its latest quarter, unaudited."
+},
+{
+"t": "bars",
+"kicker": "Defaults spreading",
+"title": "Blacklisted borrowers, six times in two years",
+"bars": [
+[
+"2023/24",
+3600,
+"3,600"
+],
+[
+"2024/25",
+5800,
+"5,800"
+],
+[
+"2025/26",
+21600,
+"21,600"
+]
+],
+"say": "Defaults are spreading too. Microfinance borrowers blacklisted by the Credit Information Bureau were about three thousand six hundred in twenty twenty three twenty four, five thousand eight hundred the next year, and twenty one thousand six hundred in twenty twenty five twenty six. That's six times higher in two years. A lawmaker claimed the true NPL is twenty to twenty five percent, but that's unverified, so don't quote it as fact."
+},
+{
+"t": "grid",
+"kicker": "Six problems",
+"title": "What is going wrong",
+"cells": [
+[
+"Over-indebtedness",
+"One household, many lenders"
+],
+[
+"Trust",
+"Protests, waiver demands, wilful default"
+],
+[
+"Pricing",
+"Base rate plus 3 points; provisions eat profit"
+],
+[
+"Funding",
+"Dependent on bank liquidity"
+],
+[
+"Governance",
+"Growth targets, mission drift, weak control"
+],
+[
+"Technology",
+"Cash, paper, re-entry, fraud and cyber risk"
+]
+],
+"say": "There are six problems. One, over-indebtedness: one household borrowing from many lenders, with loans sized to targets instead of cash flow. Two, trust: anti-microfinance protests since twenty twenty three, demands for loan waivers, and wilful default. Three, pricing and profitability under the new base-rate system, with provisions eating profit. Four, funding that depends on bank liquidity. Five, governance and mission drift: growth targets and crowding into the same easy areas. Six, operations and technology: cash, paper and manual re-entry, with rising fraud and cyber risk."
+},
+{
+"t": "flow",
+"kicker": "The cycle",
+"title": "How the problems feed each other",
+"steps": [
+"Growth targets",
+"Multiple loans",
+"Over-indebtedness",
+"Defaults",
+"Profit falls, trust lost",
+"Pressure to grow"
+],
+"say": "These problems form a cycle. Growth targets push more loans. Households take multiple loans from different lenders. Over-indebtedness follows. Defaults rise, provisions rise and profit falls, credit tightens and trust is lost, which creates pressure to grow again. You break it at three points: before the loan, with responsible lending and credit bureau checks; during the loan, with early warning at day one to thirty; and throughout, with trust, meaning transparent pricing, fair collection and grievance handling."
+},
+{
+"t": "grid",
+"kicker": "NRB's response",
+"title": "The rules to know",
+"cells": [
+[
+"2 MFIs max",
+"A borrower may owe at most two microfinances"
+],
+[
+"NPR 7 lakh",
+"Group-loan ceiling, raised from 5 lakh"
+],
+[
+"Base + 3 pp",
+"Since mid-July 2025, base rate recalculated quarterly"
+],
+[
+"No dividend",
+"If NPL is above 15%"
+],
+[
+"IT rules",
+"IT Guidelines 2012, Cyber Resilience 2023"
+],
+[
+"AI",
+"Draft AI guidelines, December 2025"
+]
+],
+"say": "Nepal Rastra Bank responded with rules you must know. A borrower may owe at most two microfinances. The group loan ceiling is seven lakh rupees, up from five. Since mid-July twenty twenty five, interest is set at the base rate plus at most three percentage points, with the base rate recalculated each quarter; that replaced the old flat cap. No dividend is allowed if NPL is above fifteen percent. And for IT: the IT Guidelines of twenty twelve, the Cyber Resilience Guidelines of twenty twenty three, and draft AI guidelines from December twenty twenty five."
+},
+{
+"t": "points",
+"kicker": "Client protection",
+"title": "Seven principles",
+"points": [
+"Appropriate products, prevent over-indebtedness",
+"Transparency and responsible pricing",
+"Fair treatment, privacy, complaint handling"
+],
+"say": "Client protection has seven principles: appropriate product design, prevention of over-indebtedness, transparency, responsible pricing, fair and respectful treatment, privacy of client data, and complaint resolution. For Grameen Bikas that means repayment schedules in Nepali, SMS receipts, a tracked grievance hotline, a code of conduct for collection, and a few minutes of financial literacy at every center meeting.",
+"img": "team"
+},
+{
+"t": "compare",
+"kicker": "Solutions",
+"title": "Problem by problem",
+"cols": [
+{
+"h": "Problem",
+"items": [
+"Over-indebtedness",
+"Trust",
+"Pricing and profit",
+"Funding",
+"Governance",
+"Technology"
+]
+},
+{
+"h": "Fix",
+"items": [
+"CIB check, cash-flow appraisal, sized loans",
+"Client protection, Nepali transparency",
+"Risk-based pricing, lower cost per client",
+"Grow savings, long-term funds, ALM",
+"Independent oversight, risk-based audit",
+"Digital collection, strong controls, cyber"
+]
+}
+],
+"say": "Every problem has an institution-level fix. Over-indebtedness: credit bureau checks, cash-flow appraisal, and loans sized to repayment capacity. Trust: client protection and transparency in Nepali. Pricing: risk-based pricing within the base-rate rules, and lower cost per client through digital. Funding: grow member savings, secure long-term funds, and manage assets and liabilities. Governance: independent board oversight and risk-based internal audit. Technology: digital collection, strong controls and cyber resilience."
+}
+]
+},
+"m4-numbers": {
+"title": "The numbers: pricing, profit, NPL and ratios",
+"scenes": [
+{
+"t": "flow",
+"kicker": "Profit formula",
+"title": "How a microfinance makes money",
+"steps": [
+"Interest earned",
+"minus interest paid",
+"plus fees",
+"minus operating cost",
+"minus provisions",
+"minus tax"
+],
+"say": "Senior managers are expected to read the numbers, so let's make them simple. Net interest income is interest earned on loans minus interest paid on savings and borrowings. Profit is net interest income, plus fees and fines, minus operating costs, minus loan loss provisions, minus tax. Microfinance operating costs are high, with tiny loans and many meetings, so efficiency decides profit."
+},
+{
+"t": "bars",
+"kicker": "Base rate",
+"title": "Pricing, worked out",
+"bars": [
+[
+"Cost of funds",
+6,
+"6%"
+],
+[
+"Operating cost",
+5,
+"5%"
+],
+[
+"Other costs",
+1,
+"1%"
+],
+[
+"Base rate",
+12,
+"12%"
+],
+[
+"Maximum rate",
+15,
+"15%"
+]
+],
+"say": "Since mid-July twenty twenty five, each microfinance computes its own base rate from cost of funds, operating cost and other costs, recalculated every quarter, and may charge at most three percentage points above it. For example: cost of funds six percent, operating cost five, other costs one. The base rate is twelve percent, and the maximum lending rate is fifteen. Here's the insight: cut operating cost by one point through digital, and the price to members falls or the margin rises. Efficiency is pricing power."
+},
+{
+"t": "flow",
+"kicker": "NPL hits twice",
+"title": "Why a few bad loans erase profit",
+"steps": [
+"Loan goes bad",
+"Interest to suspense: no income",
+"Provision charged: extra expense",
+"Profit falls twice"
+],
+"say": "Why does NPL hurt profit so much? Take a loan book of one hundred earning fifteen percent. If ten goes bad, two things happen. First, the interest on those ten is no longer booked as income; it sits in interest suspense. Second, a provision must be charged as an expense, growing the longer the loan stays overdue, up to one hundred percent. Lost income plus extra expense: a few bad loans can wipe out the profit of many good ones. That's what happened to Grameen Bikas's quarterly profit."
+},
+{
+"t": "timeline",
+"kicker": "Ageing",
+"title": "From current to credit-impaired",
+"items": [
+[
+"0 days",
+"Current"
+],
+[
+"1 to 30 days",
+"Early arrears: cheapest to fix"
+],
+[
+"Over 30 days",
+"PAR 30, NFRS 9 Stage 2"
+],
+[
+"Over 90 days",
+"Non-performing, NFRS 9 Stage 3"
+]
+],
+"say": "Follow a loan as it ages. At zero days it's current. From one to thirty days, it's in early arrears, the cheapest moment to fix it. Beyond thirty days, it counts in PAR thirty, and under the accounting standard NFRS nine it moves to stage two, with lifetime expected loss. Beyond ninety days it is typically non-performing and stage three, credit-impaired. Nepal Rastra Bank's classes run from pass, to watch list, substandard, doubtful and loss. If asked for exact provision percentages, say you'd confirm them from the directive."
+},
+{
+"t": "grid",
+"kicker": "Ratios",
+"title": "What a manager reads",
+"cells": [
+[
+"NPL ratio",
+"Non-performing loans over total loans"
+],
+[
+"PAR 30",
+"Balance over 30 days late over portfolio"
+],
+[
+"CAR",
+"Capital over risk-weighted assets"
+],
+[
+"ROA / ROE",
+"Profit over assets / over equity"
+],
+[
+"Cost-to-income",
+"Operating expense over operating income"
+],
+[
+"Cost per client",
+"Operating expense over active clients"
+]
+],
+"say": "These are the ratios a manager reads. NPL ratio and PAR thirty measure portfolio quality. CAR, the capital adequacy ratio, is capital over risk-weighted assets, and must stay above the regulatory minimum. Return on assets and return on equity measure profitability. Cost-to-income and cost per client measure efficiency, together with clients per field officer and yield on portfolio. The efficiency ratios are where IT makes its case."
+},
+{
+"t": "quote",
+"kicker": "Explain it simply",
+"title": "When a member stops paying, we lose the interest and we must set money aside. Both hit profit at once.",
+"sub": "Say this to a non-finance person",
+"say": "If anyone on the panel asks you to explain the profit fall simply, say this: when a member stops paying, we lose the interest income, and we must set money aside as a provision. Both hit profit at the same time. With NPL rising to eleven point eight nine percent, that's why quarterly profit fell by about three quarters."
+}
+]
+},
+"m3-paper": {
+"title": "Presentation 2: problems, challenges and strategy",
+"scenes": [
+{
+"t": "flow",
+"kicker": "The storyline",
+"title": "Ten slides, about ten minutes",
+"steps": [
+"Credit quality broke",
+"Defaults spread",
+"Root: over-indebtedness",
+"The cycle",
+"Six challenges",
+"GBLBS today",
+"Five pillars",
+"Roadmap and targets"
+],
+"say": "This is your compulsory paper, ten slides and about ten minutes. The storyline flows like this: credit quality broke, defaults spread, the root is over-indebtedness, it forms a cycle, there are six challenges, here's Grameen Bikas today, here are five pillars of strategy, and here's the roadmap with three numbers. Let's walk through what you say on each slide."
+},
+{
+"t": "grid",
+"kicker": "Slides 1 to 5",
+"title": "The problem",
+"cells": [
+[
+"1 · Title",
+"Two parts: problems, then strategy"
+],
+[
+"2 · Credit quality",
+"NPL 2.6% to 7.2%, 18 MFIs above 10%"
+],
+[
+"3 · Defaults",
+"Blacklisted 3,600 to 21,600"
+],
+[
+"4 · Root",
+"One borrower, many lenders"
+],
+[
+"5 · Cycle",
+"Break it: lending, early warning, trust"
+]
+],
+"say": "Slide one: introduce the two parts, problems then strategy. Slide two: credit quality has broken; sector NPL from two point six to seven point two percent, eighteen institutions above ten. Slide three: defaults are spreading, blacklisting up six times. Slide four: one borrower, many lenders; over-indebtedness is the root, and Nepal Rastra Bank responded with the two-lender limit, the seven lakh ceiling and the dividend rule. Slide five: the cycle, and the three points where we break it."
+},
+{
+"t": "grid",
+"kicker": "Slides 6 to 10",
+"title": "The strategy",
+"cells": [
+[
+"6 · Six challenges",
+"Debt, trust, pricing, funding, governance, technology"
+],
+[
+"7 · GBLBS today",
+"194 branches, 225,646 clients, NPL 11.89%"
+],
+[
+"8 · Five pillars",
+"Quality, governance, products, people, digital"
+],
+[
+"9 · Roadmap",
+"0-6, 6-18, 18-36 months; three targets"
+],
+[
+"10 · Close",
+"Growth with discipline. Service with trust."
+]
+],
+"say": "Slide six: the six challenges. Slide seven: strong reach, urgent test; one hundred ninety four branches, two hundred twenty five thousand clients, NPL eleven point eight nine, and the Samaj merger. Slide eight: five pillars. Slide nine: three phases and three numbers. Slide ten: growth with discipline, service with trust, and thank you."
+},
+{
+"t": "grid",
+"kicker": "Five pillars",
+"title": "The strategy in detail",
+"cells": [
+[
+"Asset quality first",
+"Task forces, weekly PAR 1-30, CIB and cash-flow appraisal"
+],
+[
+"Governance and risk",
+"Risk-based audit, maker-checker, exception reports"
+],
+[
+"Member products",
+"Graduated loans, savings-led, micro-insurance"
+],
+[
+"People",
+"Reward quality not volume, training, safety"
+],
+[
+"Digital and data",
+"Tablets, mPassbook, QR, Nepali SMS, early warning"
+]
+],
+"say": "The pillars in detail. First, asset quality: an NPL task force in each regional office, weekly tracking of loans one to thirty days late, restructuring for genuine cases and firm recovery from wilful defaulters, and credit bureau checks with cash-flow appraisal on every loan. Second, governance and risk: risk-based audit, maker-checker and daily exception reports. Third, member products: graduated loans, savings-led products and micro-insurance. Fourth, people: reward portfolio quality, not volume. Fifth, digital and data: tablets, mobile passbook, QR, Nepali SMS and early warning."
+},
+{
+"t": "timeline",
+"kicker": "Roadmap",
+"title": "Three phases, three numbers",
+"items": [
+[
+"0 to 6 months",
+"Stabilise"
+],
+[
+"6 to 18 months",
+"Strengthen"
+],
+[
+"18 to 36 months",
+"Scale"
+],
+[
+"Targets",
+"NPL under 5% · 60% digital · cost per client down 20%"
+]
+],
+"say": "The roadmap has three phases: stabilise in months zero to six, strengthen from six to eighteen, and scale from eighteen to thirty six. Three proposed targets: NPL below five percent, sixty percent of collections digital, and twenty percent lower cost per client. Always say these are proposed targets, reviewed quarterly."
+},
+{
+"t": "grid",
+"kicker": "Defend it",
+"title": "Likely questions",
+"cells": [
+[
+"Is under 5% realistic?",
+"Over 36 months, with weekly PAR tracking and better appraisal; reviewed quarterly"
+],
+[
+"Isn't it external?",
+"Partly, but lending discipline and early action are in our control"
+],
+[
+"How to fund digital?",
+"Start with modules we already license; savings fund the next phase"
+],
+[
+"Which pillar first?",
+"Asset quality; the others support it"
+]
+],
+"say": "Be ready to defend it. Is NPL below five percent realistic? Over thirty six months, with weekly tracking, task forces and better appraisal, and it's reviewed quarterly. Isn't the problem external? Partly, but lending discipline and early action are within our control, and that's where strategy matters. How will you fund digital? Start with modules we already license, phase the rollout, and let savings from lower cost per client fund the next phase. Which pillar first? Asset quality; everything else supports it."
+}
+]
+},
+"d1-computers": {
+"title": "How computers work",
+"scenes": [
+{
+"t": "flow",
+"kicker": "The cycle",
+"title": "Input, process, output, plus storage",
+"steps": [
+"Input",
+"Process",
+"Output",
+"Storage"
+],
+"say": "Every computer, from a phone to a bank server, does four things. Input: it takes data in, from a keyboard, scanner, network or fingerprint reader. Process: the CPU works on it. Output: it gives results, on a screen, a printer, a receipt or the network. And storage keeps data for later. Every system you'll manage follows this pattern."
+},
+{
+"t": "grid",
+"kicker": "Binary",
+"title": "Bits and bytes",
+"cells": [
+[
+"Bit",
+"One 0 or 1"
+],
+[
+"Byte",
+"8 bits, one English letter"
+],
+[
+"KB / MB",
+"A text / a photo"
+],
+[
+"GB / TB",
+"A movie / years of branch records"
+],
+[
+"Mbps vs MB",
+"Speed in bits, size in bytes"
+],
+[
+"Unicode",
+"Stores every language, including Nepali"
+]
+],
+"say": "Computers understand only two states, on and off, one and zero. One of these is a bit. Eight bits make a byte, enough for one English letter. A kilobyte holds a short message, a megabyte a photo, a gigabyte a movie, a terabyte years of branch records. Remember: network speed is measured in bits per second, file size in bytes. And Unicode is the encoding that lets computers store every language, including Nepali."
+},
+{
+"t": "flow",
+"kicker": "The CPU",
+"title": "Fetch, decode, execute",
+"steps": [
+"Fetch instruction",
+"Decode it",
+"Execute it",
+"Repeat, billions of times a second"
+],
+"say": "The CPU is the brain. It runs instructions in a loop: fetch the next instruction from memory, decode what it means, execute it, and repeat, billions of times a second. Clock speed in gigahertz is cycles per second. Cores are separate workers inside one CPU, so a server with many cores can serve hundreds of users at once. A GPU has thousands of small cores, which is why it powers AI."
+},
+{
+"t": "compare",
+"kicker": "Memory vs storage",
+"title": "The most confused pair",
+"cols": [
+{
+"h": "RAM (memory)",
+"items": [
+"Work happening right now",
+"Very fast",
+"Erased when power is off",
+"8 to 64 GB on a PC"
+]
+},
+{
+"h": "Storage (SSD / HDD)",
+"items": [
+"Keeps data long-term",
+"Slower; SSD faster than HDD",
+"Kept when power is off",
+"512 GB to many TB"
+]
+}
+],
+"say": "RAM and storage are the most commonly confused pair. RAM is memory for the work happening right now: very fast, but erased when the power goes off. Storage, an SSD or hard disk, keeps data long-term: slower, but permanent. When you open a program, it's copied from storage into RAM so the CPU can use it quickly. Too little RAM and the computer slows down."
+},
+{
+"t": "grid",
+"kicker": "Operating system",
+"title": "The manager between hardware and apps",
+"cells": [
+[
+"Processes",
+"Shares CPU and RAM between programs"
+],
+[
+"Files",
+"Manages files and folders"
+],
+[
+"Users",
+"Controls who can read or change what"
+],
+[
+"Drivers",
+"Talks to printers and network cards"
+]
+],
+"say": "The operating system sits between hardware and applications. It runs programs and shares the CPU and memory between them, manages files, controls users and permissions, and talks to devices through drivers. Windows runs most office PCs, Linux runs most servers and the cloud, and Android and iOS run phones. Keeping the operating system patched and permissions tight are security basics."
+},
+{
+"t": "points",
+"kicker": "Software and databases",
+"title": "Instructions and organised tables",
+"points": [
+"A program is instructions in a language",
+"A database is organised tables, queried with SQL",
+"Transactions are all-or-nothing"
+],
+"say": "A program is a list of instructions written in a language like Python or Java. Business software stores its data in a database: organised tables, like a very powerful spreadsheet many people can use safely at once. You ask it questions with SQL. And a transaction is all-or-nothing: a transfer either debits and credits both accounts, or does nothing at all. That property protects the books.",
+"img": "network"
+},
+{
+"t": "grid",
+"kicker": "Client, server, cloud",
+"title": "Who asks and who serves",
+"cells": [
+[
+"Client",
+"Asks: a browser, a teller PC"
+],
+[
+"Server",
+"Serves many users, 24/7"
+],
+[
+"Data centre",
+"Servers with cooling, backup power, security"
+],
+[
+"Virtualization",
+"Many virtual machines on one server"
+],
+[
+"Cloud",
+"Renting servers and services from a provider"
+]
+],
+"say": "A client asks for something and a server provides it. A data centre is a secure building of servers with cooling, backup power and access control. Virtualization runs many virtual machines on one physical server, saving cost. And the cloud means renting servers and services from a provider. Our Uranus core banking system is cloud-based."
+},
+{
+"t": "flow",
+"kicker": "One deposit",
+"title": "Follow five thousand rupees",
+"steps": [
+"Teller PC",
+"Network",
+"CBS server",
+"Database",
+"Backup to DR",
+"Receipt and SMS"
+],
+"say": "Put it together with one deposit of five thousand rupees. The teller types it on a PC, the client. The request travels over the network to the core banking server. The application checks the account using CPU and memory, records the transaction in the database, all-or-nothing, and a backup copies it to the disaster recovery site. Then a receipt prints and an SMS goes to the member. As IT manager, you are responsible for every link in that chain."
+}
+]
+},
+"d1-networking": {
+"title": "Networking basics",
+"scenes": [
+{
+"t": "grid",
+"kicker": "Networks",
+"title": "LAN, WAN and the internet",
+"cells": [
+[
+"LAN",
+"Inside one building: a branch"
+],
+[
+"WAN",
+"Connects sites: branches to head office"
+],
+[
+"Internet",
+"The global network of networks"
+],
+[
+"Wired vs Wi-Fi",
+"Cable is faster and safer"
+]
+],
+"say": "A network is two or more devices connected to share data. A LAN, local area network, is inside one building, such as a branch. A WAN, wide area network, connects sites, such as all branches to head office. The internet is the global network of networks. Cable is faster and safer than Wi-Fi, which is convenient but easier to attack."
+},
+{
+"t": "grid",
+"kicker": "Devices",
+"title": "Who does what",
+"cells": [
+[
+"Switch",
+"Connects devices inside a LAN, using MAC addresses"
+],
+[
+"Router",
+"Connects networks, using IP addresses"
+],
+[
+"Firewall",
+"Allows or blocks traffic by rules"
+],
+[
+"Access point",
+"Provides Wi-Fi"
+],
+[
+"Modem / ISP link",
+"Connects to the internet provider"
+]
+],
+"say": "The devices: a switch connects devices inside a LAN using MAC addresses. A router connects different networks and picks the path, using IP addresses. A firewall allows or blocks traffic by rules, on addresses and ports. An access point provides Wi-Fi, and the modem connects to the internet provider."
+},
+{
+"t": "compare",
+"kicker": "Addresses",
+"title": "MAC versus IP",
+"cols": [
+{
+"h": "MAC address",
+"items": [
+"Set by the manufacturer",
+"Used inside a LAN",
+"Can be spoofed: never trust it alone"
+]
+},
+{
+"h": "IP address",
+"items": [
+"Assigned by the network",
+"Used to route between networks",
+"Private: 10.x, 172.16-31.x, 192.168.x"
+]
+}
+],
+"say": "Every device has two addresses. The MAC address is set by the network card's manufacturer and used inside a LAN, like a citizenship number, but it can be spoofed, so never trust it alone for security. The IP address is assigned by the network and used to route between networks, like a postal address. Private ranges are ten dot, one seventy two dot sixteen to thirty one, and one ninety two dot one sixty eight. NAT lets many private devices share one public IP."
+},
+{
+"t": "grid",
+"kicker": "Subnet and DHCP",
+"title": "How devices get on the network",
+"cells": [
+[
+"Subnet mask",
+"/24 = 255.255.255.0 = 254 devices"
+],
+[
+"Gateway",
+"The router's IP: the way out"
+],
+[
+"DHCP",
+"Hands out IP addresses automatically"
+]
+],
+"say": "A subnet is a slice of a network. A mask of two fifty five, two fifty five, two fifty five, zero, also written slash twenty four, means the first three numbers are the network, leaving two hundred fifty four usable addresses. The default gateway is the router's address, where a device sends anything for another network. And DHCP hands out IP addresses automatically."
+},
+{
+"t": "flow",
+"kicker": "DNS",
+"title": "The internet's phonebook",
+"steps": [
+"You type a name",
+"Ask the DNS resolver",
+"Get the IP address",
+"Connect to it"
+],
+"say": "Humans remember names; computers need IP addresses. DNS translates one into the other. You type a website name, your computer asks a DNS resolver, the resolver finds the IP and replies, and your browser connects. DNS uses port fifty three. If DNS fails, the internet seems down even when the connection works. And look-alike domains are a classic phishing trick."
+},
+{
+"t": "compare",
+"kicker": "TCP and UDP",
+"title": "Reliable versus fast",
+"cols": [
+{
+"h": "TCP",
+"items": [
+"Checks every packet arrives, in order",
+"Three-way handshake: SYN, SYN-ACK, ACK",
+"Web, email, banking"
+]
+},
+{
+"h": "UDP",
+"items": [
+"No checking, so fast",
+"No handshake",
+"Video calls, streaming, DNS"
+]
+}
+],
+"say": "Data travels in packets, sent two main ways. TCP is reliable: it checks every packet arrives in order, starting with a three-way handshake. It's used for web, email and banking. UDP is fast with no checking, used for video calls and DNS. A port says which service the data is for: the IP is the building, the port is the room. Port eighty is HTTP, four forty three HTTPS, twenty two SSH, fifty three DNS, and three three eight nine remote desktop."
+},
+{
+"t": "grid",
+"kicker": "OSI model",
+"title": "Seven layers, one job each",
+"cells": [
+[
+"7 Application",
+"HTTP, DNS"
+],
+[
+"6 Presentation",
+"Encryption, format"
+],
+[
+"5 Session",
+"Keeps the conversation"
+],
+[
+"4 Transport",
+"TCP, UDP, ports"
+],
+[
+"3 Network",
+"IP, routers"
+],
+[
+"2 Data link / 1 Physical",
+"MAC, switches / cables, Wi-Fi"
+]
+],
+"say": "Networking is split into layers. The OSI model has seven: physical, data link, network, transport, session, presentation and application. Remember it from one to seven with: Please Do Not Throw Sausage Pizza Away. Switches work at layer two, routers at layer three, TCP and UDP at layer four. The real internet uses the simpler four-layer TCP IP model."
+},
+{
+"t": "points",
+"kicker": "HTTPS",
+"title": "HTTP plus TLS",
+"points": [
+"Request and response; GET reads, POST sends",
+"TLS encrypts and proves the server's identity",
+"Apps talk through APIs over HTTPS"
+],
+"say": "HTTP is how browsers and apps talk to servers: request and response. GET reads data, POST sends it. HTTPS adds TLS encryption: it encrypts the data, proves the server's identity with a certificate, and detects tampering. Mobile apps and integrations talk through APIs over HTTPS.",
+"img": "security"
+},
+{
+"t": "flow",
+"kicker": "Branch network",
+"title": "How a microfinance fits together",
+"steps": [
+"Branch LAN",
+"Firewall and router",
+"WAN: MPLS or VPN",
+"Backup 4G link",
+"Head office or cloud",
+"DR site"
+],
+"say": "Here's a typical microfinance design. In the branch, PCs, printers and fingerprint devices connect to a switch, then a router and firewall. A WAN link, a leased line, MPLS or a VPN over the internet, connects to head office or the cloud. A second ISP or a 4G link keeps the branch working if the main link fails; that's redundancy. Servers are replicated to a disaster recovery site, and segmentation limits how far an attacker can spread."
+},
+{
+"t": "grid",
+"kicker": "Troubleshoot",
+"title": "Four commands, bottom up",
+"cells": [
+[
+"ipconfig",
+"Your IP, mask and gateway"
+],
+[
+"ping",
+"Is a host reachable, how fast"
+],
+[
+"tracert",
+"Every router hop on the path"
+],
+[
+"nslookup",
+"The IP behind a name"
+]
+],
+"say": "Four commands to know. ipconfig shows your IP, mask and gateway. ping tests whether a host is reachable. tracert shows every router hop on the way. nslookup shows the IP behind a name. When a branch says the system is down, troubleshoot bottom up: cable and power, then IP, then the gateway, then the internet, then DNS, then the application."
+}
+]
+},
+"d3-cbs-payments": {
+"title": "Core banking, mobile and digital payments",
+"scenes": [
+{
+"t": "grid",
+"kicker": "The CBS",
+"title": "One system for every branch",
+"cells": [
+[
+"CIF",
+"One member profile: KYC, ID, phone, group"
+],
+[
+"Deposit and loan engines",
+"Interest, schedules, overdue ageing"
+],
+[
+"General ledger",
+"Every posting, balanced"
+],
+[
+"Maker-checker",
+"One enters, another approves"
+]
+],
+"say": "The core banking system is the central software and database that runs every branch in real time. Before it, each branch kept its own ledger; now a member can deposit in Butwal and it shows instantly in Dang. It holds the customer information file, the deposit and loan engines that compute interest and track overdue ageing, the general ledger, and reporting. Maker-checker prevents one person from completing a sensitive transaction alone."
+},
+{
+"t": "flow",
+"kicker": "Mobile banking",
+"title": "Never expose the core",
+"steps": [
+"App",
+"HTTPS",
+"API gateway",
+"Middleware",
+"CBS"
+],
+"say": "A mobile app never connects straight to the core banking database; that would expose the ledger to the internet. Instead, the app sends an encrypted HTTPS request to an API gateway, which checks identity using tokens, device binding, OTP or MPIN, and rate-limits so bots can't guess PINs. Middleware translates the request into a core banking transaction. Then the response goes back the same way."
+},
+{
+"t": "flow",
+"kicker": "Digital payments",
+"title": "Authorise now, settle later",
+"steps": [
+"Member pays by QR or wallet",
+"Switch authorises in seconds",
+"Clearing and settlement via NCHL",
+"Three-way reconciliation"
+],
+"say": "When a member repays by QR through NepalPay or Fonepay, by a wallet like eSewa or Khalti, or by connectIPS, two things happen. Authorisation is instant: the switch approves in about two seconds so she gets confirmation. Clearing and settlement move the actual money between settlement accounts later. So every day you run a three-way reconciliation: switch, bank and core banking system. And idempotency keys stop a network retry from charging her twice."
+},
+{
+"t": "grid",
+"kicker": "DR",
+"title": "Data centre, DR site, RPO, RTO",
+"cells": [
+[
+"Data centre",
+"Redundant servers, UPS, cooling, access control"
+],
+[
+"DR site",
+"Different seismic and flood zone"
+],
+[
+"RPO",
+"Max data loss, e.g. 15 minutes"
+],
+[
+"RTO",
+"Max downtime, e.g. 4 hours"
+],
+[
+"3-2-1",
+"3 copies, 2 media, 1 off-site"
+],
+[
+"Drills",
+"Test failover regularly"
+]
+],
+"say": "Head office or the cloud hosts the primary data centre, with redundant servers, backup power, cooling and access control. A disaster recovery site sits in a different seismic and flood zone. Two numbers to know cold: RPO, the maximum acceptable data loss, for example fifteen minutes; and RTO, the maximum acceptable downtime, for example four hours. Lower numbers cost more. Follow the three-two-one backup rule and test failover regularly."
+},
+{
+"t": "flow",
+"kicker": "Software lifecycle",
+"title": "Dev, UAT, production",
+"steps": [
+"Frontend",
+"Backend",
+"Database",
+"REST APIs and JSON",
+"Dev, then UAT, then Production"
+],
+"say": "Even if a vendor builds the core, you oversee integrations and changes. Apps have a frontend, a backend with the business logic, and a database, and systems talk through REST APIs using JSON. Keep separate development, user acceptance testing and production environments, use version control, and require UAT sign-off before anything goes live."
+},
+{
+"t": "compare",
+"kicker": "Build vs buy",
+"title": "Buy the core, build the edges",
+"cols": [
+{
+"h": "Buy (core)",
+"items": [
+"Proven CBS, regulatory reports",
+"Vendor maintains it",
+"Watch lock-in"
+]
+},
+{
+"h": "Build / integrate (edges)",
+"items": [
+"Dashboards and MIS",
+"Field apps, AI scoring",
+"Own your data and APIs"
+]
+}
+],
+"say": "Most microfinances buy a proven core banking system rather than build one, then build or integrate lightweight layers around it: dashboards, field apps and AI scoring. Watch the SLA maths: ninety nine point nine percent uptime still allows about eight point seven hours of downtime a year; ninety nine point nine nine allows about fifty two minutes. And protect against lock-in by owning your data and your APIs."
+},
+{
+"t": "flow",
+"kicker": "Field tablets",
+"title": "Offline-first collection",
+"steps": [
+"Download day sheet",
+"Collect offline, encrypted",
+"Unique ID per transaction",
+"Sync when signal returns",
+"Instant SMS receipt"
+],
+"say": "Rural villages have patchy signal, so field apps must work offline. Each morning the tablet downloads the day's centers and balances. At the meeting, transactions are stored encrypted on the tablet, each with a unique ID. When signal returns, it syncs, and because of those IDs, a retry never creates a duplicate posting. An instant SMS or printed receipt builds trust and stops ghost collections."
+},
+{
+"t": "flow",
+"kicker": "End to end",
+"title": "A digital repeat loan",
+"steps": [
+"Tablet renewal request",
+"CIB and AI risk check",
+"Manager approves",
+"Disbursed digitally",
+"Repaid by QR, SMS receipt"
+],
+"say": "Put it all together: a digital repeat loan. The field officer submits the renewal on a tablet with photo and KYC. Middleware calls the credit bureau and an internal risk score. The branch manager approves under maker-checker. The core posts the entries and disburses through connectIPS, a wallet or cash. She repays by QR and gets an SMS receipt. Turnaround falls from days to hours, with stronger risk control."
+}
+]
+},
+"d4-security-ai": {
+"title": "Cybersecurity and AI in finance",
+"scenes": [
+{
+"t": "grid",
+"kicker": "Threats",
+"title": "Three everyday dangers",
+"cells": [
+[
+"Phishing",
+"Fake NRB or CEO emails, look-alike domains, OTP scams"
+],
+[
+"Ransomware",
+"Enters one PC, spreads on a flat network, encrypts backups"
+],
+[
+"Insider risk",
+"Shared logins, too many rights, ex-staff not removed"
+]
+],
+"say": "Banks and microfinances face three everyday dangers, and most start with people. Phishing and social engineering: fake emails from NRB or the CEO, look-alike domains, and calls tricking staff into giving passwords or OTPs. Ransomware: it enters through one branch PC, spreads across a flat network, encrypts servers and backups, and demands payment. And insider risk: shared logins, excessive rights, and ex-staff whose access was never removed."
+},
+{
+"t": "grid",
+"kicker": "Defence in depth",
+"title": "Never rely on one lock",
+"cells": [
+[
+"Identity",
+"MFA, no shared logins, instant offboarding"
+],
+[
+"Endpoint",
+"EDR, patching, USB restrictions"
+],
+[
+"Network",
+"Segmentation, firewall rules"
+],
+[
+"Data",
+"Encryption, immutable offline backups"
+],
+[
+"Monitoring",
+"Central logs in a SIEM"
+]
+],
+"say": "The answer is defence in depth: stacked, independent controls, so if one fails the next catches the attacker. Identity: multi-factor authentication, no shared logins, instant offboarding. Endpoints: detection and response tools, automatic patching, USB restrictions. Network: segmentation so one infected PC can't reach the servers. Data: encryption and immutable offline backups. Monitoring: central logs in a SIEM, so attacks are seen early."
+},
+{
+"t": "grid",
+"kicker": "Governance",
+"title": "What NRB expects",
+"cells": [
+[
+"VAPT",
+"Regular testing, tracked fixes"
+],
+[
+"Audit trails",
+"Who created, changed, viewed"
+],
+[
+"Access reviews",
+"Quarterly"
+],
+[
+"BCP / DR drills",
+"Tested, documented"
+],
+[
+"Incident reporting",
+"To NRB on time"
+]
+],
+"say": "Nepal Rastra Bank expects strong IT governance: regular vulnerability assessment and penetration testing with tracked remediation, immutable audit trails showing who created, changed or viewed records, quarterly access reviews, tested business continuity and disaster recovery drills, and timely incident reporting."
+},
+{
+"t": "compare",
+"kicker": "How AI works",
+"title": "Rules versus machine learning",
+"cols": [
+{
+"h": "Rules",
+"items": [
+"A human writes the logic",
+"If overdue over 30 days, flag",
+"Clear, but misses combinations"
+]
+},
+{
+"h": "Machine learning",
+"items": [
+"Learns patterns from past data",
+"Outputs a probability score",
+"Anomaly detection finds the unusual"
+]
+}
+],
+"say": "Strip away the buzzwords. Traditional rules are logic a human writes: if a loan is overdue more than thirty days, flag it. Clear, but it misses subtle combinations. Machine learning learns patterns from historical data, like partial payments, falling savings and seasonality, and outputs a probability score. Anomaly detection learns what normal looks like and flags the unusual. And the first requirement for any AI is clean data."
+},
+{
+"t": "flow",
+"kicker": "AI for credit",
+"title": "Catch trouble before 90 days",
+"steps": [
+"Pre-loan: safe loan size",
+"Post-loan: early-warning signals",
+"Act at day 1 to 30",
+"Fewer provisions"
+],
+"say": "Where does AI pay off most in microfinance? Preventing NPLs before ninety days. Before the loan, scoring combines past repayment, savings regularity, credit bureau debt and center health to recommend a safe loan size. After the loan, an early-warning system spots subtle signals: shrinking savings, paying two or three days late, the B attendance code. Act at day one to thirty, and small NPL drops save large provisions."
+},
+{
+"t": "grid",
+"kicker": "AI for fraud",
+"title": "Check 100% of transactions, every night",
+"cells": [
+[
+"Split transactions",
+"Amounts broken up to stay under approval limits"
+],
+[
+"Ghost members",
+"Duplicate photos, phones, citizenship numbers"
+],
+[
+"After-hours edits",
+"Postings at odd times or dormant accounts waking"
+]
+],
+"say": "Internal audit used to sample five percent of vouchers, months later. AI can check every transaction every night. It catches split transactions just under a checker's limit, ghost members and duplicate identities across branches using photo and phone matching, and after-hours edits or dormant accounts suddenly waking up. Alerts go straight to Internal Audit and Risk."
+},
+{
+"t": "compare",
+"kicker": "AI in cyber",
+"title": "A double-edged sword",
+"cols": [
+{
+"h": "Attackers use AI for",
+"items": [
+"Flawless phishing in Nepali and English",
+"Voice-cloned CEO requests",
+"Automated scanning, new malware"
+]
+},
+{
+"h": "Defenders use AI for",
+"items": [
+"Log triage in seconds",
+"Phishing detection",
+"Liveness checks for digital KYC"
+]
+}
+],
+"say": "AI cuts both ways in security. Attackers use it for flawless phishing emails in Nepali and English, voice-cloned calls from the CEO, and automated scanning. Defenders use it to correlate logs in seconds, filter phishing, and check liveness in digital KYC. The rule: verify any unusual request out-of-band. Never trust a voice or an email alone."
+},
+{
+"t": "grid",
+"kicker": "Responsible AI",
+"title": "Guardrails",
+"cells": [
+[
+"Explainable",
+"Staff and regulators see why"
+],
+[
+"Fair",
+"Monitor outcomes across groups"
+],
+[
+"Human in the loop",
+"AI advises; staff decide"
+],
+[
+"Private",
+"Never put member data in public AI tools"
+]
+],
+"say": "Using AI in a regulated institution needs guardrails. Explainability: if a model flags a member, staff and regulators must see why. Fairness: monitor outcomes across districts and groups. Human in the loop: AI advises, trained staff decide. And privacy: never paste member data into public AI tools. This matches Nepal Rastra Bank's draft AI guidelines."
+}
+]
+},
+"i5-it-management": {
+"title": "Managing IT in a bank",
+"scenes": [
+{
+"t": "grid",
+"kicker": "Governance",
+"title": "Decision rights",
+"cells": [
+[
+"Board / Risk Committee",
+"Approves IT strategy, policy, risk appetite"
+],
+[
+"IT Steering Committee",
+"Prioritises projects, approves budgets"
+],
+[
+"IT department",
+"Runs operations, security, projects, vendors"
+],
+[
+"Internal Audit",
+"Independently checks IT controls"
+]
+],
+"say": "A Senior Manager IT is judged on governance more than commands. IT governance means making sure IT spending and risk serve the institution's goals, with clear decision rights. The board, often through its Risk Committee, approves IT strategy, policy and risk appetite. An IT steering committee of senior managers prioritises projects and budgets. The IT department executes. Internal Audit independently checks the controls. Frameworks to name: COBIT for governance, ITIL for service management, ISO twenty seven thousand one for security, and the NIST framework: identify, protect, detect, respond, recover."
+},
+{
+"t": "grid",
+"kicker": "NRB rulebook",
+"title": "IT rules to name",
+"cells": [
+[
+"IT Guidelines 2012",
+"Governance, policy, IS audit, BCP, outsourcing"
+],
+[
+"Cyber Resilience 2023",
+"Protect, detect, respond, recover; third parties"
+],
+[
+"Risk Management",
+"IT risk inside enterprise risk"
+],
+[
+"Draft AI, Dec 2025",
+"Inventory, risk class, explainability, oversight"
+]
+],
+"say": "Know Nepal Rastra Bank's IT rulebook. The IT Guidelines of twenty twelve cover governance, IT policy, security, IS audit, business continuity and outsourcing. The Cyber Resilience Guidelines of twenty twenty three cover protection, detection, response and recovery, plus third-party risk and incident reporting. Risk management guidelines put IT risk inside enterprise risk. And the draft AI guidelines from December twenty twenty five require an AI inventory, risk classification, explainability and human oversight. In practice: an approved IT policy, annual IS audit, regular VAPT, tested DR, vendor risk management and timely incident reporting."
+},
+{
+"t": "compare",
+"kicker": "Generic vs tailored",
+"title": "Tailor around the core",
+"cols": [
+{
+"h": "Replace the CBS",
+"items": [
+"Full fit, in theory",
+"Costly, 12 to 24+ months",
+"Migration risk: Laxmi took about 18 months"
+]
+},
+{
+"h": "Tailor around the core",
+"items": [
+"Keep the stable core",
+"Fit-gap, change board, API layer",
+"Own data warehouse, strong contract"
+]
+}
+],
+"say": "Uranus serves more than thirty institutions with one shared product. That's cheap and maintained, but our process must bend to the software. Replacing it promises a perfect fit, but costs a lot, takes twelve to twenty four months or more, and carries migration risk; Laxmi Laghubitta's migration took about eighteen months. The better answer: tailor around the core. Catalogue the fit gaps, push changes through a change board, build an API and integration layer and our own data warehouse, and strengthen the contract."
+},
+{
+"t": "grid",
+"kicker": "Vendor management",
+"title": "What the contract must say",
+"cells": [
+[
+"SLA",
+"Uptime, response times, penalties"
+],
+[
+"Data",
+"We own it; full export; stays in Nepal"
+],
+[
+"Security",
+"Vendor VAPT, audit rights, breach notice"
+],
+[
+"Change",
+"Change board, UAT, rollback"
+],
+[
+"Exit",
+"Escrow, transition help"
+],
+[
+"Review",
+"Quarterly, with data"
+]
+],
+"say": "Vendor management comes down to the contract. Service levels: uptime, response and resolution times, penalties. Data: we own it, can export it fully, and it stays in Nepal, encrypted. Security: the vendor's testing and certifications, our right to audit, and breach notification within hours. Change control: a change board, user acceptance testing and a rollback plan. Exit: escrow and transition assistance. And a quarterly review with uptime and ticket reports."
+},
+{
+"t": "flow",
+"kicker": "Continuity",
+"title": "Business continuity and disaster recovery",
+"steps": [
+"Business impact analysis",
+"Set RPO and RTO",
+"DR site in another seismic zone",
+"3-2-1 backups, one offline",
+"Yearly DR drill",
+"Branch offline mode"
+],
+"say": "For continuity: start with a business impact analysis to know which processes matter and how long they can stop. Set RPO and RTO, for example fifteen minutes and four hours for the core. Keep a DR site in a different seismic zone, because Nepal is earthquake prone. Use three-two-one backups with an offline copy against ransomware. Drill failover at least yearly and document it. And at branches: offline tablets, 4G backup links, UPS or solar, and a paper fallback procedure."
+},
+{
+"t": "flow",
+"kicker": "Incident response",
+"title": "Six steps",
+"steps": [
+"Prepare",
+"Detect and analyse",
+"Contain",
+"Eradicate",
+"Recover",
+"Lessons learned"
+],
+"say": "Incident response has six steps. Prepare: a plan, contacts, logging and playbooks. Detect and analyse. Contain: isolate machines, disable accounts. Eradicate the cause: patch and reset credentials. Recover from clean backups and monitor. Then lessons learned. Report to management immediately and to Nepal Rastra Bank in the required time, preserve evidence for the police, and tell affected members honestly."
+},
+{
+"t": "flow",
+"kicker": "Projects",
+"title": "Business case, pilot, scale",
+"steps": [
+"Business case",
+"Pilot one region",
+"Train the trainers",
+"Measure KPIs",
+"Scale"
+],
+"say": "Run projects in a disciplined way. Write a business case with the problem, options, cost, benefit and risk. Pilot first in one region, for example Butwal. Manage the people side with ADKAR: awareness, desire, knowledge, ability, reinforcement. Train the trainers in each regional office with Nepali guides. Measure before and after: time per meeting, re-entry errors, PAR, cost per client. Then scale."
+},
+{
+"t": "grid",
+"kicker": "Money",
+"title": "TCO, ROI, NPV, payback",
+"cells": [
+[
+"TCO",
+"All costs over 3 to 5 years"
+],
+[
+"ROI",
+"(benefit minus cost) over cost"
+],
+[
+"Payback",
+"Years until benefits equal cost"
+],
+[
+"NPV",
+"Discounted benefits minus cost"
+]
+],
+"say": "Finally, speak money. Total cost of ownership is everything over three to five years: purchase, implementation, training, support and refresh. ROI is benefit minus cost, over cost. Payback is the years until benefits cover cost. NPV discounts future benefits at the cost of funds. For example, tablets for a thousand field staff at twenty five thousand rupees each is two and a half crore. If they save time and cut errors and fraud, payback could be two to three years. Say these are illustrative, to be proven in a pilot."
+}
+]
+},
+"i6-it-presentation": {
+"title": "Presentation 1: Efficiency, digitalization and AI",
+"scenes": [
+{
+"t": "flow",
+"kicker": "The storyline",
+"title": "Nineteen slides, about fifteen minutes",
+"steps": [
+"Network",
+"Seven problems",
+"Why it costs",
+"One plan",
+"Four moves",
+"Roadmap",
+"Close"
+],
+"say": "This is your IT presentation, nineteen slides, about fifteen minutes. The storyline: the network, seven problems, why they cost money, one plan with a foundation and four moves, a twenty four month roadmap, and the close. Your thesis is three phrases: fewer touches, earlier warnings, trusted members."
+},
+{
+"t": "grid",
+"kicker": "Problems 1 to 4",
+"title": "The operational problems",
+"cells": [
+[
+"A shared system",
+"Generic CBS for 30+ MFIs; fit gaps, Excel side-systems"
+],
+[
+"Four touches",
+"Write, carry, re-key, approve"
+],
+[
+"Cash in the field",
+"Robbery and misappropriation risk"
+],
+[
+"Late visibility",
+"Arrears seen after they happen"
+]
+],
+"say": "The first four problems. One: a shared system, not our process; a generic core for thirty plus institutions means fit gaps, Excel side-systems and vendor dependence, and research found microfinance systems struggle to sync with the credit bureau. Two: one collection handled four times. Three: cash in the field; a Suryodaya collector was robbed of one and a half lakh rupees in Sarlahi, and misappropriation cases appear across the sector. Four: we see trouble after it happens."
+},
+{
+"t": "grid",
+"kicker": "Problems 5 to 7",
+"title": "Risk and reach",
+"cells": [
+[
+"Controls and cyber",
+"18,900+ cybercrime cases; F1Soft lost about Rs 3.4 crore"
+],
+[
+"Digital gap",
+"Women's phones 65% vs men's 81%; about 3% used one for a bank"
+],
+[
+"Fragile edges",
+"Power, connectivity, earthquakes"
+]
+],
+"say": "Five: weak controls meet rising cyber threats. Nepal recorded more than eighteen thousand nine hundred cybercrime cases in fiscal year eighty one eighty two, and F1Soft was hacked for about three point four crore rupees in twenty twenty four. Six: the digital gap. About sixty five percent of women own a phone versus eighty one percent of men, many can't read English SMS, and only about three percent of women have used a phone to reach a bank account. Seven: fragile edges, with power cuts, poor connectivity and earthquakes."
+},
+{
+"t": "quote",
+"kicker": "Why it costs",
+"title": "Every late rupee costs twice.",
+"sub": "Lost interest + provision expense",
+"say": "Slide eleven connects it to money. Every late rupee costs twice: once as lost interest that goes to suspense, and again as a provision expense. With NPL at eleven point eight nine percent and quarterly profit down about seventy five percent, efficiency isn't a luxury. Every hour of re-entry and every day of late visibility shows up in NPL and cost per client."
+},
+{
+"t": "grid",
+"kicker": "The plan",
+"title": "One foundation, four moves",
+"cells": [
+[
+"Foundation",
+"Tailor around the core: API layer, own data warehouse, vendor governance"
+],
+[
+"1 · Capture once",
+"Tablet at the meeting, offline sync, exceptions only"
+],
+[
+"2 · Basic phone first",
+"Nepali SMS, voice, QR at local shops"
+],
+[
+"3 · AI that earns its place",
+"Early warning, fraud detection; people decide"
+],
+[
+"4 · Security first",
+"MFA, maker-checker, access reviews, DR drills"
+]
+],
+"say": "The plan is one foundation and four moves. The foundation: tailor around the core. Keep Uranus, and add our own integration layer, data warehouse and vendor governance. Move one: capture once, on a tablet at the meeting, syncing offline, with the branch approving only exceptions. Move two: digital for a woman with a basic phone: Nepali SMS, voice reminders and QR at local shops. Move three: AI that earns its place: early-warning scores and fraud detection, explainable, with people deciding. Move four: security first."
+},
+{
+"t": "timeline",
+"kicker": "Roadmap",
+"title": "Twenty four months",
+"items": [
+[
+"Months 0 to 6",
+"Secure and see: MFA, exception reports, DR test, PAR dashboard, SMS"
+],
+[
+"Months 6 to 12",
+"Pilot and integrate: tablet pilot, APIs, data warehouse, QR"
+],
+[
+"Months 12 to 24",
+"Scale and predict: all branches, early-warning model, fraud analytics"
+]
+],
+"say": "The roadmap. Months zero to six: secure and see. Multi-factor login, exception reports, a DR test, an arrears dashboard and Nepali SMS. Months six to twelve: pilot and integrate. A tablet pilot in one region, APIs, the data warehouse and QR repayment. Months twelve to twenty four: scale and predict. Tablets in all branches, the early-warning model live, and fraud analytics. Measure fewer touches per collection, days to see arrears, PAR one to thirty, cost per client and digital receipts."
+},
+{
+"t": "grid",
+"kicker": "Defend it",
+"title": "Panel questions",
+"cells": [
+[
+"Members can't use smartphones?",
+"We design for the basic phone first"
+],
+[
+"Is AI safe for loans?",
+"It flags; officers decide; explainable and governed"
+],
+[
+"What will it cost?",
+"Phase 1 is mostly configuration; pilot proves payback"
+],
+[
+"Staff will resist?",
+"Champions, Nepali training, work gets easier"
+],
+[
+"Network down?",
+"Offline tablets, 4G backup, paper fallback"
+]
+],
+"say": "Be ready to defend it. Members can't use smartphones? We design for the basic phone first; smartphones are a bonus. Is AI safe for loan decisions? It only flags risk early; officers decide, and it's explainable and governed. What will it cost? Phase one is mostly policy and configuration; tablets come after a pilot proves the payback. Will staff resist? Yes, unless their own work gets easier, so use champions and Nepali training. What if the network is down? Tablets work offline, with 4G backup and a paper fallback."
+},
+{
+"t": "quote",
+"kicker": "Close",
+"title": "Fewer touches. Earlier warnings. Trusted members.",
+"sub": "Say it slowly, then invite questions",
+"say": "And close with your thesis, slowly and confidently: fewer touches, earlier warnings, trusted members. Then thank the panel and invite questions."
+}
+]
+},
+"d2-microeconomics": {
+"title": "Microeconomics basics",
+"scenes": [
+{
+"t": "compare",
+"kicker": "Micro and macro",
+"title": "Two views of the economy",
+"cols": [
+{
+"h": "Microeconomics",
+"items": [
+"Households, farmers, shops",
+"Single institutions and markets",
+"Prices, costs, choices"
+]
+},
+{
+"h": "Macroeconomics",
+"items": [
+"The whole country",
+"GDP, inflation, unemployment",
+"Central bank and government policy"
+]
+}
+],
+"say": "Economics has two views. Microeconomics studies individual households, farmers, shops and single institutions, and how they choose about money, prices and production. Macroeconomics studies the whole economy: GDP, inflation, unemployment and policy by Nepal Rastra Bank and the government. In a local economy, money flows in a circle: households supply labour and savings, businesses produce, and lenders like microfinances connect the two."
+},
+{
+"t": "points",
+"kicker": "Scarcity",
+"title": "Every choice has a cost",
+"points": [
+"Wants are unlimited; resources are limited",
+"Opportunity cost: the next best alternative given up",
+"Technology pushes the frontier outward"
+],
+"say": "Economics starts with scarcity: wants are unlimited, but money, time and resources are limited. So every choice has a trade-off. Opportunity cost is the value of the next best alternative you give up. Not just cash spent, but what that money or time could have earned. Economists draw this as a production possibility frontier, and technology pushes the frontier outward: more output from the same resources. That's the economic case for digitalization.",
+"img": "shop"
+},
+{
+"t": "grid",
+"kicker": "Markets",
+"title": "Supply, demand and equilibrium",
+"cells": [
+[
+"Law of demand",
+"Price up, quantity demanded down"
+],
+[
+"Law of supply",
+"Price up, quantity supplied up"
+],
+[
+"Equilibrium",
+"Where demand equals supply"
+],
+[
+"Price too high",
+"Surplus"
+],
+[
+"Price too low",
+"Shortage"
+]
+],
+"say": "In any market, buyers and sellers meet through price. The law of demand: when price rises, buyers want less. The law of supply: when price rises, sellers offer more. Equilibrium is the price where quantity demanded equals quantity supplied. Force the price above it and you get a surplus; below it, a shortage. Interest is the price of credit, so the same logic applies to loans."
+},
+{
+"t": "compare",
+"kicker": "Elasticity",
+"title": "How sensitive are buyers?",
+"cols": [
+{
+"h": "Inelastic",
+"items": [
+"Necessities, few substitutes",
+"Rice, medicine, urgent working capital",
+"Quantity barely moves"
+]
+},
+{
+"h": "Elastic",
+"items": [
+"Many close substitutes",
+"Brands of tea, competing wallets",
+"Customers switch fast"
+]
+}
+],
+"say": "Price elasticity measures how strongly buyers react to a price change. Inelastic demand is for necessities with few substitutes, like rice, medicine or urgent working capital: people buy almost the same amount even when the price rises. Elastic demand has many substitutes, like brands of tea or competing digital wallets: a small fee increase sends customers to a competitor. Total revenue is price times quantity, so elasticity tells you whether a price change raises or lowers revenue."
+},
+{
+"t": "grid",
+"kicker": "Costs",
+"title": "Thinking at the margin",
+"cells": [
+[
+"Fixed cost",
+"Doesn't change with volume: CBS licence, rent"
+],
+[
+"Variable cost",
+"Grows with each unit: forms, travel, SMS"
+],
+[
+"Marginal rule",
+"Act while extra benefit is at least extra cost"
+],
+[
+"Break-even",
+"Revenue equals total cost"
+],
+[
+"Economies of scale",
+"More volume, lower unit cost"
+]
+],
+"say": "Good decisions happen at the margin: compare the extra benefit of one more unit with its extra cost. Fixed costs, like the core banking licence and branch rent, don't change with volume. Variable costs, like forms, travel and SMS, grow with each loan. Break-even is where revenue equals total cost. And economies of scale mean that spreading fixed costs over more volume lowers the cost per unit."
+},
+{
+"t": "grid",
+"kicker": "Market structures",
+"title": "Who has pricing power",
+"cells": [
+[
+"Perfect competition",
+"Many sellers, price takers: vegetable farmers"
+],
+[
+"Monopolistic competition",
+"Many, differentiated: tailors, tea shops"
+],
+[
+"Oligopoly",
+"A few big players: telecoms, large banks"
+],
+[
+"Monopoly",
+"One seller"
+]
+],
+"say": "Markets differ by how many sellers there are. Perfect competition has many sellers of identical goods with no pricing power. Monopolistic competition has many differentiated sellers, like tailors or tea shops. An oligopoly has a few big players watching each other, like telecom companies. A monopoly has one seller. Microfinance in crowded areas is intensely competitive, which pushes institutions toward efficiency, and sometimes toward over-lending."
+},
+{
+"t": "compare",
+"kicker": "Market failure",
+"title": "Asymmetric information",
+"cols": [
+{
+"h": "Adverse selection (before the loan)",
+"items": [
+"Lender can't tell risky from safe",
+"Risky borrowers accept high rates",
+"Safe borrowers walk away"
+]
+},
+{
+"h": "Moral hazard (after the loan)",
+"items": [
+"Borrower takes more risk",
+"Or doesn't try hard to repay",
+"Lender can't watch closely"
+]
+}
+],
+"say": "Why won't a commercial bank lend thirty thousand rupees without collateral? Asymmetric information: the borrower knows more about her own risk than a distant bank. That causes adverse selection before the loan, where risky borrowers crowd in, and moral hazard after it, where the borrower takes more risk. Microfinance solves both with group screening and monitoring, and the credit bureau adds a credit history."
+},
+{
+"t": "flow",
+"kicker": "As IT manager",
+"title": "Every IT proposal is an economic argument",
+"steps": [
+"Opportunity cost of delay",
+"Lower marginal cost per collection",
+"Economies of scale from one system",
+"Better information, less risk"
+],
+"say": "As Senior Manager IT, every proposal you make to the CEO and board is really an economic argument. Opportunity cost: what does delaying disaster recovery cost us in a day of downtime? Marginal cost: tablets cut the time and error cost of every single collection. Economies of scale: one system stretched across one hundred ninety four branches. And better information shrinks adverse selection and moral hazard."
+}
+]
+},
+"e2-macro": {
+"title": "Macroeconomics and monetary policy",
+"scenes": [
+{
+"t": "grid",
+"kicker": "GDP and inflation",
+"title": "The big numbers",
+"cells": [
+[
+"GDP",
+"Value of all final goods and services in a year"
+],
+[
+"Real vs nominal",
+"Real removes inflation"
+],
+[
+"Inflation",
+"General rise in prices, measured by CPI"
+],
+[
+"Nepal and India",
+"Prices move together: open border and peg"
+]
+],
+"say": "GDP is the value of all final goods and services produced in a year. Nominal GDP uses current prices; real GDP removes inflation. Inflation is a general rise in prices, measured by the consumer price index, and Nepal's inflation moves closely with India's because of the open border and the currency peg. For Grameen Bikas, high inflation squeezes poor households' repayment capacity, raises staff costs, and pushes Nepal Rastra Bank to tighten, raising the cost of funds."
+},
+{
+"t": "grid",
+"kicker": "Money and credit",
+"title": "How banks create money",
+"cells": [
+[
+"Functions of money",
+"Exchange, unit of account, store of value"
+],
+[
+"M1",
+"Currency plus demand deposits"
+],
+[
+"M2",
+"M1 plus time and savings deposits"
+],
+[
+"Credit creation",
+"Loans become new deposits; reserves limit it"
+],
+[
+"Liquidity",
+"How easily banks have cash to lend"
+]
+],
+"say": "Money is a medium of exchange, a unit of account and a store of value. M1 is currency plus demand deposits; M2 adds time and savings deposits. Banks create credit: they lend part of each deposit, which becomes a deposit somewhere else, and reserve requirements limit how far this multiplies. Liquidity is how easily banks have cash to lend. When liquidity is tight, interbank rates rise, banks charge microfinances more, and our cost of funds rises."
+},
+{
+"t": "grid",
+"kicker": "NRB's tools",
+"title": "Monetary policy instruments",
+"cells": [
+[
+"Policy rate",
+"The signal rate, inside a corridor"
+],
+[
+"Corridor",
+"SDF rate is the floor, SLF rate the ceiling"
+],
+[
+"CRR",
+"Share of deposits kept with NRB"
+],
+[
+"SLR",
+"Share held in liquid assets"
+],
+[
+"OMO",
+"Buying and selling securities, repo"
+],
+[
+"Directed lending",
+"Deprived-sector lending funds MFIs"
+]
+],
+"say": "Nepal Rastra Bank has several tools. The policy rate is its signal, sitting inside an interest-rate corridor: the standing deposit facility rate is the floor and the standing liquidity facility rate is the ceiling. The cash reserve ratio is the share of deposits banks must keep with NRB; raise it and banks lend less. The statutory liquidity ratio is the share held in liquid assets. Open market operations buy or sell securities to add or absorb liquidity. And directed lending to the deprived sector is one of microfinance's main funding sources. NRB announces monetary policy every year, with a mid-term review. If asked for current rates, say you'd check the latest policy."
+},
+{
+"t": "flow",
+"kicker": "Transmission",
+"title": "How a rate change reaches a member",
+"steps": [
+"NRB policy rate",
+"Interbank rate",
+"Bank lending rates",
+"MFI cost of funds",
+"MFI base rate",
+"Member's rate"
+],
+"say": "Follow a rate change. The policy rate moves interbank rates, which move bank deposit and lending rates, including what banks charge microfinances. That changes our cost of funds, which feeds our base rate the next quarter, which sets the member's rate: at most base plus three points. When rates fall, members pay less, with a lag. Asset-liability management watches the gap between how fast loan and funding rates reprice."
+},
+{
+"t": "grid",
+"kicker": "External sector",
+"title": "Remittances and the peg",
+"cells": [
+[
+"Remittances",
+"Roughly a quarter of GDP"
+],
+[
+"Effect",
+"Supports spending, repayment and bank deposits"
+],
+[
+"Trade",
+"Large deficit, financed by remittances"
+],
+[
+"Peg",
+"1 Indian rupee = 1.6 Nepali rupees"
+],
+[
+"Fiscal policy",
+"Budget presented on Jestha 15"
+]
+],
+"say": "Remittances are huge for Nepal, roughly a quarter of GDP in recent years. They support household spending and loan repayment, and fill banks with deposits. They also finance a large trade deficit. The Nepali rupee is pegged at one point six to the Indian rupee. Fiscal policy, government spending and taxes, is announced in the budget on Jestha fifteen. For a microfinance, many members' families work abroad, so a remittance slowdown is a credit risk."
+},
+{
+"t": "compare",
+"kicker": "Shocks",
+"title": "Covariate versus idiosyncratic",
+"cols": [
+{
+"h": "Covariate: hits everyone",
+"items": [
+"Floods, drought, earthquakes",
+"Pandemics, price spikes",
+"Group guarantees fail"
+]
+},
+{
+"h": "Idiosyncratic: hits one household",
+"items": [
+"Illness, death",
+"A failed business",
+"Groups and insurance help"
+]
+}
+],
+"say": "Finally, shocks. Covariate shocks hit everyone at once: a flood, a drought, an earthquake or a pandemic. When the whole village is hit, group guarantees fail. Idiosyncratic shocks hit one household: illness or a failed business, where the group and insurance help. Responses include micro-insurance, emergency loans, spreading the portfolio across districts, disaster restructuring, and early warning by district."
+}
+]
+},
+"e3-econ-mf": {
+"title": "The economics behind microfinance",
+"scenes": [
+{
+"t": "compare",
+"kicker": "Information",
+"title": "Why banks avoid the poor",
+"cols": [
+{
+"h": "The problem",
+"items": [
+"Adverse selection before the loan",
+"Moral hazard after it",
+"No collateral, no credit history"
+]
+},
+{
+"h": "The microfinance fix",
+"items": [
+"Members screen each other",
+"Members monitor each other",
+"Peer pressure enforces; CIB adds history"
+]
+}
+],
+"say": "Why does microfinance work at all? Lenders face hidden information: adverse selection before the loan, moral hazard after it. The poor have no collateral and no credit history, so banks ration credit or refuse. Microfinance fixes this with groups: members know each other, so they screen out risky partners, watch each other, and pressure each other to repay. That's social collateral."
+},
+{
+"t": "grid",
+"kicker": "Incentives",
+"title": "Why group lending works",
+"cells": [
+[
+"Joint liability",
+"The group is responsible for a default"
+],
+[
+"Dynamic incentives",
+"Repay on time, get a bigger next loan"
+],
+[
+"Frequent repayment",
+"Small instalments match cash flow"
+],
+[
+"Public meetings",
+"Repayment is visible to neighbours"
+]
+],
+"say": "Four mechanisms make it work. Joint liability: if one member defaults, the group is responsible. Dynamic incentives: repay on time and the next loan is bigger; default and you lose access. Frequent small repayments match household cash flow and build discipline. And public meetings make repayment visible. Here's the key insight: when a household can borrow from many lenders, losing one lender doesn't matter, so dynamic incentives break. That's why Nepal Rastra Bank capped borrowing at two microfinances."
+},
+{
+"t": "bars",
+"kicker": "Cost",
+"title": "Why small loans cost more per rupee",
+"bars": [
+[
+"Rs 50,000 loan",
+6,
+"6% of the loan"
+],
+[
+"Rs 50 lakh loan",
+0.2,
+"0.2% of the loan"
+]
+],
+"say": "A fifty thousand rupee loan needs nearly the same paperwork, visits and monitoring as a fifty lakh loan. In this illustration, serving the small loan costs three thousand rupees, six percent of the loan; serving the large one costs ten thousand, just zero point two percent. That's why microfinance rates are higher than bank rates, and it's not just profit. And it's why digital, which cuts the cost per transaction, is the main way to make microfinance cheaper for members."
+},
+{
+"t": "grid",
+"kicker": "Scale and scope",
+"title": "Why size and integration matter",
+"cells": [
+[
+"Economies of scale",
+"One CBS, one security team for 194 branches"
+],
+[
+"Economies of scope",
+"Savings, loans, insurance through one meeting"
+],
+[
+"Network effects",
+"QR gets more useful as more shops accept it"
+],
+[
+"Diseconomies",
+"An unintegrated merger raises costs"
+]
+],
+"say": "Economies of scale: average cost falls as volume grows. One core system, one data warehouse and one security team serving one hundred ninety four branches is a key benefit of mergers. Economies of scope: selling savings, loans and insurance through the same center meeting. Network effects: QR payment becomes more useful as more shops accept it. But beware diseconomies: a merger that isn't properly integrated can raise costs instead."
+},
+{
+"t": "grid",
+"kicker": "Behaviour",
+"title": "Incentives and nudges",
+"cells": [
+[
+"Principal-agent",
+"Officers paid on volume push loans: reward quality"
+],
+[
+"Present bias",
+"People overvalue today: commitment savings"
+],
+[
+"Mental accounting",
+"Labelled savings are kept faithfully"
+],
+[
+"Nudges",
+"A Nepali SMS the day before the meeting"
+]
+],
+"say": "Behavioural economics matters too. The principal-agent problem: management wants a healthy portfolio, but a field officer paid on disbursement volume will push loans, so reward portfolio quality. Present bias: people overvalue today, so compulsory savings and small frequent instalments help. Mental accounting: labelled savings like child or festival savings are kept more faithfully. And nudges, like a Nepali SMS the day before the meeting, cheaply improve on-time repayment."
+},
+{
+"t": "flow",
+"kicker": "Over-lending",
+"title": "A tragedy of the commons",
+"steps": [
+"Many MFIs crowd easy areas",
+"Each lends rationally",
+"No one sees total debt",
+"Borrower overloaded",
+"Fix: CIB, caps, under-served areas"
+],
+"say": "Over-lending is a tragedy of the commons. Many microfinances crowd into the same accessible areas and compete by lending more, faster. Each lender assumes the borrower can repay its own loan, but no one sees the total. Each choice is rational, but together they overload the borrower. The fixes: a credit bureau check on every loan, the borrowing caps, sharing data, and moving into under-served hill districts."
+},
+{
+"t": "bars",
+"kicker": "Investment",
+"title": "NPV of a project",
+"bars": [
+[
+"Year 1 benefit",
+40.9,
+"40.9"
+],
+[
+"Year 2 benefit",
+37.2,
+"37.2"
+],
+[
+"Year 3 benefit",
+33.8,
+"33.8"
+],
+[
+"Total PV",
+111.9,
+"111.9"
+],
+[
+"Cost",
+100,
+"100"
+]
+],
+"say": "Finally, how to evaluate an investment. A rupee today is worth more than a rupee next year, so discount future benefits at the cost of funds. Suppose you spend one hundred now and get forty five a year for three years, at ten percent. The present values are forty point nine, thirty seven point two and thirty three point eight, a total of one hundred eleven point nine. So NPV is about plus eleven point nine: the project creates value. Payback is about two point two years. And remember: ignore sunk costs, and count opportunity costs."
+}
+]
+}
 }

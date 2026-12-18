@@ -143,6 +143,7 @@ async function boot() {
   progress.version ??= 3; progress.questions ??= [];
   progress.game ??= { xp: 0, days: [], muted: false, bestCombo: 0 };
   for (const m of manifest.modules) modules[m.id] = await getJSON("content/" + m.file, null);
+  try { await window.Explainer?.load(); } catch {}
   document.getElementById("mute").onclick = () => { progress.game.muted = !progress.game.muted; hud(); save(); };
   countdown(); setInterval(countdown, 60000); hud();
   window.addEventListener("hashchange", route);
@@ -221,13 +222,14 @@ function viewTrack(tid) {
   const t = manifest.tracks.find(x => x.id === tid), ms = trackMods(tid);
   let h = `<a href="#/" class="back">← ALL TRACKS</a>
     <section class="trackhead"><div><div class="label">Track · ${ms.length} modules</div><h1>${esc(t.title)}</h1><p class="lede">${esc(t.summary)}</p>
-      <div class="row"><a class="btn" href="#/x/${tid}">${ICON.play} Watch the explainer</a>
-      <a class="btn ghost" href="#/m/${ms[0].id}/learn">Start module 01</a></div></div>
+      <div class="row"><a class="btn" href="#/x/${tid}">${ICON.play} Watch the overview</a>
+      <a class="btn ghost" href="#/m/${ms[0].id}/watch">${ICON.play} Module 01 video</a></div></div>
       <img src="img/${t.img}.webp" alt=""></section><div class="track">`;
   ms.forEach((m, idx) => {
     const s = moduleStats(m.id);
     const parts = [["Read", s.read], ["Missions", s.missions], ["Cards", s.cards], ["Quiz", s.quiz], ["Explain", s.explain]].filter(([l]) => l !== "Missions" || (modules[m.id]?.missions || []).length);
-    h += `<a class="mod" href="#/m/${m.id}/learn" style="animation-delay:${idx * 60}ms"><div class="num">${pad(idx + 1)}</div><div><h3>${esc(m.title)}</h3><div class="sub">${esc(m.summary)}</div>
+    const vm = vidMin(m.id);
+    h += `<a class="mod" href="#/m/${m.id}/${mp(m.id).watched ? "learn" : "watch"}" style="animation-delay:${idx * 60}ms"><div class="num">${pad(idx + 1)}</div><div>${vm ? `<div class="label">Video · ${vm} min${mp(m.id).watched ? " · watched" : ""}</div>` : ""}<h3>${esc(m.title)}</h3><div class="sub">${esc(m.summary)}</div>
       <div class="meter">${parts.map(([, v]) => `<span><i style="width:${v}%"></i></span>`).join("")}</div>
       <div class="meter-labels">${parts.map(([l, v]) => `<span>${l} ${v}%</span>`).join("")}</div></div>
       <div class="go">${parts.some(([, v]) => v) ? "CONTINUE" : "START"} ${ICON.arrow}</div></a>`;
@@ -236,7 +238,7 @@ function viewTrack(tid) {
 }
 
 /* ---------- module shell ---------- */
-const TABS = [["learn", "Learn"], ["missions", "Missions"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["explain", "Explain it"], ["feedback", "Feedback"]];
+const TABS = [["watch", "Watch"], ["learn", "Learn"], ["missions", "Missions"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["explain", "Explain it"], ["feedback", "Feedback"]];
 function shell(id, tab, inner) {
   const m = modules[id], t = trackOf(id), tm = trackMods(t.id), idx = tm.findIndex(x => x.id === id);
   const tabs = TABS.filter(([k]) => k !== "missions" || (m.missions || []).length);
@@ -245,8 +247,16 @@ function shell(id, tab, inner) {
     <nav class="tabs">${tabs.map(([k, l]) => `<a href="#/m/${id}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("")}</nav>${inner}`;
 }
 function viewModule(id, tab, arg) {
-  ({ learn: viewLearn, missions: viewMissions, cards: viewCards, quiz: viewQuiz, explain: viewExplain, feedback: viewFeedback }[tab] || viewLearn)(id, arg);
+  ({ watch: viewWatch, learn: viewLearn, missions: viewMissions, cards: viewCards, quiz: viewQuiz, explain: viewExplain, feedback: viewFeedback }[tab] || viewLearn)(id, arg);
 }
+
+/* ---------- watch (narrated deep-dive video) ---------- */
+function viewWatch(id, arg) {
+  $app.innerHTML = shell(id, "watch", `<div id="xroot"></div>`);
+  cleanupViz = window.Explainer.mount(document.getElementById("xroot"), id, manifest, { embedded: true, start: parseInt(arg || "0", 10) || 0 });
+  const p = mp(id); if (!p.watched) { p.watched = true; save(); }
+}
+const vidMin = id => { const x = window.Explainer?.get(id); return x ? window.Explainer.minutes(x) : 0; };
 
 /* ---------- learn ---------- */
 function viewLearn(id, arg) {
@@ -257,7 +267,10 @@ function viewLearn(id, arg) {
   if (fresh) p.chunksRead.push(c.id);
   const steps = m.chunks.map((x, k) => `<a href="#/m/${id}/learn/${k}" title="${esc(x.title)}" class="${k === i ? "on" : p.chunksRead.includes(x.id) ? "read" : ""}"></a>`).join("");
   const last = i === m.chunks.length - 1, hasMissions = (m.missions || []).length;
-  $app.innerHTML = shell(id, "learn", `<div class="lesson-head"><div class="label">Part ${pad(i + 1)} / ${pad(m.chunks.length)}</div></div>
+  const vm = vidMin(id);
+  const watch = i === 0 && vm ? `<a class="watchcard" href="#/m/${id}/watch"><span class="pl">${ICON.play}</span>
+      <div><div class="label">Watch first · about ${vm} min</div><b>The whole module, narrated</b></div><span class="go">PLAY ${ICON.arrow}</span></a>` : "";
+  $app.innerHTML = shell(id, "learn", `${watch}<div class="lesson-head"><div class="label">Part ${pad(i + 1)} / ${pad(m.chunks.length)}</div></div>
     <div class="steps">${steps}</div>
     <h2>${esc(c.title)}</h2>
     ${window.Visuals?.has(key) ? `<figure class="viz" id="viz"></figure>` : ""}
